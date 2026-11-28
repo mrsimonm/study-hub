@@ -1,8 +1,9 @@
-/* Tick all that apply: the multiple-answer format of the real ecology exam.
+/* Generated from hub-kit/engine, edit there (then run: node ~/Projects/hub-kit/tools/build.js engines). */
+/* Tick all that apply: multiple-answer drill (6 options, 1 to 6 correct), first built for Eco Hub. Turn it on with "tickall": "tickall.json" in course.json.
    Each question has 6 options and 1 to 6 of them are correct. Scoring follows the exam rules:
    every correct option ticked and nothing wrong = 2 points; any wrong tick = 0; correct but incomplete = 0.
    Data: courses/<course>/tickall.json = [{ id, t (lecture id), q, right: [...], wrong: [...], why }]
-   (right + wrong = 6 options). Progress: localStorage "ecoHub.tick" = { best: { id: 1 } }. */
+   (right + wrong = 6 options). Progress: localStorage "<prefix>.tick" = { best: { id: 1 } }. */
 (function () {
   "use strict";
   var KEY = "ecoHub.tick", P = { best: {} }, DATA = null, run = null;

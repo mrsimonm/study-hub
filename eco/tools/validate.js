@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* Generated from hub-kit/engine, edit there (then run: node ~/Projects/hub-kit/tools/build.js engines). */
 /* Validate data lectures before they reach the app.
    Usage:
      node tools/validate.js                       checks every course in courses/ and the template

@@ -1,4 +1,6 @@
-/* Eco Hub engine (shared with Micro Hub, Statistics Hub and Geology Hub). Data lectures are registered with GEO.register({...}); GEO.start() loads the course and boots. */
+/* Generated from hub-kit/engine, edit there (then run: node ~/Projects/hub-kit/tools/build.js engines). */
+/* Hub engine, shared by every subject hub. Data lectures are registered with GEO.register({...}); GEO.start() loads the course and boots.
+   Subject settings (prefix, course defaults, level names, exam format, wording) come from the subject's engine.json, filled in as CFG by the build. */
 (function(){
 "use strict";
 var $=function(s,r){return (r||document).querySelector(s)};
@@ -8,6 +10,9 @@ function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").repl
 function el(id){return document.getElementById(id)}
 
 /* ---------- state ---------- */
+var CFG={"course":{"path":"courses/eco/course.json","title":"Eco Hub","code":"","subtitle":"ČZU Prague · Fundamentals of Ecology","intro":"Fundamentals of Ecology in one place: step-by-step lessons, flashcards, tick-all-that-apply drills, mock tests and review.","footer":"Built from the Fundamentals of Ecology course material of Martin Bulla and Peter Mikula (ČZU Prague).","testsCard":false},"levels":["Consumer","Budget line","Utility","Demand","Elasticity","Marginal cost","MR = MC","Break-even","Market maker","Oligopolist","Economist"],"exam":{"key":"examfull"}};
+var TX=CFG.text||{};
+function tx(k,d){return TX[k]!=null?TX[k]:d}
 var KEY="ecoHub.v1";
 function fresh(){return {review:[],tp:{},best:{},xp:0,day:{d:"",xp:0},streak:{last:"",n:0},games:{},full:false,last:"",mas:{}}}
 var S=fresh();
@@ -36,10 +41,11 @@ GEO.planned=[];
 /* ---------- course settings + data-file loader ----------
    Lectures are plain data folders (lecture.json + steps.md) listed in a course.json.
    See AUTHORING.md. GEO.start() loads the course file, builds each data lecture with GeoLecture.build(), registers it, then boots. */
-GEO.course={title:"Eco Hub",code:"",subtitle:"ČZU Prague · Fundamentals of Ecology",
-  intro:"Fundamentals of Ecology in one place: step-by-step lessons, flashcards, tick-all-that-apply drills, mock tests and review.",
-  footer:"Built from the Fundamentals of Ecology course material of Martin Bulla and Peter Mikula (ČZU Prague).",
+GEO.course={title:"New Hub",code:"",subtitle:"Subject",
+  intro:"Every lecture in one place: step-by-step lessons, flashcards, mock tests and review.",
+  footer:"Built from the course material.",
   testsCard:false};
+["title","code","subtitle","intro","footer","testsCard"].forEach(function(k){if(CFG.course&&CFG.course[k]!==undefined)GEO.course[k]=CFG.course[k]});
 GEO.note=function(html,bad){var h=el("loadnotes");if(!h)return;var d=document.createElement("div");d.className="card";d.style.borderColor=bad?"var(--no)":"var(--teach)";d.innerHTML=html;h.appendChild(d)};
 function getFile(url,kind){return fetch(url,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(url+" (HTTP "+r.status+")");return kind==="json"?r.json():r.text()})}
 GEO.loadCourse=function(url){
@@ -70,14 +76,14 @@ GEO.loadCourse=function(url){
   });
 };
 GEO.start=function(){
-  var u=new URLSearchParams(location.search).get("course")||"courses/eco/course.json";
+  var u=new URLSearchParams(location.search).get("course")||(CFG.course&&CFG.course.path)||"courses/example/course.json";
   var p=/^[a-z][a-z0-9+.-]*:|^\/\//i.test(u)?Promise.reject(new Error("The course path must be a relative path inside this site.")):GEO.loadCourse(u);
   p.catch(function(e){GEO.note("<b>Data lectures could not be loaded.</b> "+esc(e.message||e)+"<br>If you opened <code>index.html</code> straight from disk, run a tiny local server instead: <code>python3 -m http.server 8000</code> and open <code>http://localhost:8000</code>.",true)}).then(function(){GEO.boot()});
 };
 
 /* ---------- motivation layer: XP, levels, daily goal, streak, toasts, confetti ---------- */
 var GOAL=150;
-var LV=["Consumer","Budget line","Utility","Demand","Elasticity","Marginal cost","MR = MC","Break-even","Market maker","Oligopolist","Economist"];
+var LV=CFG.levels||["Consumer","Budget line","Utility","Demand","Elasticity","Marginal cost","MR = MC","Break-even","Market maker","Oligopolist","Economist"];
 function lvOf(x){var n=0,need=100;while(x>=need){x-=need;n++;need=100+n*50}return {n:n,into:x,need:need}}
 function lvName(n){return LV[Math.min(n,LV.length-1)]}
 function dstr(d){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
@@ -273,9 +279,9 @@ function quiz(host,ids,o){
     for(var n=0;n<qs.length;n++){if(answered[n]===undefined){missed.push(qs[n]);tally(qs[n],false);mark(qs[n],false)}}
     if(o.key){var pr=S.best[o.key];if(!pr||score/qs.length>pr.s/pr.n)S.best[o.key]={s:score,n:qs.length};save()}
     xp(20,"set finished");if(score===qs.length&&qs.length>=5)confetti();
-    var pct=Math.round(score/qs.length*100);
+    var pct=Math.round(score/qs.length*100),MP=CFG.mockPoints,pts=MP?Math.round(score/qs.length*MP*10)/10:0;
     var h=(up?'<p><b>Time is up.</b> Unanswered questions count as missed.</p>':'')+'<div class="score">'+score+' / '+qs.length+'</div>';
-    if(o.points)h+='<p>Score: <b>'+pct+' %</b>.</p>';
+    if(o.points)h+=MP?'<p>That would be roughly <b>'+pts+' of '+MP+' points</b> on the real test.</p>':'<p>Score: <b>'+pct+' %</b>.</p>';
     if(o.exam)h+='<p><b>'+pct+' %</b>. On the course scale that is a <b>'+grade(pct)+'</b>.</p>';
     if(o.mixed){var keys=Object.keys(res);if(keys.length>1){h+='<div class="tw"><table><thead><tr><th>Lecture</th><th>Score</th></tr></thead><tbody>'+keys.map(function(k){var t=GEO.byId[k];return '<tr><td><b>L'+t.num+' '+esc(t.title)+'</b></td><td>'+res[k].s+' / '+res[k].n+'</td></tr>'}).join("")+'</tbody></table></div>'}}
     h+=missed.length?'<p>Missed, now in Review:</p><ul>'+missed.map(function(q){return '<li>'+(o.mixed?topicChip(q)+' ':'')+esc(q.q)+'<br><b>'+esc(q.o[0])+'</b></li>'}).join("")+'</ul>':'<p>No mistakes. Try another set.</p>';
@@ -316,7 +322,7 @@ function renderTopic(t){
   el("whoH").textContent=t.cards.who||"Which one am I?";
   renderCards(t);
   /* mock */
-  el("mockL").textContent="Quick timed check: 7 questions, A/B/C/D, 5 minutes. A new random set each time, always with at least 2 questions on "+t.must+". Wrong answers go to Review.";
+  el("mockL").textContent=tx("mockLede","Quick timed check")+": 7 questions, A/B/C/D, 5 minutes. A new random set each time, always with at least 2 questions on "+t.must+". Wrong answers go to Review.";
   el("mockNote").textContent=t.mockNote||"The timed test only uses tested material. \"All questions\" also includes any extras.";
   el("quiz-mock").innerHTML="";
   /* sheet */
@@ -794,10 +800,10 @@ function testLectures(ts,st){
   var sets=(window.GEOApply?GEOApply.sets():[]).filter(function(s){return s.test===ts.id||ts.all});
   var semOfTopic={};sets.forEach(function(s){if(s.topic)semOfTopic[s.topic]=+String(s.id).replace(/\D/g,"")});
   var items=[],seen={};
-  st.list.forEach(function(t){var n=semOfTopic[t.id];if(n)seen[n]=1;items.push({n:n||t.num,html:topicTile(t).replace('<span class="tn">Lecture '+t.num+'</span>','<span class="tn">Topic '+t.num+'</span>')})});
+  st.list.forEach(function(t){var n=semOfTopic[t.id];if(n)seen[n]=1;items.push({n:n||t.num,html:topicTile(t).replace('<span class="tn">Lecture '+t.num+'</span>','<span class="tn">'+(TX.keepLecture?(n?tx("unit","Topic")+' '+n+' · ':'')+'Lecture ':tx("unit","Topic")+' ')+t.num+'</span>')})});
   sets.forEach(function(s,k){var n=+String(s.id).replace(/\D/g,"");if(s.topic&&GEO.byId[s.topic]&&st.list.indexOf(GEO.byId[s.topic])>=0)return;seen[n]=1;
-    items.push({n:n,html:'<button class="tile tc'+(((n-1)%6)+1)+'" data-go="ap-'+esc(s.id)+'"><span class="tn">Topic '+n+'</span><span class="tt">'+esc(String(s.title).replace(/^Seminar \d+ · /,""))+'</span><span class="ts">Real seminar exercises with the formula sheet beside them. The lesson tabs come after the lecture slides are added.</span><span class="st">✏️ Exercises</span></button>'})});
-  (ts.planned||[]).forEach(function(p){if(seen[p.n])return;items.push({n:p.n,html:'<div class="tile planned"><span class="tn">Topic '+p.n+'</span><span class="tt">'+esc(p.title)+'</span><span class="ts">'+esc(p.sub)+'</span></div>'})});
+    items.push({n:n,html:'<button class="tile tc'+(((n-1)%6)+1)+'" data-go="ap-'+esc(s.id)+'"><span class="tn">'+tx("unit","Topic")+' '+n+'</span><span class="tt">'+esc(String(s.title).replace(/^Seminar \d+ · /,""))+'</span><span class="ts">'+tx("applyTile","Real seminar exercises with the formula sheet beside them.")+' The lesson tabs come after the lecture slides are added.</span><span class="st">✏️ Exercises</span></button>'})});
+  (ts.planned||[]).forEach(function(p){if(seen[p.n])return;items.push({n:p.n,html:'<div class="tile planned"><span class="tn">'+tx("unit","Topic")+' '+p.n+'</span><span class="tt">'+esc(p.title)+'</span><span class="ts">'+esc(p.sub)+'</span></div>'})});
   items.sort(function(a,b){return a.n-b.n});
   return '<h2 style="margin-top:20px">Lectures</h2><div class="tiles">'+items.map(function(x){return x.html}).join("")+'</div>';
 }
@@ -847,7 +853,7 @@ function renderHome(){
   }else{
     h+='<h2 style="margin-top:20px">Lectures</h2><div class="tiles">'+GEO.topics.map(topicTile).join("")+GEO.planned.map(function(p){return '<div class="tile planned"><span class="tn">Lecture '+p.n+'</span><span class="tt">'+esc(p.title)+'</span><span class="ts">'+esc(p.sub)+'</span></div>'}).join("")+'</div>';
   }
-  h+='<h2 style="margin-top:20px">Whole course</h2><div class="grid" style="margin-top:10px"><button class="mcard" data-go="exam"><b>Exam practice</b><small>Mixed questions from the lectures you pick, with a grade estimate</small></button>'+(window.GEOTick&&GEO.course.tickall?'<button class="mcard" data-go="tickall"><b>Tick all that apply</b><small>6 options, 1 to 6 correct, one wrong tick = 0. Like the real exam</small></button>':'')+'<button class="mcard" data-go="review"><b>Review all</b><small>'+S.review.filter(function(id){return ALL[id]}).length+' wrong answers to clear</small></button><button class="mcard" data-go="dict"><b>Dictionary</b><small>All '+tv+' terms, searchable</small></button>'+(GEO.byId.t1&&GEO.course.testsCard?'<button class="mcard" data-go="t1"><b>How the course works</b><small>Tests, grading, exam dates</small></button>':'')+'</div>';
+  h+='<h2 style="margin-top:20px">Whole course</h2><div class="grid" style="margin-top:10px"><button class="mcard" data-go="exam"><b>'+tx("examTitle","Exam practice")+'</b><small>Mixed questions from the lectures you pick, with a grade estimate</small></button>'+(window.GEOTick&&GEO.course.tickall?'<button class="mcard" data-go="tickall"><b>Tick all that apply</b><small>6 options, 1 to 6 correct, one wrong tick = 0. Like the real exam</small></button>':'')+'<button class="mcard" data-go="review"><b>Review all</b><small>'+S.review.filter(function(id){return ALL[id]}).length+' wrong answers to clear</small></button><button class="mcard" data-go="dict"><b>Dictionary</b><small>All '+tv+' terms, searchable</small></button>'+(GEO.byId.t1&&GEO.course.testsCard?'<button class="mcard" data-go="t1"><b>How the course works</b><small>Tests, grading, exam dates</small></button>':'')+'</div>';
   if(GEO.course.testsCard)h+='<div class="card"><h2>How the weekly tests work</h2><ul><li>5 minutes at the <b>start</b> of each lecture, about 7 A/B/C/D questions.</li><li>Only on the <b>previous</b> lecture, mostly facts from the lecture. Everything you need is in this hub.</li><li>Extra material (marked <i>not tested</i> here) is never in the test.</li><li>8 tests, the 2 worst are deleted, no retakes. Together they are <b>40 %</b> of your grade, the final exam <b>60 %</b>.</li></ul></div>';
   h+='<div class="card"><h2>Your data</h2><div id="syncbox" style="margin-bottom:10px"></div><p style="font-size:.95rem">Progress and wrong answers are saved in this browser'+(window.GEOSync?' (and synced to Firebase when signed in)':' only')+'.</p><button class="ghost" id="reset">Reset all my progress</button><span id="resetmsg" style="margin-left:10px;font-size:.9rem;color:var(--mute)"></span></div>';
   el("v-home").innerHTML=h;
@@ -879,8 +885,9 @@ function exIds(n){
   while(ids.length<n&&rest.length)ids.push(rest.pop());
   return shuffle(ids);
 }
-function exam(n,sec){quiz(el("quiz-exam"),exIds(n),{key:n===(GEO.course.exam||{n:40}).n?"examfull":null,seconds:sec,exam:true,mixed:true,again:function(){exam(n,sec)},reviewHash:"review"})}
-el("ex40").onclick=function(){var x=GEO.course.exam||{n:40,min:45};exam(x.n,x.min*60)};
+function exFmt(){var x=GEO.course.exam||CFG.exam||{},c=CFG.exam||{};return {n:x.n||40,min:x.min||45,key:x.key||c.key||"examfull"}}
+function exam(n,sec){var x=exFmt();quiz(el("quiz-exam"),exIds(n),{key:n===x.n?x.key:null,seconds:sec,exam:true,mixed:true,again:function(){exam(n,sec)},reviewHash:"review"})}
+el("ex40").onclick=function(){var x=exFmt();exam(x.n,x.min*60)};
 el("ex15").onclick=function(){exam(15,0)};
 el("exall").onclick=function(){exam(0,0)};
 /* dictionary */
@@ -903,7 +910,7 @@ el("dsearch").oninput=dictTable;
 function progress(){
   var t=CUR,st=tp(t.id),d=Object.keys(st.done).filter(function(k){return st.done[k]}).length,b=S.best[t.id+"-mock7"];
   var sb=el("startbig");if(sb){var all=d>=t.steps.length;
-    sb.innerHTML=(hasApply(t)?'<button data-v="apply">✏️ Apply: real seminar exercises<small>Formula sheet next to each task. Find the value, interpret it, earn XP.</small></button>':'')+'<button data-v="learn"'+(hasApply(t)?' class="sec"':'')+'>▶ '+(d===0?"Start learning":all?"Learn it again":"Continue learning")+'<small>'+(d===0?"Step 1 of "+t.steps.length+", in short bits":all?"All "+t.steps.length+" steps done ✓":"Step "+(st.step+1)+" of "+t.steps.length)+'</small></button><button class="sec" data-quick>⚡ Quick 5 questions<small>2 minutes, no timer. Easiest way in.</small></button><button class="sec" data-v="'+(t.mastery?"mastery":"games")+'">'+(t.mastery?'🏆 Mastery '+mStarsTxt(t)+'<small>Repeat everything until you know it cold</small></button><button class="sec" data-v="games">':'')+'🎮 Games<small>Lightning round, match pairs, type it</small></button>';}
+    sb.innerHTML=(hasApply(t)?'<button data-v="apply">✏️ '+tx("applyStart","Apply: real seminar exercises")+'<small>'+tx("applyStartSub","Formula sheet next to each task. Find the value, interpret it, earn XP.")+'</small></button>':'')+'<button data-v="learn"'+(hasApply(t)?' class="sec"':'')+'>▶ '+(d===0?"Start learning":all?"Learn it again":"Continue learning")+'<small>'+(d===0?"Step 1 of "+t.steps.length+", in short bits":all?"All "+t.steps.length+" steps done ✓":"Step "+(st.step+1)+" of "+t.steps.length)+'</small></button><button class="sec" data-quick>⚡ Quick 5 questions<small>2 minutes, no timer. Easiest way in.</small></button><button class="sec" data-v="'+(t.mastery?"mastery":"games")+'">'+(t.mastery?'🏆 Mastery '+mStarsTxt(t)+'<small>Repeat everything until you know it cold</small></button><button class="sec" data-v="games">':'')+'🎮 Games<small>Lightning round, match pairs, type it</small></button>';}
   var rv=S.review.filter(function(id){return ALL[id]&&ALL[id].t===t.id}).length;
   el("progress").innerHTML='<button class="mcard" data-v="learn"><b>Learn, step by step</b><small>'+d+' of '+t.steps.length+' steps done</small></button><button class="mcard" data-v="cards"><b>'+esc(t.cards.tab)+'</b><small>Flip, then play "'+esc(t.cards.who||"Which one am I?")+'"</small></button><button class="mcard" data-v="games"><b>Games</b><small>'+(S.games[t.id+"-tf"]?'Lightning best '+S.games[t.id+"-tf"]:'Quick 5, lightning round, match, type it')+'</small></button><button class="mcard" data-v="mock"><b>Mock test</b><small>'+(b?'Best '+b.s+' / '+b.n:'Not tried yet')+'</small></button><button class="mcard" data-v="review"><b>Review</b><small>'+rv+' to clear</small></button><button class="mcard" data-v="vocab"><b>Vocabulary</b><small>'+t.VOC.length+' terms: flashcards, quiz, dictionary</small></button><button class="mcard" data-v="names"><b>'+esc(t.names.tab)+'</b><small>'+esc(t.names.small||"What you need to know")+'</small></button>';
 }
@@ -1212,6 +1219,21 @@ document.addEventListener("keydown",function(e){if(el("v-mastery").hidden)return
     /* a button clicked with the mouse must not swallow the next Enter */
     var b=e.target.closest("button");if(b&&e.detail&&document.activeElement===b)b.blur();
   },true);
+  /* Enter in a lesson: go to the next unanswered question, else open the next bit or step (which scrolls there) */
+  function lessonNext(){
+    var v=document.getElementById("v-learn");if(!v||v.hidden)return false;
+    var art=v.querySelector(".step:not([hidden])");if(!art)return false;
+    function go(x){host=null;x.scrollIntoView({behavior:"smooth",block:"center"});return true}
+    var open=Array.prototype.slice.call(art.querySelectorAll(".chk")).filter(function(c){var f=c.querySelector(".fb");return f&&f.hidden&&shown(c)})[0];
+    if(open)return go(open);
+    var b=art.querySelector(".bitebar [data-more],.bitebar [data-stepnext]");
+    if(b&&shown(b)){
+      if(!b.disabled){host=null;b.click();return true}
+      var d=art.querySelector(".sdwrap");return d&&shown(d)?go(d):false;
+    }
+    var nx=document.getElementById("next");if(nx&&shown(nx)){host=null;nx.click();return true}
+    return false;
+  }
   window.addEventListener("hashchange",function(){clear();host=null});
   document.addEventListener("keydown",function(e){
     if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||e.defaultPrevented)return;
@@ -1223,9 +1245,10 @@ document.addEventListener("keydown",function(e){if(el("v-mastery").hidden)return
       b.scrollIntoView({block:"nearest"});return;
     }
     if(e.key!=="Enter")return;
-    if(pick){var p=pick;clear();if(!p.disabled&&shown(p)){e.preventDefault();p.click();return}}
+    if(pick){var p=pick;clear();if(!p.disabled&&shown(p)){e.preventDefault();p.click();var q=p.closest(".chk"),fb=q&&q.querySelector(".fb");if(fb&&shown(fb))fb.scrollIntoView({behavior:"smooth",block:"nearest"});return}}
     if(t&&t.closest&&t.closest("button:not([disabled]),a,summary,.gl"))return;
-    var n=nextBtn();if(n){e.preventDefault();n.click()}
+    var n=nextBtn();if(n){e.preventDefault();n.click();return}
+    if(lessonNext())e.preventDefault();
   });
 })();
 
@@ -1242,13 +1265,36 @@ el("focusbtn").onclick=function(e){e.stopPropagation();el("focuspanel").hidden=!
 el("focuspanel").onclick=function(e){e.stopPropagation();var b=e.target.closest("[data-min]");if(b)fsStart(+b.getAttribute("data-min"))};
 el("focusstop").onclick=function(e){e.stopPropagation();fsStop();el("focuspanel").hidden=true};
 document.addEventListener("click",function(){var p=el("focuspanel");if(p&&!p.hidden)p.hidden=true});
+/* day / night button: your choice is saved; until you choose, the device setting decides */
+(function(){
+  var b=el("themebtn"),root=document.documentElement,mq=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");
+  if(!b)return;
+  function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":!!(mq&&mq.matches)}
+  function metaColor(dark){var m=document.querySelector('meta[name=theme-color][media*="'+(dark?"dark":"light")+'"]');return m?m.content:(dark?"#10161A":"#F2F4F5")}
+  function paint(){
+    var d=isDark();b.textContent=d?"☀️":"🌙";b.title=d?"Switch to light mode":"Switch to dark mode";b.setAttribute("aria-label",b.title);
+    if(root.getAttribute("data-theme")){ /* a chosen theme also colours the phone's browser bar */
+      var m=document.querySelector("meta[name=theme-color][data-manual]");
+      if(!m){m=document.createElement("meta");m.name="theme-color";m.setAttribute("data-manual","1");document.head.insertBefore(m,document.head.querySelector("meta[name=theme-color]"))}
+      m.content=metaColor(d);
+    }
+  }
+  b.onclick=function(e){
+    e.stopPropagation();var next=isDark()?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("ecoHub.theme",next)}catch(x){}
+    paint();
+  };
+  if(mq&&mq.addEventListener)mq.addEventListener("change",function(){if(!root.getAttribute("data-theme"))paint()});
+  paint();
+})();
 
 /* ---------- tabs + routing ---------- */
 var TVIEWS=["start","learn","cards","games","mock","review","sheet","names","vocab"];
 function hasApply(t){return !!(t&&window.GEOApply&&GEOApply.has(t))}
 function tv(t){var a=hasApply(t)?["apply"]:[];return t&&t.mastery?["start"].concat(a,["learn","mastery"],TVIEWS.slice(2)):["start"].concat(a,TVIEWS.slice(1))}
 function tabsFor(t){
-  if(!t)return [["home","🏠 Home"],["exam","🎓 Exam practice"]].concat(window.GEOTick&&GEO.course.tickall?[["tickall","☑️ Tick all"]]:[]).concat([["review",'Review<span class="badge" id="rbadge" hidden>0</span>'],["dict","Dictionary"]]);
+  if(!t)return [["home","🏠 Home"],["exam",tx("examNav","🎓 Exam practice")]].concat(window.GEOTick&&GEO.course.tickall?[["tickall","☑️ Tick all"]]:[]).concat([["review",'Review<span class="badge" id="rbadge" hidden>0</span>'],["dict","Dictionary"]]);
   return [[t.id,"📍 Overview"]].concat(hasApply(t)?[[t.id+"-apply","✏️ Apply"]]:[]).concat([[t.id+"-learn","📖 Learn"]]).concat(t.mastery?[[t.id+"-mastery","🏆 Mastery"]]:[]).concat([[t.id+"-cards","🃏 "+esc(t.cards.tab)],[t.id+"-games","🎮 Games"],[t.id+"-mock","📝 Mock test"],[t.id+"-review",'🔁 Review<span class="badge" id="rbadge" hidden>0</span>'],[t.id+"-sheet","📄 Cheat sheet"],[t.id+"-names","🔤 "+esc(t.names.tab)],[t.id+"-vocab","📚 Vocabulary"]]);
 }
 var tabsKey=null;
@@ -1279,6 +1325,7 @@ function show(h){
     if(v==="review")review();if(v==="start")progress();if(v==="games")gamesInit();if(v==="mastery")masteryInit();
     S.last=t.id+(v==="start"?"":"-"+v);save();
     contBar(t,v);
+    if(window.GEOSlides)GEOSlides.update(t);
     return;
   }
   var stm=/^study-([a-z0-9]+)$/.exec(h);
@@ -1302,7 +1349,7 @@ function show(h){
     return;
   }
   if(["exam","review","dict","tickall"].indexOf(h)<0)h="home";
-  CUR=null;document.body.setAttribute("data-topic","home");
+  CUR=null;document.body.setAttribute("data-topic","home");if(window.GEOSlides)GEOSlides.update(null);
   el("contbar").hidden=true;
   drawTabs(null,h);showView(h);window.scrollTo(0,0);
   if(h==="home")renderHome();
@@ -1311,7 +1358,7 @@ function show(h){
   if(h==="dict"){dictInit();el("foot").innerHTML=""}
   if(h==="tickall"){if(window.GEOTick)GEOTick.open(el("v-tickall"));el("foot").innerHTML=""}
 }
-var TLAB={start:"Overview",apply:"Apply: seminar exercises",learn:"Learn, step by step",mastery:"Mastery",games:"Games",mock:"Mock test",review:"Review",sheet:"Cheat sheet",vocab:"Vocabulary"};
+var TLAB={start:"Overview",apply:tx("applyTab","Apply: seminar exercises"),learn:"Learn, step by step",mastery:"Mastery",games:"Games",mock:"Mock test",review:"Review",sheet:"Cheat sheet",vocab:"Vocabulary"};
 function contBar(t,v){
   var bar=el("contbar");if(v==="learn"){bar.hidden=true;return}
   var TV=tv(t),i=TV.indexOf(v),label,target;

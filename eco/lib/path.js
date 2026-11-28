@@ -1,3 +1,4 @@
+/* Generated from hub-kit/engine, edit there (then run: node ~/Projects/hub-kit/tools/build.js engines). */
 /* Study path: "Start studying" walks through a whole test in small steps, one at a time.
    Data: courses/<course>/path/<test>.json = { id, title, units: [{ id, title, sub, bites: [...] }] }
    Bite types:
@@ -6,9 +7,11 @@
      example   { id, title, intro, steps: [{ html }] } a worked example, revealed one step at a time
      quiz      { id, q, options, right, why }          quick check, retry until right
      exercise  { set, ex }                             a real seminar exercise (lib/apply.js), one question at a time
-   Progress: localStorage "ecoHub.path" = { done: { biteId: 1 }, cur: { pathId: index } }. */
+   Progress: localStorage "<prefix>.path" = { done: { biteId: 1 }, cur: { pathId: index } }. */
 (function () {
   "use strict";
+  var CFG = {"course":{"path":"courses/eco/course.json","title":"Eco Hub","code":"","subtitle":"ČZU Prague · Fundamentals of Ecology","intro":"Fundamentals of Ecology in one place: step-by-step lessons, flashcards, tick-all-that-apply drills, mock tests and review.","footer":"Built from the Fundamentals of Ecology course material of Martin Bulla and Peter Mikula (ČZU Prague).","testsCard":false},"levels":["Consumer","Budget line","Utility","Demand","Elasticity","Marginal cost","MR = MC","Break-even","Market maker","Oligopolist","Economist"],"exam":{"key":"examfull"}}, TX = CFG.text || {};
+  function tx(k, d) { return TX[k] != null ? TX[k] : d; }
   var KEY = "ecoHub.path";
   var P = { done: {}, cur: {} };
   try { var raw = JSON.parse(localStorage.getItem(KEY) || "null"); if (raw && typeof raw === "object") { if (raw.done && typeof raw.done === "object") P.done = raw.done; if (raw.cur && typeof raw.cur === "object") P.cur = raw.cur; } } catch (e) {}
@@ -76,7 +79,7 @@
     var it = FLAT[i], u = it.u, n = u.bites.length, k = Math.min(it.bi + 1, n), p = pct();
     var set = window.GEOApply && GEOApply.setById(u.id), topic = set && set.topic && GEO.byId && GEO.byId[set.topic] ? set.topic : null;
     return '<div class="pt-head"><div class="pt-top"><button type="button" class="ghost pt-map-btn" data-pmap>☰ All steps</button>' + (topic ? '<button type="button" class="ghost" data-go="' + esc(topic) + '">📖 Full lesson</button>' : "") + '<span class="pt-unit">' + esc(u.title) + '</span></div>' +
-      '<div class="pt-bars"><div class="pt-bar" title="This seminar"><i style="width:' + Math.round((it.bi) / n * 100) + '%"></i></div><span class="pt-cnt">' + (it.b.type === "unitdone" ? "Done" : "Step " + k + " of " + n) + "</span></div>" +
+      '<div class="pt-bars"><div class="pt-bar" title="' + tx("pathBar", "This seminar") + '"><i style="width:' + Math.round((it.bi) / n * 100) + '%"></i></div><span class="pt-cnt">' + (it.b.type === "unitdone" ? "Done" : "Step " + k + " of " + n) + "</span></div>" +
       '<p class="pt-all">Whole ' + esc(PATH.short || PATH.title) + ": " + p + " % done</p></div>";
   }
 
@@ -85,7 +88,7 @@
     var it = FLAT[i], b = it.b, h = head(i), body = "", done = isDone(it);
     stepDone = done || b.type === "read" || b.type === "formulas" || b.type === "unitdone";
     if (b.type === "read") body = '<div class="pt-card"><p class="pt-kind">💡 Idea</p><h2>' + esc(b.title) + "</h2>" + b.html + "</div>";
-    else if (b.type === "formulas") body = '<div class="pt-card"><p class="pt-kind">∑ Formulas you will use</p><h2>' + esc(b.title) + "</h2>" + (b.html || "") + '<div class="pt-fx"></div><p class="pt-note">There is no formula sheet in the test, so learn these by heart. Tap ∑ Formulas at the top any time.</p></div>';
+    else if (b.type === "formulas") body = '<div class="pt-card"><p class="pt-kind">∑ Formulas you will use</p><h2>' + esc(b.title) + "</h2>" + (b.html || "") + '<div class="pt-fx"></div><p class="pt-note">' + tx("pathFormulasNote", "There is no formula sheet in the test, so learn these by heart. Tap ∑ Formulas at the top any time.") + '</p></div>';
     else if (b.type === "example") {
       body = '<div class="pt-card"><p class="pt-kind">👀 Worked example</p><h2>' + esc(b.title) + "</h2>" + (b.intro ? b.intro : "") + '<ol class="pt-steps">';
       b.steps.forEach(function (s, j) { body += '<li class="pt-st"' + (done || j === 0 ? "" : " hidden") + ">" + s.html + "</li>"; });
@@ -173,7 +176,7 @@
         var el = document.getElementById(id); if (!el) return;
         var d = r[0], fl = flatten(d), save0 = [PATH, FLAT]; PATH = d; FLAT = fl;
         var p = pct(), i = cur(), it = FLAT[i], started = Object.keys(P.done).length > 0 || p > 0;
-        el.querySelector(".pt-cta-sub").textContent = started ? "Continue: " + it.u.title + " · " + p + " % of " + (d.short || d.title) + " done" : d.units.length + " topics in small steps: " + (d.steps || "read the idea, then check yourself");
+        el.querySelector(".pt-cta-sub").textContent = started ? "Continue: " + it.u.title + " · " + p + " % of " + (d.short || d.title) + " done" : (TX.pathSeminars ? "Seminars " + d.units.map(function (u) { return u.id.replace("s", ""); }).join(", ") : d.units.length + " topics") + " in small steps: " + (d.steps || tx("pathSteps", "read the idea, then check yourself"));
         el.querySelector(".pt-cta-go").textContent = (started ? "▶ Continue studying for " : "▶ Start studying for ") + (d.short || d.title);
         el.querySelector(".pt-cta-bar i").style.width = p + "%";
         if (save0[0] && save0[0].id !== d.id) { PATH = save0[0]; FLAT = save0[1]; }

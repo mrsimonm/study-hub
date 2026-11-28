@@ -1,0 +1,42 @@
+{
+  "_help": "Settings for the shared lesson engine (hub-kit/engine). Run: node ~/Projects/hub-kit/tools/build.js engines eco-hub",
+  "prefix": "ecoHub",
+  "modules": [
+    "path",
+    "tickall"
+  ],
+  "course": {
+    "path": "courses/eco/course.json",
+    "title": "Eco Hub",
+    "code": "",
+    "subtitle": "ČZU Prague · Fundamentals of Ecology",
+    "intro": "Fundamentals of Ecology in one place: step-by-step lessons, flashcards, tick-all-that-apply drills, mock tests and review.",
+    "footer": "Built from the Fundamentals of Ecology course material of Martin Bulla and Peter Mikula (ČZU Prague).",
+    "testsCard": false
+  },
+  "levels": [
+    "Consumer",
+    "Budget line",
+    "Utility",
+    "Demand",
+    "Elasticity",
+    "Marginal cost",
+    "MR = MC",
+    "Break-even",
+    "Market maker",
+    "Oligopolist",
+    "Economist"
+  ],
+  "exam": {
+    "key": "examfull"
+  },
+  "html": {
+    "brandT": "Eco Hub",
+    "brandS": "ČZU · Fundamentals of Ecology",
+    "examH1": "Exam practice",
+    "examLede": "Questions mixed from every lecture you pick. The real exam is a Moodle quiz on campus: 19 questions, 10 minutes, 20 points, at least 14 to pass. Your course grade combines the exam with your symposium presentation.",
+    "examBtn": "Real format: 19 questions, 10 minutes",
+    "examNote": "The real exam also has \"tick all that apply\" questions (6 options, 1 to 6 correct, one wrong tick = 0 points). Practise those in ☑️ Tick all.",
+    "sheetLede": "The whole lecture on one page. Keep it for the test and the oral exam. Test mode blurs the answers: tap one to reveal it."
+  }
+}
