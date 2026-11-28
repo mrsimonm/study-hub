@@ -2,10 +2,10 @@
 // Study Hub offline support: caches the hub shell and every subject listed in subjects.json.
 // Bump V when you change root shell files or switcher.js. Content files (json, md, js, html)
 // are fetched fresh when online and served from cache when offline.
-const V = "study-hub-ee1a2bf2";
+const V = "study-hub-7b9e95f3";
 const SHELL = [
   "./", "./index.html", "./switcher.js", "./manifest.webmanifest",
-  "./lib/firebase-config.js", "./lib/firebase-sync.js", "./lib/cat.js", "./lib/stats.js",
+  "./lib/firebase-config.js", "./lib/firebase-sync.js", "./lib/cat.js", "./lib/stats.js", "./lib/focus.js",
   "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",
   /* HUB:BEGIN */
   "./bio/", "./bio/index.html", "./bio/app.js", "./bio/lib/cat.js",
