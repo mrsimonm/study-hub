@@ -318,5 +318,23 @@
    "Natural selection needs variation, differential reproduction and {heredity|migration|isolation|mutation}."
   ]
  ],
- "id": "t1"
+ "id": "t1",
+  "explain": {
+    "oîkos": "The Greek word for house; it gives ecology its \"eco\" part.",
+    "logía": "The Greek word for study; it gives ecology its \"-logy\" ending.",
+    "Darwin": "He saw individuals competing with each other as what drives natural selection.",
+    "Wallace": "He saw the environment as what drives selection; also a pioneer of biogeography.",
+    "Aristotle": "Ancient Greek thinker (384–322 BC), one of the early thinkers about ecology.",
+    "Theophrastus": "Ancient Greek thinker (371–287 BC), listed with Aristotle as an early ecological thinker.",
+    "Linnaeus": "Father of modern taxonomy, the classifying of species; wrote of an \"economy of nature\".",
+    "Humboldt": "Founder of biogeography, the study of where living things are found.",
+    "Ternate essay": "The essay Wallace sent to Darwin, which reached him on 18 June 1858.",
+    "Linnean Society": "The society where both men's work was read together on 1 July 1858.",
+    "Driving force of selection": "Darwin saw competition between individuals driving selection; Wallace saw the environment.",
+    "variation": "Individuals differ in their traits, so selection has something to choose between.",
+    "differential reproduction": "Individuals with some traits leave more offspring than others.",
+    "heredity": "Traits are passed from parents to their offspring.",
+    "modes": "The three patterns selection can take: directional, stabilising and disruptive.",
+    "Fundamental vs realized": "Fundamental is where a species could live; realized is what it actually occupies."
+  }
 }

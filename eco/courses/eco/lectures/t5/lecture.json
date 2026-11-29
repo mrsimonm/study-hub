@@ -258,5 +258,24 @@
    "Oli et al. found declines come mainly from lower survival before {weaning|winter|birth|migration}."
   ]
  ],
- "id": "t5"
+ "id": "t5",
+  "explain": {
+    "lethal": "The predator effect that kills the prey.",
+    "non-lethal": "Effects on prey without killing, such as stress or changed behaviour.",
+    "9–11 years": "The length of one boom-and-crash cycle of the hare population.",
+    "1 Primary producers": "Plants, the first level: they make the food the others depend on.",
+    "2 Primary consumers": "Hares, the second level: they eat the plants.",
+    "3 Secondary consumers": "Predators, the third level: they eat the hares.",
+    "food addition": "A treatment giving hares extra food, to test bottom-up control.",
+    "predator exclusion": "A treatment fencing out mammal predators, to test top-down control.",
+    "both": "A treatment with extra food and fenced-out predators at the same time.",
+    "top-down": "Control from above: predators limit how many prey there are.",
+    "bottom-up": "Control from below: food supply limits how many herbivores there can be.",
+    "Both together ≈ 11×": "With extra food and no mammal predators, hare density rose about elevenfold.",
+    "interact": "The effect of food depends on predation, and the other way round.",
+    "The decline still came": "Even in treated plots hares still crashed; the decline was only delayed.",
+    "reduced survival, mainly before weaning": "Hare numbers fall mainly because young die more often before they stop nursing.",
+    "Verdict": "The overall conclusion on what drives the hare cycle.",
+    "Predation plays a major role, but food and demography are also essential.": "Predators matter a lot, but cannot explain the hare cycle on their own."
+  }
 }

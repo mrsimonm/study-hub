@@ -239,5 +239,25 @@
    "Wild mammals weigh less than {livestock|wild birds|insects|fungi}."
   ]
  ],
- "id": "t10"
+ "id": "t10",
+  "explain": {
+    "154": "The number of studies that remained after screening and were synthesised.",
+    "45,162 studies": "The number of studies first screened for the synthesis.",
+    "gigatons of carbon": "The unit used: billions of tonnes of carbon in living things.",
+    "Direct vs indirect": "Direct drivers change ecosystems immediately; indirect ones are the human processes behind them.",
+    "terrestrial": "The land realm, one of the three compared for drivers of loss.",
+    "freshwater": "The realm of rivers, lakes and other non-salty water.",
+    "marine": "The sea realm, one of the three compared for drivers of loss.",
+    "Plants": "By far the largest share of Earth's biomass, about 450 Gt C.",
+    "Bacteria": "The second largest group, about 70 Gt C.",
+    "Fungi": "About 12 Gt C of Earth's biomass.",
+    "Archaea": "Single-celled microbes without a nucleus, separate from bacteria; about 7 Gt C.",
+    "Protists": "Mostly single-celled organisms with a nucleus; about 4 Gt C.",
+    "Animals": "Only about 2 Gt C, a tiny share of all biomass.",
+    "0.1": "Livestock biomass in Gt C, more than humans and far more than wild mammals.",
+    "0.06": "Human biomass in Gt C, below livestock but far above wild mammals.",
+    "0.007": "Wild mammal biomass in Gt C, much less than humans or livestock.",
+    "0.002": "Wild bird biomass in Gt C, the smallest of these four.",
+    "82.5 %": "The estimated drop in wild mammal biomass."
+  }
 }

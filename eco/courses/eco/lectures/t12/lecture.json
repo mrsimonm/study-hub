@@ -277,5 +277,20 @@
    "The Ten Principles were written by {ECSA|IUCN|GBIF|NASA}."
   ]
  ],
- "id": "t12"
+ "id": "t12",
+  "explain": {
+    "1900": "The year modern mass participation began.",
+    "filter for quality": "Keep only reliable data, such as complete checklists with limited, known effort.",
+    "model the observation process": "Account statistically for how data were collected, so bias is not mistaken for nature.",
+    "Haklay's levels": "A four-level scale of how deeply volunteers take part in research.",
+    "Christmas Bird Count": "A bird count proposed by Frank Chapman that started modern mass citizen science.",
+    "Silvertown 2009": "The \"A new dawn\" paper on modern citizen science.",
+    "all, not a privileged few": "Anyone can take part, not just an elite.",
+    "Fraisl et al. 2022": "The \"new standard\" paper: citizen science is now a standard method.",
+    "explicit effort": "Observers record start time and duration, so you know how hard they looked.",
+    "50 %+": "Volunteers supply more than half of GBIF's data.",
+    "Volunteer data are biased": "Records cluster in easy places and times and come heavily from a few people.",
+    "participant feedback": "One of the principles: volunteers hear back about their contributions and results.",
+    "Participatory science": "The level where volunteers help define the research problem."
+  }
 }

@@ -245,5 +245,21 @@
    "Future losses already committed by past damage are an extinction {debt|rate|wave|pulse}."
   ]
  ],
- "id": "t9"
+ "id": "t9",
+  "explain": {
+    "2 E/MSY": "The background rate used: 2 extinctions per million species-years.",
+    "Ceballos 2015": "The study saying we are entering a mass extinction, judged by extinction rate.",
+    "rate": "Their yardstick: how fast species vanish compared with the natural background pace.",
+    "Wiens & Saban 2025": "The study saying this is not yet a mass extinction, judged by total loss.",
+    "total loss": "Their yardstick: the overall share of species already gone.",
+    "75 %": "The minimum share of species lost for an event to count as mass extinction.",
+    "highly conservative": "The strict scenario counting only officially extinct species.",
+    "conservative": "The scenario also counting species extinct in the wild or possibly extinct.",
+    "Two definitions, two answers": "The answer differs depending on whether you judge by rate or by total loss.",
+    "Defines mass extinction by": "Ceballos judges by rate against background; Wiens & Saban by 75 % total loss.",
+    "Answer": "Ceballos: yes, we are entering one. Wiens & Saban: not by total loss.",
+    "For": "The arguments supporting that a sixth mass extinction is underway.",
+    "Against": "The arguments that it is not (yet) a sixth mass extinction.",
+    "85 %": "The share of IUCN Red List species endangered by habitat loss and fragmentation."
+  }
 }

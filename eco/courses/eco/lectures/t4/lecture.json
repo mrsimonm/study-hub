@@ -248,5 +248,27 @@
    "Muir et al. 2024 analysed {62|12|154|1198} experimental studies."
   ]
  ],
- "id": "t4"
+ "id": "t4",
+  "explain": {
+    "Component": "An Allee effect where just one part of fitness gets worse at low density.",
+    "Demographic": "An Allee effect where the whole population's growth per individual drops at low density.",
+    "Strong": "An Allee effect with a threshold; below it the population shrinks toward extinction.",
+    "Weak": "An Allee effect that slows growth at low density, with no hard threshold.",
+    "not a curiosity, but a fundamental driver": "Allee effects really matter for population survival; they are not just an odd exception.",
+    "competitors": "Neighbours that use up the same resources, so crowding hurts.",
+    "partners": "Neighbours that help, for example with mating, safety or teamwork.",
+    "Mates": "With few neighbours it is harder to find a partner to reproduce with.",
+    "Safety": "Small groups protect each individual less from danger such as predators.",
+    "Teamwork": "With too few neighbours, cooperation suffers, as with pup survival in African wild dogs.",
+    "Changing habitat": "Bark beetles need enough individuals to change their habitat in their favour.",
+    "What drops at low density": "Component: one fitness measure drops. Demographic: growth per individual of the population drops.",
+    "one": "A single fitness measure, such as pup survival.",
+    "whole population": "Growth per individual measured across the entire population.",
+    "Not the same thing": "A drop in one fitness part need not mean the whole population grows less.",
+    "Stephens et al. 1999": "The paper that defined component and demographic Allee effects, without new data.",
+    "Muir et al. 2024": "A later meta-analysis that combined experimental studies on Allee effects.",
+    "62 experimental studies": "The amount of evidence Muir et al. pooled in their meta-analysis.",
+    "Group 2's verdict": "The overall conclusion about how much Allee effects matter.",
+    "Not a curiosity, but a fundamental driver.": "Allee effects can decide whether small, declining or harvested populations survive."
+  }
 }

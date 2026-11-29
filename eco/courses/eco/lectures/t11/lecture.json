@@ -236,5 +236,21 @@
    "Costanza valued nature's services at about {33|3|330|1.8} trillion dollars a year."
   ]
  ],
- "id": "t11"
+ "id": "t11",
+  "explain": {
+    "Instrumental": "Nature valued because it is useful to people, as a means to an end.",
+    "Relational": "Nature valued through the relationships and meaning people have with it.",
+    "US$33 trillion a year": "Costanza's 1997 estimate of what nature's services are worth each year.",
+    "1.8×": "Nature's estimated yearly value was about 1.8 times the global economy.",
+    "multiple ways of valuing": "Nature can be valued in several ways, not only with a price.",
+    "Regulating": "Benefits from nature controlling processes, like climate, floods and water cleaning.",
+    "Material": "Physical things nature provides, like crops, fish, timber and medicines.",
+    "Non-material": "Benefits you cannot hold, like recreation, beauty and cultural identity.",
+    "Intrinsic": "Value nature has in itself, whether or not anyone uses it.",
+    "Easy to mix up": "A warning to keep instrumental, relational and intrinsic value apart.",
+    "Costanza et al. 1997": "The study that put a money value on nature's services worldwide.",
+    "Díaz et al. 2018": "The paper that framed this as nature's contributions to people, valued in many ways.",
+    "service": "Seeing the bee's pollination as something useful delivered to people, with a price.",
+    "practice of care": "Seeing the bee as part of a relationship with obligations going both ways."
+  }
 }

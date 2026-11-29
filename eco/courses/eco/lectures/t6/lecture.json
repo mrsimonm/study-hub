@@ -239,5 +239,16 @@
    "Highly complex webs are not automatically {stable|diverse|large|connected}."
   ]
  ],
- "id": "t6"
+ "id": "t6",
+  "explain": {
+    "Network structure": "How the links in a food web are arranged: degree, modularity and motifs.",
+    "not automatically stable": "A web with many links can still be unstable.",
+    "Producers": "Organisms making their own food; here mainly the cyanobacterium Spirulina.",
+    "lesser flamingo": "A filter-feeding primary consumer that dominates the primary consumers by biomass.",
+    "great white pelican": "A secondary consumer that eats the soda tilapia.",
+    "Higher consumers": "The top level here: birds of prey and marabou storks.",
+    "Does complexity build biodiversity?": "The question of whether many links make an ecosystem richer and steadier.",
+    "alternative prey routes": "Predators can switch to other food if one prey runs short.",
+    "species introductions": "A human cause of rewiring: new species arrive and change who interacts with whom."
+  }
 }

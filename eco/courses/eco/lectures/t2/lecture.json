@@ -271,5 +271,21 @@
    "In a paper, interpretations belong in the {Discussion|Methods|Introduction|Results}."
   ]
  ],
- "id": "t2"
+ "id": "t2",
+  "explain": {
+    "gigantism": "Small species evolving a bigger body size on islands.",
+    "dwarfism": "Large species evolving a smaller body size on islands.",
+    "Memory hook": "A trick linking each rule's first letter to what it is about.",
+    "small species get bigger": "Island populations of small animals end up larger than their mainland relatives.",
+    "large species get smaller": "Island populations of large animals end up smaller than their mainland relatives.",
+    "generally holds": "Overall, the island rule pattern does show up.",
+    "context- and lineage-dependent": "How strong the rule is depends on the situation and the group of species.",
+    "methods matter": "Results differ depending on whether the analysis accounts for evolutionary relationships.",
+    "What is known": "The abstract's background statement, which matches the paper's Introduction.",
+    "Data & statistics": "The abstract's part on how the study was done, matching Methods.",
+    "Main results": "The abstract's findings, matching the Results section.",
+    "Interpretations": "The abstract's explanation of what the findings mean, matching the Discussion.",
+    "number of different note types in a sequence of 50 notes": "How the study turned song complexity into a number that can be compared.",
+    "together": "Several factors combine to produce extreme complexity; no single one explains it."
+  }
 }

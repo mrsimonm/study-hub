@@ -250,5 +250,23 @@
    "More than {700|7|70000|70} new genera are described each year."
   ]
  ],
- "id": "t8"
+ "id": "t8",
+  "explain": {
+    "Mora et al. 2011": "The study that estimated total species numbers from patterns in higher taxa.",
+    "8.75 million": "Mora et al.'s estimate of the total number of species.",
+    "prokaryotes": "Organisms without a cell nucleus, such as bacteria, whose diversity is likely undercounted.",
+    "assumption of stagnation": "Mora's idea that discovery of higher groups had levelled off, which Wiens calls wrong.",
+    "Morphological": "The species concept that separates species by how they look.",
+    "Phylogenetic": "The species concept based on the smallest distinct branch descended from one ancestor.",
+    "Where the biological concept fails": "Cases where \"can they interbreed?\" cannot be used to separate species.",
+    "geographic isolation": "Separated populations never meet, so you cannot observe whether they could interbreed.",
+    "different counts": "The species total changes depending on which definition of species you use.",
+    "Body size distribution": "Robert May's method using animal body sizes: 10–50 million animals.",
+    "Latitudinal gradient": "Raven's method using how diversity changes with latitude: 3–5 million large organisms.",
+    "Known-to-unknown ratios": "Hodkinson and Casson's method scaling from known versus unknown species: 1.84–2.57 million insects.",
+    "Author accumulation curves": "The method estimating that 13–18 % of plants are still undiscovered.",
+    "extrapolated": "Extended the fitted trend beyond the known data to predict the total.",
+    "Limited DNA data": "Genetic data are scarce, and sequencing keeps revealing far more diversity.",
+    "Prokaryotes underestimated": "Their diversity is probably undercounted and may be a major part of total richness."
+  }
 }

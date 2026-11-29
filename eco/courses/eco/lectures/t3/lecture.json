@@ -242,5 +242,27 @@
    "Group 1 concluded that {multiple|zero|single|random} axes are needed."
   ]
  ],
- "id": "t3"
+ "id": "t3",
+  "explain": {
+    "Fast": "The end of the continuum where life is quick: breed early, die young.",
+    "Slow": "The end of the continuum where life is drawn out: breed late, live long.",
+    "multiple axes": "One fast–slow line cannot describe all the ways life histories differ.",
+    "age and size at maturity": "How old and how big an organism is when it can first reproduce.",
+    "parental investment": "What parents put into each offspring to help it survive and develop.",
+    "lifespan": "How long an individual lives from birth to death.",
+    "life-history strategy": "A particular combination of life-history traits, limited by trade-offs.",
+    "reproduction and development": "One side of the trade-off: time spent growing up and producing offspring.",
+    "survival": "The other side of the trade-off: time put into staying alive.",
+    "fast development, early maturation": "Fast species grow up quickly; slow species take longer to mature.",
+    "early reproduction, many offspring": "Fast species breed soon and a lot; slow ones later and less.",
+    "short lifespan, high mortality": "Fast species die young and often; slow species live long with low mortality.",
+    "fruit fly: 10–12 day life cycle": "A fast example, compared with the slow Przewalski's horse that lives about 20 years.",
+    "Group 1's answer": "The group's verdict: one fast–slow axis is not enough to describe life histories.",
+    "dominant axis": "The most important line of variation, though not the only one.",
+    "many organisms fall outside its predictions": "Lots of species do not fit what the fast–slow continuum would expect.",
+    "Reproductive and developmental patterns": "An extra axis: how species differ in the way they breed and grow up.",
+    "Altricial vs precocial": "Whether offspring are born helpless (altricial) or well developed (precocial).",
+    "Stearns (1977)": "The classic paper on this topic in the lecture.",
+    "Stott et al. (2024)": "The recent paper titled \"Life histories are not just fast or slow\"."
+  }
 }

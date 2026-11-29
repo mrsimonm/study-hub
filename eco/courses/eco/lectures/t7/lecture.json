@@ -289,5 +289,23 @@
    "Aquatic flora diversity peaks in {temperate|tropical|polar|desert} zones."
   ]
  ],
- "id": "t7"
+ "id": "t7",
+  "explain": {
+    "taxonomic": "Diversity measured by counting species: how many and how evenly spread.",
+    "functional": "Diversity measured by the roles species play, such as diet or body size.",
+    "phylogenetic": "Diversity measured by how much separate evolutionary history the species represent.",
+    "alpha": "The diversity found within one single ecological community.",
+    "beta": "How much communities differ from each other.",
+    "gamma": "The diversity across many communities taken together.",
+    "climate & energy": "Sunlight, temperature, rain and seasons: ranked as the main cause of the gradient.",
+    "point": "The smallest scale: the diversity in a single sample.",
+    "Problems in measuring it": "Difficulties: defining the area, sampling effort and different evolutionary rates.",
+    "Habitat area": "Bigger areas offer more niches, so they can hold more species.",
+    "Evolutionary history": "Over time, species gained by speciation minus species lost to extinction.",
+    "Biotic factors": "Interactions such as competition, predation and pollination that filter which species live locally.",
+    "sharper in cold periods": "The difference in diversity between equator and poles is steeper when climate is cold.",
+    "Parasites": "An exception: they do not seem to show more species toward the equator.",
+    "Aquatic flora": "Water plants are an exception, with the most species in temperate zones.",
+    "Secondary marine mammals and birds": "Mammals and birds that returned to the sea have more diversity toward the poles."
+  }
 }
