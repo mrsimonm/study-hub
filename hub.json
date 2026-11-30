@@ -6,6 +6,23 @@
   "description": "Bio Hub, Eco Hub and Geology Hub in one app: pick a subject, switch anytime, and grow one shared Study Cat.",
   "tagline": "ČZU Prague · All subjects in one place",
   "school": "ČZU",
-  "colors": { "background": "#10161A", "theme": "#10161A" },
-  "firebaseProject": "geo-hub-96426"
+  "colors": {
+    "background": "#10161A",
+    "theme": "#10161A"
+  },
+  "firebaseProject": "geo-hub-96426",
+  "tools": [
+    {
+      "id": "memo",
+      "name": "Memorisation",
+      "short": "Memo",
+      "icon": "🧠",
+      "href": "memo/",
+      "color": "var(--acc)",
+      "eyebrow": "Learn lists by heart",
+      "desc": "Learn a list step by step, then train it a few minutes a day so it sticks. First deck: the geological time scale.",
+      "note": "Owner only",
+      "only": []
+    }
+  ]
 }

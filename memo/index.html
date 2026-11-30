@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memorisation</title>
+<meta name="theme-color" content="#F2F4F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10161A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<!-- Memorisation: step-by-step drills for lists that have to be known in order.
+     Owner-only in the subject list (hub.json "tools"), but the page itself opens for anyone.
+     Progress is kept on this device only (localStorage "studyHub.memo.v1"). -->
+<style>
+:root{
+  --bg:#F2F4F5; --card:#FFFFFF; --soft:#E7ECEE; --ink:#16212A; --mute:#566673; --line:#D6DEE2;
+  --acc:#2F5D73; --acc-ink:#FFFFFF; --acc-soft:#E0ECF2;
+  --ok:#1A7F4B; --ok-soft:#DDF2E6; --no:#B3261E; --no-soft:#F9E0DE; --hint:#8A5A00; --hint-soft:#FFF1D1;
+  --font-d:"Fraunces", Georgia, serif; --font-b:"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#10161A; --card:#192228; --soft:#222D34; --ink:#E7EEF2; --mute:#A0B1BC; --line:#2E3C45;
+  --acc:#8CC4DC; --acc-ink:#0D161B; --acc-soft:#1A3240;
+  --ok:#5FD39A; --ok-soft:#173828; --no:#FF8A80; --no-soft:#3D1F1E; --hint:#F2C46B; --hint-soft:#3A2E14;
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--font-b)}
+h1,h2,h3{font-family:var(--font-d);line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:1.8rem}h2{font-size:1.3rem}h3{font-size:1.05rem}
+p{margin:0 0 10px}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+.top-in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.top-in b{font-family:var(--font-d);font-size:1.1rem}
+.back{text-decoration:none;font-weight:700;font-size:.92rem;border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:4px 12px;color:var(--ink)}
+.crumb{color:var(--mute);font-size:.88rem;margin-left:auto}
+main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 14px}
+.mute{color:var(--mute)}
+.small{font-size:.88rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:13px 20px;font-weight:700;background:var(--acc);color:var(--acc-ink);min-height:48px}
+.btn.wide{width:100%}
+.btn.ghost{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.linkbtn{border:0;background:none;color:var(--acc);text-decoration:underline;padding:4px 0;font-size:.9rem}
+.prog{display:flex;gap:6px;margin:0 0 14px}
+.prog i{flex:1;height:8px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.prog i.on{background:var(--acc);border-color:var(--acc)}
+.prog i.cur{background:var(--acc-soft);border-color:var(--acc)}
+.eyebrow{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--acc);font-weight:700;margin:0 0 4px}
+.names{list-style:none;padding:0;margin:12px 0;counter-reset:n}
+.names li{counter-increment:n;display:grid;grid-template-columns:2rem 1fr;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.names li:first-child{border-top:0}
+.names li::before{content:counter(n);grid-row:span 2;width:2rem;height:2rem;border-radius:99px;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;font-weight:700}
+.names b{font-size:1.15rem}
+.names span{color:var(--mute);font-size:.92rem}
+.hook{background:var(--hint-soft);border-left:4px solid var(--hint);border-radius:10px;padding:12px 14px;margin:12px 0}
+.hook small{display:block;color:var(--mute);font-size:.8rem;margin-top:6px}
+.slots{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.slots li{display:flex;align-items:center;gap:10px;min-height:46px;border:2px dashed var(--line);border-radius:10px;padding:6px 12px;color:var(--mute)}
+.slots li .n{font-weight:700;width:1.4rem;text-align:center;color:var(--mute)}
+.slots li.fill{border-style:solid;border-color:var(--ok);background:var(--ok-soft);color:var(--ink);font-weight:700}
+.slots li.next{border-color:var(--acc);color:var(--acc)}
+.slots li.gap{border-style:solid;border-color:var(--acc);background:var(--acc-soft);color:var(--acc);font-weight:700}
+.slots li.given{border-style:solid;border-color:var(--line);background:var(--soft);color:var(--ink)}
+.pool{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.chip{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:700;min-height:48px}
+.chip:hover{border-color:var(--acc)}
+.chip.no{border-color:var(--no);background:var(--no-soft);animation:shake .35s}
+.chip.hint{border-color:var(--hint);background:var(--hint-soft)}
+.chip.ok{border-color:var(--ok);background:var(--ok-soft)}
+.chip[disabled]{cursor:default}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion: reduce){.chip.no{animation:none}}
+.fb{min-height:1.6em;font-weight:700;margin:6px 0}
+.fb.good{color:var(--ok)}.fb.bad{color:var(--no)}
+.dots{display:inline-flex;gap:4px;vertical-align:middle;margin-left:6px}
+.dots i{width:12px;height:12px;border-radius:99px;border:2px solid var(--ok)}
+.dots i.on{background:var(--ok)}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:middle}
+th{background:var(--soft);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+td.lock{color:var(--mute);font-style:italic}
+@media (max-width:480px){.card{padding:14px 12px}table{font-size:.78rem}th,td{padding:5px 3px}th{font-size:.68rem;letter-spacing:.02em}}
+.parts{list-style:none;padding:0;margin:10px 0}
+.parts li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.parts li:first-child{border-top:0}
+.parts .st{width:1.6rem;text-align:center}
+.owner{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:20px 0 0;font-size:.9rem;color:var(--mute)}
+.owner code{font-size:.85rem;word-break:break-all;color:var(--ink);background:var(--soft);padding:2px 6px;border-radius:6px}
+.big{font-size:2.2rem;line-height:1;margin:0 0 8px}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="back" href="../?pick=1">← Subjects</a>
+  <b>🧠 Memorisation</b>
+  <span class="crumb" id="crumb"></span>
+</div></header>
+<main>
+  <div id="app" aria-live="polite"></div>
+  <div class="owner" id="owner" hidden></div>
+</main>
+
+<script>
+(function () {
+"use strict";
+
+/* ---------------- decks ----------------
+   A deck is a list of parts. Each part is learned on its own (oldest first), then recapped
+   together with every part learned before it, in the order of the real table ("tableOrder"). */
+var DECKS = [{
+  id: "geotime",
+  subject: "Geology",
+  title: "Geological time scale",
+  sub: "Lecture 9, slide 7 · the names in order, no years",
+  aidNote: "Name meanings are memory aids, not from the slides.",
+  parts: [
+    { id: "eons", title: "The 4 eons", level: "Eon", names: ["Hadean", "Archean", "Proterozoic", "Phanerozoic"],
+      hook: "<b>H · A · P · P</b>: it spells <b>HAPP</b>(y). And it is a story: hell → ancient → early life → life you can see.",
+      why: { Hadean: "Hades, the Greek underworld: a molten, hellish young Earth", Archean: "Greek “archaios” = ancient",
+             Proterozoic: "“earlier life”: only simple life so far", Phanerozoic: "“visible life”: animals and plants you can see. We live in it." } },
+    { id: "eras", title: "The 3 eras of the Phanerozoic", level: "Era", names: ["Paleozoic", "Mesozoic", "Cenozoic"],
+      hook: "<b>Old</b> life → <b>middle</b> life → <b>new</b> life. Paleo = old (like paleontology), meso = middle, ceno = new.",
+      why: { Paleozoic: "“old life”", Mesozoic: "“middle life”: the dinosaurs", Cenozoic: "“new life”: the mammals, then us" } },
+    { id: "meso", title: "Mesozoic periods", level: "Period", era: "Mesozoic", names: ["Triassic", "Jurassic", "Cretaceous"],
+      hook: "<b>T · J · C</b> = <b>T</b>heir <b>J</b>oints <b>C</b>reak. Jurassic (Park) sits in the middle.",
+      why: { Triassic: "rock in three (“tri”) layers in Germany", Jurassic: "the Jura mountains (France and Switzerland)", Cretaceous: "Latin “creta” = chalk" } },
+    { id: "ceno", title: "Cenozoic periods", level: "Period", era: "Cenozoic", names: ["Tertiary", "Quaternary"],
+      hook: "Just count: <b>Tertiary</b> = third, <b>Quaternary</b> = fourth.",
+      why: { Tertiary: "“third”", Quaternary: "“fourth”: the ice ages and today" } },
+    { id: "paleo", title: "Paleozoic periods", level: "Period", era: "Paleozoic", names: ["Cambrian", "Ordovician", "Silurian", "Devonian", "Carboniferous", "Permian"],
+      hook: "<b>C</b>amels <b>O</b>ften <b>S</b>it <b>D</b>own <b>C</b>arefully, <b>P</b>erhaps… <b>T</b>heir <b>J</b>oints <b>C</b>reak. The sentence runs straight on into the Mesozoic you already know.",
+      why: { Cambrian: "Cambria = the Latin name for Wales", Ordovician: "the Ordovices, an old tribe in Wales", Silurian: "the Silures, another tribe in Wales (O before S, like the alphabet)",
+             Devonian: "Devon, in England", Carboniferous: "“coal-bearing”: the coal forests", Permian: "the city of Perm, in Russia" } },
+    { id: "epochs", title: "Quaternary epochs", level: "Epoch", period: "Quaternary", names: ["Pleistocene", "Holocene"],
+      hook: "Ice ages first, then now. <b>Pleistocene</b> = “most recent” (the ice ages), <b>Holocene</b> = “wholly recent” (today).",
+      why: { Pleistocene: "“most recent”: the ice ages", Holocene: "“wholly recent”: today, since the last ice age" } }
+  ],
+  tableOrder: ["eons", "eras", "paleo", "meso", "ceno", "epochs"]
+}];
+
+/* ---------------- storage (this device only) ---------------- */
+var KEY = "studyHub.memo.v1";
+var S = { decks: {} };
+try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); if (p && p.decks) S = p; } } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function ds(id) { if (!S.decks[id]) S.decks[id] = { done: 0, miss: {}, days: {} }; return S.decks[id]; }
+function today() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function addMiss(st, name) { st.miss[name] = (st.miss[name] || 0) + 1; save(); }
+function easeMiss(st, name) { if (st.miss[name]) { st.miss[name]--; if (!st.miss[name]) delete st.miss[name]; save(); } }
+function logDay(st, kind) { var d = today(); st.days[d] = st.days[d] || {}; st.days[d][kind] = (st.days[d][kind] || 0) + 1; save(); }
+
+/* ---------------- helpers ---------------- */
+var app = document.getElementById("app"), crumb = document.getElementById("crumb");
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function scrambled(names) {
+  if (names.length < 2) return names.slice();
+  var s; do { s = shuffle(names); } while (s.join() === names.join());
+  return s;
+}
+function partById(deck, id) { for (var i = 0; i < deck.parts.length; i++) if (deck.parts[i].id === id) return deck.parts[i]; return null; }
+function learnedParts(deck) { return deck.parts.slice(0, ds(deck.id).done); }
+function inTableOrder(deck, parts) {
+  var ids = parts.map(function (p) { return p.id; });
+  return deck.tableOrder.filter(function (id) { return ids.indexOf(id) >= 0; }).map(function (id) { return partById(deck, id); });
+}
+function view(html) { app.innerHTML = html; window.scrollTo(0, 0); }
+function progBar(deck, cur) {
+  return '<div class="prog" aria-hidden="true">' + deck.parts.map(function (p, i) {
+    return '<i class="' + (i < ds(deck.id).done ? "on" : (i === cur ? "cur" : "")) + '"></i>';
+  }).join("") + "</div>";
+}
+function ctxFor(p) {
+  if (p.era) return "These are the periods of the " + p.era + ".";
+  if (p.period) return "These are the epochs of the " + p.period + ".";
+  if (p.level === "Era") return "These are the eras of the Phanerozoic.";
+  return "";
+}
+
+/* ---------------- the table (oldest at the top) ---------------- */
+function tableHTML(deck, showAll) {
+  var known = {};
+  (showAll ? deck.parts : learnedParts(deck)).forEach(function (p) { known[p.id] = true; });
+  function td(partId, name) { return known[partId] ? "<td><b>" + esc(name) + "</b></td>" : '<td class="lock">?</td>'; }
+  var E = "<td></td>", P = function (id) { return partById(deck, id); }, rows = [];
+  P("eons").names.slice(0, 3).forEach(function (n) { rows.push("<tr>" + td("eons", n) + E + E + E + "</tr>"); });
+  var first = true;
+  [["Paleozoic", "paleo"], ["Mesozoic", "meso"], ["Cenozoic", "ceno"]].forEach(function (ep) {
+    P(ep[1]).names.forEach(function (pn, k) {
+      var eon = first ? td("eons", "Phanerozoic") : E; first = false;
+      var era = k === 0 ? td("eras", ep[0]) : E;
+      if (pn === "Quaternary") {
+        P("epochs").names.forEach(function (en, j) {
+          rows.push("<tr>" + (j === 0 ? eon + era + td(ep[1], pn) : E + E + E) + td("epochs", en) + "</tr>");
+        });
+      } else rows.push("<tr>" + eon + era + td(ep[1], pn) + E + "</tr>");
+    });
+  });
+  return '<div class="tw"><table><thead><tr><th>Eon</th><th>Era</th><th>Period</th><th>Epoch</th></tr></thead><tbody>' + rows.join("") +
+    '</tbody></table></div><p class="small mute">Oldest at the top. The slide shows the same table upside down (youngest at the top).</p>';
+}
+
+/* ---------------- exercises ---------------- */
+/* Tap the names in order, oldest first. Calls done(mistakes). */
+function orderTask(host, part, opt, done) {
+  var names = part.names, pool = scrambled(names), next = 0, mistakes = 0, wrongHere = 0, st = ds(opt.deck.id);
+  host.innerHTML =
+    '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
+    '<p class="mute small">Tap them in order, <b>oldest first</b>.' + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
+    '<ol class="slots"></ol><div class="pool"></div><div class="fb" role="status"></div>' +
+    (opt.hint ? '<div class="hook">' + part.hook + "</div>" : '<button type="button" class="linkbtn showhook">Show the memory hook</button><div class="hook" hidden>' + part.hook + "</div>");
+  var slots = host.querySelector(".slots"), poolEl = host.querySelector(".pool"), fb = host.querySelector(".fb");
+  var hb = host.querySelector(".showhook");
+  if (hb) hb.onclick = function () { hb.hidden = true; hb.nextElementSibling.hidden = false; };
+  function draw() {
+    slots.innerHTML = names.map(function (n, i) {
+      return '<li class="' + (i < next ? "fill" : (i === next ? "next" : "")) + '"><span class="n">' + (i + 1) + "</span>" + (i < next ? esc(n) : (i === next ? "?" : "")) + "</li>";
+    }).join("");
+    poolEl.innerHTML = pool.map(function (n) {
+      return names.indexOf(n) < next ? "" : '<button type="button" class="chip" data-n="' + esc(n) + '">' + esc(n) + "</button>";
+    }).join("");
+  }
+  draw();
+  poolEl.onclick = function (ev) {
+    var b = ev.target.closest(".chip"); if (!b || b.disabled) return;
+    var n = b.getAttribute("data-n");
+    if (n === names[next]) {
+      next++; wrongHere = 0; fb.className = "fb good"; fb.textContent = "✓ " + n;
+      draw();
+      if (next === names.length) {
+        poolEl.innerHTML = "";
+        fb.textContent = mistakes ? "Done, with " + mistakes + " slip" + (mistakes > 1 ? "s" : "") + "." : "✓ Perfect, no slips!";
+        if (!mistakes) names.forEach(function (x) { easeMiss(st, x); });
+        setTimeout(function () { done(mistakes); }, mistakes ? 1100 : 800);
+      }
+    } else {
+      mistakes++; wrongHere++; addMiss(st, names[next]);
+      b.classList.remove("no"); void b.offsetWidth; b.classList.add("no");
+      fb.className = "fb bad"; fb.textContent = "✗ Not " + n + " yet. What comes " + (next === 0 ? "first" : "after " + names[next - 1]) + "?";
+      if (wrongHere >= 2) {
+        var right = poolEl.querySelector('.chip[data-n="' + names[next] + '"]');
+        if (right) right.classList.add("hint");
+      }
+    }
+  };
+}
+
+/* One name is missing from the ordered list: pick it. Calls done(correct). */
+function gapTask(host, part, opt, done) {
+  var names = part.names, idx = opt.idx != null ? opt.idx : Math.floor(Math.random() * names.length), want = names[idx], st = ds(opt.deck.id);
+  var same = [], diff = [];
+  opt.deck.parts.forEach(function (p) { if (p !== part) p.names.forEach(function (n) { (p.level === part.level ? same : diff).push(n); }); });
+  var choices = shuffle([want].concat(shuffle(same).concat(shuffle(diff)).slice(0, 3)));
+  host.innerHTML =
+    '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
+    '<p class="mute small">One is missing. Which name goes in the gap?</p>' +
+    '<ol class="slots">' + names.map(function (n, i) {
+      return '<li class="' + (i === idx ? "gap" : "given") + '"><span class="n">' + (i + 1) + "</span>" + (i === idx ? "?" : esc(n)) + "</li>";
+    }).join("") + '</ol><div class="pool"></div><div class="fb" role="status"></div><div class="after"></div>';
+  var poolEl = host.querySelector(".pool"), fb = host.querySelector(".fb"), after = host.querySelector(".after");
+  poolEl.innerHTML = choices.map(function (n) { return '<button type="button" class="chip" data-n="' + esc(n) + '">' + esc(n) + "</button>"; }).join("");
+  poolEl.onclick = function (ev) {
+    var b = ev.target.closest(".chip"); if (!b || b.disabled) return;
+    var n = b.getAttribute("data-n");
+    [].forEach.call(poolEl.querySelectorAll(".chip"), function (c) { c.disabled = true; if (c.getAttribute("data-n") === want) c.classList.add("ok"); });
+    if (n === want) {
+      easeMiss(st, want);
+      fb.className = "fb good"; fb.textContent = "✓ " + want;
+      setTimeout(function () { done(true); }, 800);
+    } else {
+      addMiss(st, want);
+      b.classList.add("no");
+      fb.className = "fb bad"; fb.textContent = "✗ It is " + want + ".";
+      after.innerHTML = '<div class="hook"><b>' + esc(want) + "</b>: " + esc(part.why[want] || "") + '</div><button type="button" class="btn">Next</button>';
+      after.querySelector(".btn").onclick = function () { done(false); };
+      after.querySelector(".btn").focus();
+    }
+  };
+}
+
+/* Several order tasks in a row; a part with slips goes once more to the end (at most 2 extra goes). */
+function recap(deck, parts, label, finishedFn) {
+  var queue = parts.map(function (p) { return { p: p, tries: 0 }; }), total = 0, n = 0;
+  function step() {
+    if (!queue.length) { finishedFn(total); return; }
+    var it = queue.shift(); n++;
+    view(progBar(deck, -1) + '<div class="card" id="h"></div>');
+    orderTask(app.querySelector("#h"), it.p, { deck: deck, label: label + " · " + n + (it.tries ? " (again)" : " of " + parts.length), ctx: ctxFor(it.p) }, function (m) {
+      total += m;
+      if (m && it.tries < 2) queue.push({ p: it.p, tries: it.tries + 1 });
+      step();
+    });
+  }
+  step();
+}
+
+/* ---------------- screens ---------------- */
+function home() {
+  crumb.textContent = "";
+  view("<h1>Memorisation</h1><p class=\"mute\">Learn a list in small parts, then train it for a few minutes a day so it sticks.</p>" +
+    DECKS.map(function (d) {
+      var st = ds(d.id);
+      var status = st.done >= d.parts.length ? "✓ Learned · train it daily" : (st.done ? "Part " + (st.done + 1) + " of " + d.parts.length + " next" : d.parts.length + " parts");
+      return '<div class="card"><p class="eyebrow">' + esc(d.subject) + "</p><h2>" + esc(d.title) + '</h2><p class="mute small">' + esc(d.sub) + "</p>" +
+        '<p class="small"><b>' + esc(status) + '</b></p><button type="button" class="btn" data-deck="' + esc(d.id) + '">Open</button></div>';
+    }).join(""));
+  [].forEach.call(app.querySelectorAll("[data-deck]"), function (b) {
+    b.onclick = function () { deckHome(DECKS.filter(function (d) { return d.id === b.getAttribute("data-deck"); })[0]); };
+  });
+}
+
+function trainedToday(st) { var t = st.days[today()]; return !!(t && t.train); }
+
+function deckHome(deck) {
+  var st = ds(deck.id), n = deck.parts.length, learned = st.done >= n;
+  crumb.textContent = deck.subject;
+  var weak = Object.keys(st.miss).sort(function (a, b) { return st.miss[b] - st.miss[a]; });
+  var parts = '<ul class="parts">' + deck.parts.map(function (p, i) {
+    return '<li><span class="st">' + (i < st.done ? "✅" : (i === st.done ? "👉" : "⬜")) + "</span><span>" + esc(p.title) + ' <span class="mute small">(' + p.names.length + ")</span></span></li>";
+  }).join("") + "</ul>";
+  var main = !learned
+    ? '<button type="button" class="btn wide" id="go">' + (st.done ? "Continue: part " + (st.done + 1) + " of " + n : "Start learning (about 30 min, in short parts)") + "</button>" +
+      (st.done ? '<p class="small mute" style="margin:10px 0 0">Or <button type="button" class="linkbtn" id="train">train the parts you already know</button>.</p>' : "")
+    : '<p class="small">' + (trainedToday(st) ? "✓ Trained today. Another short round never hurts." : "Train for about 5 minutes today so you don't forget.") + "</p>" +
+      '<button type="button" class="btn wide" id="train">Train (about 5 min)</button>';
+  view(progBar(deck, st.done) +
+    '<div class="card"><p class="eyebrow">' + esc(deck.subject) + "</p><h1>" + esc(deck.title) + '</h1><p class="mute small">' + esc(deck.sub) + "</p>" + main + "</div>" +
+    '<div class="card"><h3>The parts</h3>' + parts + "</div>" +
+    (weak.length ? '<div class="card"><h3>Your weak spots</h3><p class="small">' + weak.slice(0, 8).map(function (w) { return "<b>" + esc(w) + "</b>"; }).join(", ") + '</p><p class="small mute">Training starts with these.</p></div>' : "") +
+    '<div class="card"><button type="button" class="btn ghost" id="tbl">Show the whole table</button>' +
+    '<p class="small mute" style="margin:12px 0 0">Progress is saved on this device. <button type="button" class="linkbtn" id="reset">Start over</button>' +
+    (DECKS.length > 1 ? ' · <button type="button" class="linkbtn" id="homeb">All decks</button>' : "") + "</p></div>");
+  var go = app.querySelector("#go"); if (go) go.onclick = function () { learnPart(deck, st.done); };
+  var tr = app.querySelector("#train"); if (tr) tr.onclick = function () { train(deck); };
+  app.querySelector("#tbl").onclick = function () { cheat(deck); };
+  var hb = app.querySelector("#homeb"); if (hb) hb.onclick = home;
+  app.querySelector("#reset").onclick = function () {
+    if (confirm("Start this deck over? Your parts and weak spots on this device will be cleared.")) { delete S.decks[deck.id]; save(); deckHome(deck); }
+  };
+}
+
+function cheat(deck) {
+  crumb.textContent = deck.subject + " · whole table";
+  view('<div class="card"><h2>' + esc(deck.title) + "</h2>" + tableHTML(deck, true) + "</div>" +
+    deck.parts.map(function (p) {
+      return '<div class="card"><h3>' + esc(p.title) + '</h3><div class="hook">' + p.hook + '</div><ol class="names">' + p.names.map(function (n) {
+        return "<li><b>" + esc(n) + "</b><span>" + esc(p.why[n] || "") + "</span></li>";
+      }).join("") + "</ol></div>";
+    }).join("") + '<p class="small mute">' + esc(deck.aidNote) + '</p><button type="button" class="btn" id="bk">Back</button>');
+  app.querySelector("#bk").onclick = function () { deckHome(deck); };
+}
+
+/* Learn one part: intro, then rounds of (order + gap) until 2 clean rounds in a row, then a recap of everything so far. */
+function learnPart(deck, pi) {
+  var part = deck.parts[pi], streak = 0, round = 0, total = deck.parts.length;
+  crumb.textContent = deck.subject + " · part " + (pi + 1) + " of " + total;
+  view(progBar(deck, pi) + '<div class="card"><p class="eyebrow">Part ' + (pi + 1) + " of " + total + "</p><h1>" + esc(part.title) + "</h1>" +
+    '<p class="mute small">' + esc(ctxFor(part) || "Start here.") + " Oldest at the top.</p>" +
+    '<ol class="names">' + part.names.map(function (n) { return "<li><b>" + esc(n) + "</b><span>" + esc(part.why[n] || "") + "</span></li>"; }).join("") + "</ol>" +
+    '<div class="hook">' + part.hook + "<small>" + esc(deck.aidNote) + "</small></div>" +
+    '<button type="button" class="btn wide" id="go">Got it, test me</button></div>');
+  app.querySelector("#go").onclick = nextRound;
+
+  function head() {
+    return progBar(deck, pi) + '<p class="small mute">Clean rounds in a row: <span class="dots">' + [0, 1].map(function (i) { return '<i class="' + (i < streak ? "on" : "") + '"></i>'; }).join("") +
+      "</span> (2 finish this part)</p>" + '<div class="card" id="h"></div>';
+  }
+  function nextRound() {
+    round++;
+    var lbl = "Part " + (pi + 1) + " · round " + round;
+    view(head());
+    orderTask(app.querySelector("#h"), part, { deck: deck, label: lbl, hint: round === 1, ctx: ctxFor(part) }, function (m) {
+      view(head());
+      gapTask(app.querySelector("#h"), part, { deck: deck, label: lbl + " · fill the gap" }, function (ok) {
+        streak = (!m && ok) ? streak + 1 : 0;
+        if (streak >= 2) partDone(); else nextRound();
+      });
+    });
+  }
+  function partDone() {
+    var st = ds(deck.id);
+    if (st.done < pi + 1) { st.done = pi + 1; save(); }
+    logDay(st, "learn");
+    var learned = learnedParts(deck).slice(0, Math.max(pi + 1, 1)), last = pi + 1 >= total;
+    if (learned.length < 2) { afterRecap(); return; }
+    view(progBar(deck, -1) + '<div class="card"><p class="big">✅</p><h2>' + esc(part.title) + " done!</h2>" +
+      "<p>Now a quick recap of <b>everything so far</b>, in the order of the real table. It links the parts into one table in your head.</p>" +
+      '<button type="button" class="btn wide" id="go">' + (last ? "The whole table" : "Recap") + "</button></div>");
+    app.querySelector("#go").onclick = function () { recap(deck, inTableOrder(deck, learned), last ? "Whole table" : "Recap", afterRecap); };
+  }
+  function afterRecap() {
+    if (pi + 1 >= total) { finished(deck); return; }
+    var nx = deck.parts[pi + 1], single = pi === 0;
+    view(progBar(deck, -1) + '<div class="card"><p class="big">' + (single ? "✅" : "🧩") + "</p><h2>" + (single ? esc(part.title) + " done!" : "Your table so far") + "</h2>" + tableHTML(deck, false) +
+      "<p>Next: <b>" + esc(nx.title) + "</b> (" + nx.names.length + ' names). Take a short break first if you need one.</p>' +
+      '<div class="row"><button type="button" class="btn" id="go">Next part</button><button type="button" class="btn ghost" id="stop">Stop here for now</button></div></div>');
+    app.querySelector("#go").onclick = function () { learnPart(deck, pi + 1); };
+    app.querySelector("#stop").onclick = function () { deckHome(deck); };
+  }
+}
+
+function finished(deck) {
+  var st = ds(deck.id);
+  if (!st.learnedOn) { st.learnedOn = today(); save(); }
+  crumb.textContent = deck.subject;
+  view(progBar(deck, -1) + '<div class="card"><p class="big">🎉</p><h1>You know the whole table!</h1>' + tableHTML(deck, true) +
+    "<p><b>To keep it:</b> one 5-minute training this evening, then one tomorrow and one the day after. Each training starts with the names you slipped on.</p>" +
+    '<button type="button" class="btn wide" id="bk">Done</button></div>');
+  app.querySelector("#bk").onclick = function () { deckHome(deck); };
+}
+
+/* Training: weak names first (fill the gap for each), then every learned part in table order. */
+function train(deck) {
+  var st = ds(deck.id), learned = learnedParts(deck);
+  if (!learned.length) { deckHome(deck); return; }
+  crumb.textContent = deck.subject + " · training";
+  var weak = [];
+  learned.forEach(function (p) { p.names.forEach(function (n, i) { if (st.miss[n]) weak.push({ p: p, i: i, w: st.miss[n] }); }); });
+  weak.sort(function (a, b) { return b.w - a.w; });
+  weak = weak.slice(0, 6);
+  var k = 0;
+  function weakStep() {
+    if (k >= weak.length) { whole(); return; }
+    var it = weak[k++];
+    view(progBar(deck, -1) + '<div class="card" id="h"></div>');
+    gapTask(app.querySelector("#h"), it.p, { deck: deck, idx: it.i, label: "Weak spot " + k + " of " + weak.length }, weakStep);
+  }
+  function whole() {
+    view(progBar(deck, -1) + '<div class="card"><h2>' + (weak.length ? "Now the whole table" : "Training: the whole table") + "</h2>" +
+      '<p class="mute small">Every part you have learned, in the order of the real table.</p><button type="button" class="btn wide" id="go">Go</button></div>');
+    app.querySelector("#go").onclick = function () {
+      recap(deck, inTableOrder(deck, learned), "Training", function (slips) {
+        logDay(st, "train");
+        view(progBar(deck, -1) + '<div class="card"><p class="big">' + (slips ? "💪" : "🌟") + "</p><h2>" +
+          (slips ? "Training done (" + slips + " slip" + (slips > 1 ? "s" : "") + ")" : "Training done, no slips!") + "</h2>" +
+          "<p>" + (slips ? "The names you slipped on come first next time." : "It's sticking. Train again tomorrow.") + "</p>" + tableHTML(deck, false) +
+          '<button type="button" class="btn wide" id="bk">Done</button></div>');
+        app.querySelector("#bk").onclick = function () { deckHome(deck); };
+      });
+    };
+  }
+  if (weak.length) {
+    view(progBar(deck, -1) + '<div class="card"><h2>Training</h2><p>First your <b>' + weak.length + " weak spot" + (weak.length > 1 ? "s" : "") + "</b>, then the whole table.</p>" +
+      '<button type="button" class="btn wide" id="go">Start</button></div>');
+    app.querySelector("#go").onclick = weakStep;
+  } else whole();
+}
+
+if (DECKS.length === 1) deckHome(DECKS[0]); else home();
+
+/* ---------------- owner code ----------------
+   The Subjects list shows Memorisation only for accounts listed in hub.json → tools → memo → only.
+   A signed-in account that is not listed sees its own account code here. */
+window.__memoOwnerCheck = function (user) {
+  var box = document.getElementById("owner");
+  if (!user) { box.hidden = true; return; }
+  fetch("../hub.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (hub) {
+    var tool = (hub.tools || []).filter(function (t) { return t.id === "memo"; })[0];
+    if (((tool && tool.only) || []).indexOf(user.uid) >= 0) { box.hidden = true; return; }
+    box.hidden = false;
+    box.innerHTML = "To show <b>Memorisation</b> in your Subjects list, send this account code to Claude: <code>" + esc(user.uid) + '</code> <button type="button" class="linkbtn" id="cp">Copy</button>';
+    box.querySelector("#cp").onclick = function () {
+      try { navigator.clipboard.writeText(user.uid).then(function () { box.querySelector("#cp").textContent = "Copied ✓"; }); } catch (e) {}
+    };
+  }).catch(function () {});
+};
+})();
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="../lib/firebase-config.js"></script>
+<script>
+try {
+  if (window.firebase && window.FIREBASE_CONFIG) {
+    if (!firebase.apps.length) firebase.initializeApp(window.FIREBASE_CONFIG);
+    firebase.auth().onAuthStateChanged(function (u) { window.__memoOwnerCheck(u); });
+  }
+} catch (e) {}
+</script>
+</body>
+</html>
