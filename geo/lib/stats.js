@@ -55,7 +55,7 @@
       { id: "t6", num: 6, short: "Earth structure", steps: 9, q: 90, voc: 107, mas: true },
       { id: "t7", num: 7, short: "Structural & tectonics", steps: 12, q: 70, voc: 49, mas: true },
       { id: "t8", num: 8, short: "Historical geology I", steps: 12, q: 46, voc: 36, mas: true },
-      { id: "t9", num: 9, short: "Historical geology II", steps: 13, q: 84, voc: 52, mas: true }
+      { id: "t9", num: 9, short: "Historical geology II", steps: 7, q: 46, voc: 36, mas: true }
     ]
   };
   /* HUB:END */
