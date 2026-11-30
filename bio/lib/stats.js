@@ -54,7 +54,7 @@
       { id: "t5", num: 5, short: "Metamorphic rocks", steps: 9, q: 58, voc: 85, mas: true },
       { id: "t6", num: 6, short: "Earth structure", steps: 9, q: 90, voc: 107, mas: true },
       { id: "t7", num: 7, short: "Structural & tectonics", steps: 12, q: 70, voc: 49, mas: true },
-      { id: "t8", num: 8, short: "Historical geology I", steps: 12, q: 45, voc: 36, mas: true }
+      { id: "t8", num: 8, short: "Historical geology I", steps: 12, q: 46, voc: 36, mas: true }
     ]
   };
   /* HUB:END */
