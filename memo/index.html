@@ -49,6 +49,7 @@ main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
 .btn.wide{width:100%}
 .btn.ghost{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row[hidden]{display:none}
 .linkbtn{border:0;background:none;color:var(--acc);text-decoration:underline;padding:4px 0;font-size:.9rem}
 .prog{display:flex;gap:6px;margin:0 0 14px}
 .prog i{flex:1;height:8px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
@@ -70,6 +71,17 @@ main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
 .slots li.next{border-color:var(--acc);color:var(--acc)}
 .slots li.gap{border-style:solid;border-color:var(--acc);background:var(--acc-soft);color:var(--acc);font-weight:700}
 .slots li.given{border-style:solid;border-color:var(--line);background:var(--soft);color:var(--ink)}
+.slots.write{grid-template-columns:minmax(0,1fr)}
+.slots.write li{border-style:solid;color:var(--ink);padding:2px 12px}
+.slots.write li:focus-within{border-color:var(--acc)}
+.slots.write input{flex:1;min-width:0;width:0;font:inherit;font-weight:700;color:var(--ink);background:transparent;border:0;padding:8px 0;min-height:42px}
+.slots.write input:focus{outline:none}
+.slots.write input:disabled{color:inherit;-webkit-text-fill-color:currentColor;opacity:1}
+.slots li.bad{border-style:solid;border-color:var(--no);background:var(--no-soft);color:var(--ink)}
+.slots li.bad input{text-decoration:line-through;font-weight:400}
+.slots .fix{margin-left:auto;font-weight:700;font-size:.92rem;white-space:nowrap}
+.slots li.bad .fix{color:var(--no)}
+.slots li.fill .fix{color:var(--ok);font-weight:400}
 .pool{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .chip{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:700;min-height:48px}
 .chip:hover{border-color:var(--acc)}
@@ -240,7 +252,7 @@ function orderTask(host, part, opt, done) {
       if (next === names.length) {
         poolEl.innerHTML = "";
         fb.textContent = mistakes ? "Done, with " + mistakes + " slip" + (mistakes > 1 ? "s" : "") + "." : "✓ Perfect, no slips!";
-        if (!mistakes) names.forEach(function (x) { easeMiss(st, x); });
+        if (!mistakes && !opt.retry) names.forEach(function (x) { easeMiss(st, x); });
         setTimeout(function () { done(mistakes); }, mistakes ? 1100 : 800);
       }
     } else {
@@ -288,14 +300,88 @@ function gapTask(host, part, opt, done) {
   };
 }
 
-/* Several order tasks in a row; a part with slips goes once more to the end (at most 2 extra goes). */
-function recap(deck, parts, label, finishedFn) {
-  var queue = parts.map(function (p) { return { p: p, tries: 0 }; }), total = 0, n = 0;
+/* Spelling check: lower case, letters only; one typo (a wrong, missing or extra letter, or two
+   swapped letters) in a longer name still counts. */
+function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z]/g, ""); }
+function lev(a, b) {
+  var d = [], i, j;
+  for (i = 0; i <= a.length; i++) { d[i] = [i]; }
+  for (j = 0; j <= b.length; j++) d[0][j] = j;
+  for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+
+/* Write the names from memory, oldest first (like the test). Calls done(mistakes). */
+function writeTask(host, part, opt, done) {
+  var names = part.names, st = ds(opt.deck.id), last = names.length - 1;
+  host.innerHTML =
+    '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
+    '<p class="mute small">Write them from memory, <b>oldest first</b>, like in the test.' + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
+    '<ol class="slots write">' + names.map(function (n, i) {
+      return '<li><span class="n">' + (i + 1) + '</span><input type="text" aria-label="Name ' + (i + 1) + '" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="' + (i === last ? "done" : "next") + '"></li>';
+    }).join("") + "</ol>" +
+    '<div class="row"><button type="button" class="btn" id="chk">Check</button></div><div class="fb" role="status"></div>' +
+    (opt.hint ? '<div class="hook">' + part.hook + "</div>" : '<button type="button" class="linkbtn showhook">Show the memory hook</button><div class="hook" hidden>' + part.hook + "</div>") +
+    '<div class="after"></div>';
+  var inputs = [].slice.call(host.querySelectorAll(".slots input")), lis = host.querySelectorAll(".slots li");
+  var fb = host.querySelector(".fb"), after = host.querySelector(".after"), chk = host.querySelector("#chk"), checked = false;
+  var hb = host.querySelector(".showhook");
+  if (hb) hb.onclick = function () { hb.hidden = true; hb.nextElementSibling.hidden = false; };
+  inputs.forEach(function (inp, i) {
+    inp.onkeydown = function (ev) {
+      if (ev.key !== "Enter") return;
+      ev.preventDefault();
+      if (i < last) inputs[i + 1].focus(); else check();
+    };
+  });
+  try { inputs[0].focus({ preventScroll: true }); } catch (e) {}
+  chk.onclick = check;
+  function check() {
+    if (checked) return; checked = true;
+    var mistakes = 0, spell = [];
+    inputs.forEach(function (inp, i) {
+      var want = names[i], g = norm(inp.value), w = norm(want), li = lis[i];
+      inp.disabled = true;
+      if (g === w) li.className = "fill";
+      else if (g && w.length >= 5 && lev(g, w) <= 1) {
+        li.className = "fill"; spell.push(want);
+        li.insertAdjacentHTML("beforeend", '<span class="fix">spelled ' + esc(want) + "</span>");
+      } else {
+        mistakes++; addMiss(st, want); li.className = "bad";
+        if (!g) inp.value = "(empty)";
+        li.insertAdjacentHTML("beforeend", '<span class="fix">→ ' + esc(want) + "</span>");
+      }
+    });
+    chk.parentNode.hidden = true;
+    if (!mistakes) {
+      if (!opt.retry) names.forEach(function (x) { easeMiss(st, x); });
+      fb.className = "fb good";
+      fb.textContent = "✓ All " + names.length + " right!" + (spell.length ? " Just check the spelling of " + spell.join(", ") + "." : "");
+    } else {
+      fb.className = "fb bad";
+      fb.textContent = "✗ " + mistakes + " of " + names.length + " wrong. The right names are on the right.";
+    }
+    after.innerHTML = '<button type="button" class="btn">Next</button>';
+    var nb = after.querySelector(".btn");
+    nb.onclick = function () { done(mistakes); };
+    try { nb.focus({ preventScroll: true }); } catch (e) {}
+    fb.scrollIntoView({ block: "nearest" });
+  }
+}
+
+/* Several tasks in a row (tap in order, or write when mode is "write"); a part with slips goes once more
+   to the end (at most 2 extra goes, with the memory hook shown when writing). A clean retry right after
+   a slip does not clear the weak spot, so it still comes first in the next training. */
+function recap(deck, parts, label, finishedFn, mode) {
+  var queue = parts.map(function (p) { return { p: p, tries: 0 }; }), total = 0, n = 0, task = mode === "write" ? writeTask : orderTask;
   function step() {
     if (!queue.length) { finishedFn(total); return; }
     var it = queue.shift(); n++;
     view(progBar(deck, -1) + '<div class="card" id="h"></div>');
-    orderTask(app.querySelector("#h"), it.p, { deck: deck, label: label + " · " + n + (it.tries ? " (again)" : " of " + parts.length), ctx: ctxFor(it.p) }, function (m) {
+    task(app.querySelector("#h"), it.p, { deck: deck, label: label + " · " + n + (it.tries ? " (again)" : " of " + parts.length), ctx: ctxFor(it.p), hint: mode === "write" && it.tries > 0, retry: it.tries > 0 }, function (m) {
       total += m;
       if (m && it.tries < 2) queue.push({ p: it.p, tries: it.tries + 1 });
       step();
@@ -329,7 +415,7 @@ function deckHome(deck) {
     return '<li><span class="st">' + (i < st.done ? "✅" : (i === st.done ? "👉" : "⬜")) + "</span><span>" + esc(p.title) + ' <span class="mute small">(' + p.names.length + ")</span></span></li>";
   }).join("") + "</ul>";
   var main = !learned
-    ? '<button type="button" class="btn wide" id="go">' + (st.done ? "Continue: part " + (st.done + 1) + " of " + n : "Start learning (about 30 min, in short parts)") + "</button>" +
+    ? '<button type="button" class="btn wide" id="go">' + (st.done ? "Continue: part " + (st.done + 1) + " of " + n : "Start learning (about 35 min, in short parts)") + "</button>" +
       (st.done ? '<p class="small mute" style="margin:10px 0 0">Or <button type="button" class="linkbtn" id="train">train the parts you already know</button>.</p>' : "")
     : '<p class="small">' + (trainedToday(st) ? "✓ Trained today. Another short round never hurts." : "Train for about 5 minutes today so you don't forget.") + "</p>" +
       '<button type="button" class="btn wide" id="train">Train (about 5 min)</button>';
@@ -383,8 +469,15 @@ function learnPart(deck, pi) {
       view(head());
       gapTask(app.querySelector("#h"), part, { deck: deck, label: lbl + " · fill the gap" }, function (ok) {
         streak = (!m && ok) ? streak + 1 : 0;
-        if (streak >= 2) partDone(); else nextRound();
+        if (streak >= 2) writeCheck(false); else nextRound();
       });
+    });
+  }
+  /* Last step of a part: write it from memory once with no mistakes (after a miss, again with the hook shown). */
+  function writeCheck(again) {
+    view(progBar(deck, pi) + '<p class="small mute">Last step: write it from memory' + (again ? ", one more time" : "") + '.</p><div class="card" id="h"></div>');
+    writeTask(app.querySelector("#h"), part, { deck: deck, label: "Part " + (pi + 1) + " · write it", hint: again, retry: again, ctx: ctxFor(part) }, function (m) {
+      if (m) writeCheck(true); else partDone();
     });
   }
   function partDone() {
@@ -437,17 +530,21 @@ function train(deck) {
   }
   function whole() {
     view(progBar(deck, -1) + '<div class="card"><h2>' + (weak.length ? "Now the whole table" : "Training: the whole table") + "</h2>" +
-      '<p class="mute small">Every part you have learned, in the order of the real table.</p><button type="button" class="btn wide" id="go">Go</button></div>');
-    app.querySelector("#go").onclick = function () {
-      recap(deck, inTableOrder(deck, learned), "Training", function (slips) {
-        logDay(st, "train");
-        view(progBar(deck, -1) + '<div class="card"><p class="big">' + (slips ? "💪" : "🌟") + "</p><h2>" +
-          (slips ? "Training done (" + slips + " slip" + (slips > 1 ? "s" : "") + ")" : "Training done, no slips!") + "</h2>" +
-          "<p>" + (slips ? "The names you slipped on come first next time." : "It's sticking. Train again tomorrow.") + "</p>" + tableHTML(deck, false) +
-          '<button type="button" class="btn wide" id="bk">Done</button></div>');
-        app.querySelector("#bk").onclick = function () { deckHome(deck); };
-      });
-    };
+      '<p class="mute small">Every part you have learned, in the order of the real table. <b>Write</b> each part from memory, like in the test.</p>' +
+      '<button type="button" class="btn wide" id="go">Go</button>' +
+      '<p class="small mute" style="margin:10px 0 0">Short on time? <button type="button" class="linkbtn" id="quick">Tap the names instead of typing</button></p></div>');
+    app.querySelector("#go").onclick = function () { run("write"); };
+    app.querySelector("#quick").onclick = function () { run("tap"); };
+  }
+  function run(mode) {
+    recap(deck, inTableOrder(deck, learned), "Training", function (slips) {
+      logDay(st, "train");
+      view(progBar(deck, -1) + '<div class="card"><p class="big">' + (slips ? "💪" : "🌟") + "</p><h2>" +
+        (slips ? "Training done (" + slips + " slip" + (slips > 1 ? "s" : "") + ")" : "Training done, no slips!") + "</h2>" +
+        "<p>" + (slips ? "The names you slipped on come first next time." : "It's sticking. Train again tomorrow.") + "</p>" + tableHTML(deck, false) +
+        '<button type="button" class="btn wide" id="bk">Done</button></div>');
+      app.querySelector("#bk").onclick = function () { deckHome(deck); };
+    }, mode);
   }
   if (weak.length) {
     view(progBar(deck, -1) + '<div class="card"><h2>Training</h2><p>First your <b>' + weak.length + " weak spot" + (weak.length > 1 ? "s" : "") + "</b>, then the whole table.</p>" +
