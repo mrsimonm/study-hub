@@ -82,6 +82,10 @@ main{max-width:760px;margin:0 auto;padding:20px 16px 80px}
 .slots .fix{margin-left:auto;font-weight:700;font-size:.92rem;white-space:nowrap}
 .slots li.bad .fix{color:var(--no)}
 .slots li.fill .fix{color:var(--ok);font-weight:400}
+.slots.labs li{flex-wrap:wrap}
+.slots .lab{color:var(--mute);font-weight:400;font-size:.92rem;min-width:9.5rem}
+.slots.labs input{min-width:5.5rem}
+.slots.labs .fix{flex-basis:100%;text-align:right;margin-top:-6px;padding-bottom:4px}
 .pool{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .chip{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;font-weight:700;min-height:48px}
 .chip:hover{border-color:var(--acc)}
@@ -133,7 +137,7 @@ var DECKS = [{
   id: "geotime",
   subject: "Geology",
   title: "Geological time scale",
-  sub: "Lecture 9, slide 7 · the names in order, no years",
+  sub: "Lecture 9, slide 7 · the names in order, then the 5 key dates (lecture 8, slide 21)",
   aidNote: "Name meanings are memory aids, not from the slides.",
   parts: [
     { id: "eons", title: "The 4 eons", level: "Eon", names: ["Hadean", "Archean", "Proterozoic", "Phanerozoic"],
@@ -155,9 +159,21 @@ var DECKS = [{
              Devonian: "Devon, in England", Carboniferous: "“coal-bearing”: the coal forests", Permian: "the city of Perm, in Russia" } },
     { id: "epochs", title: "Quaternary epochs", level: "Epoch", period: "Quaternary", names: ["Pleistocene", "Holocene"],
       hook: "Ice ages first, then now. <b>Pleistocene</b> = “most recent” (the ice ages), <b>Holocene</b> = “wholly recent” (today).",
-      why: { Pleistocene: "“most recent”: the ice ages", Holocene: "“wholly recent”: today, since the last ice age" } }
+      why: { Pleistocene: "“most recent”: the ice ages", Holocene: "“wholly recent”: today, since the last ice age" } },
+    /* Dates: each slot has an event label; the "names" are the dates. Typed dates are checked by value. */
+    { id: "dates", title: "The 5 key dates", level: "Date", kind: "date",
+      labels: ["Earth forms", "First life", "Phanerozoic begins", "Quaternary begins", "Holocene begins"],
+      names: ["~4.6 Ga", "> 3.5 Ga", "~540 Ma", "~2 Ma", "~10 ka"],
+      decoys: ["~4.6 Ma", "~3.5 Ma", "~540 ka", "~2 Ga", "~10 Ma", "~1 Ma", "~100 ka", "~54 Ma"],
+      ctx: "Lecture 8, slide 21. Ga = billion, Ma = million, ka = thousand years ago.",
+      hook: "<b>The units step down:</b> Ga, Ga → Ma, Ma → ka (billion, billion → million, million → thousand).<br>" +
+            "<b>The numbers:</b> <b>4.6</b> Earth forms, and life is there before <b>3.5</b>. <b>540</b>: shells and skeletons (Phanerozoic). " +
+            "<b>2</b> million years of ice ages (Quaternary). <b>10</b> thousand years of today (Holocene).",
+      why: { "~4.6 Ga": "Earth forms (Ga = billions of years ago)", "> 3.5 Ga": "First life: already more than 3.5 billion years ago",
+             "~540 Ma": "The Phanerozoic begins: shells and skeletons (Ma = millions)", "~2 Ma": "The Quaternary begins: the ice ages",
+             "~10 ka": "The Holocene begins: today (ka = thousands)" } }
   ],
-  tableOrder: ["eons", "eras", "paleo", "meso", "ceno", "epochs"]
+  tableOrder: ["eons", "eras", "paleo", "meso", "ceno", "epochs", "dates"]
 }];
 
 /* ---------------- storage (this device only) ---------------- */
@@ -192,7 +208,17 @@ function progBar(deck, cur) {
     return '<i class="' + (i < ds(deck.id).done ? "on" : (i === cur ? "cur" : "")) + '"></i>';
   }).join("") + "</div>";
 }
+function slotLab(part, i) { return part.labels ? '<span class="lab">' + esc(part.labels[i]) + "</span>" : ""; }
+function labsCls(part) { return part.labels ? " labs" : ""; }
+function nameLabel(deck, n) {
+  for (var i = 0; i < deck.parts.length; i++) {
+    var p = deck.parts[i], k = p.labels ? p.names.indexOf(n) : -1;
+    if (k >= 0) return p.labels[k] + ": " + n;
+  }
+  return n;
+}
 function ctxFor(p) {
+  if (p.ctx) return p.ctx;
   if (p.era) return "These are the periods of the " + p.era + ".";
   if (p.period) return "These are the epochs of the " + p.period + ".";
   if (p.level === "Era") return "These are the eras of the Phanerozoic.";
@@ -218,8 +244,10 @@ function tableHTML(deck, showAll) {
       } else rows.push("<tr>" + eon + era + td(ep[1], pn) + E + "</tr>");
     });
   });
+  var dp = P("dates"), dates = dp && known.dates ? '<div class="tw"><table><thead><tr><th>Event</th><th>When</th></tr></thead><tbody>' +
+    dp.names.map(function (n, i) { return "<tr><td>" + esc(dp.labels[i]) + "</td><td><b>" + esc(n) + "</b></td></tr>"; }).join("") + "</tbody></table></div>" : "";
   return '<div class="tw"><table><thead><tr><th>Eon</th><th>Era</th><th>Period</th><th>Epoch</th></tr></thead><tbody>' + rows.join("") +
-    '</tbody></table></div><p class="small mute">Oldest at the top. The slide shows the same table upside down (youngest at the top).</p>';
+    '</tbody></table></div><p class="small mute">Oldest at the top. The slide shows the same table upside down (youngest at the top).</p>' + dates;
 }
 
 /* ---------------- exercises ---------------- */
@@ -228,15 +256,15 @@ function orderTask(host, part, opt, done) {
   var names = part.names, pool = scrambled(names), next = 0, mistakes = 0, wrongHere = 0, st = ds(opt.deck.id);
   host.innerHTML =
     '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
-    '<p class="mute small">Tap them in order, <b>oldest first</b>.' + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
-    '<ol class="slots"></ol><div class="pool"></div><div class="fb" role="status"></div>' +
+    '<p class="mute small">' + (part.labels ? "Tap the date of each event, <b>oldest first</b>." : "Tap them in order, <b>oldest first</b>.") + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
+    '<ol class="slots' + labsCls(part) + '"></ol><div class="pool"></div><div class="fb" role="status"></div>' +
     (opt.hint ? '<div class="hook">' + part.hook + "</div>" : '<button type="button" class="linkbtn showhook">Show the memory hook</button><div class="hook" hidden>' + part.hook + "</div>");
   var slots = host.querySelector(".slots"), poolEl = host.querySelector(".pool"), fb = host.querySelector(".fb");
   var hb = host.querySelector(".showhook");
   if (hb) hb.onclick = function () { hb.hidden = true; hb.nextElementSibling.hidden = false; };
   function draw() {
     slots.innerHTML = names.map(function (n, i) {
-      return '<li class="' + (i < next ? "fill" : (i === next ? "next" : "")) + '"><span class="n">' + (i + 1) + "</span>" + (i < next ? esc(n) : (i === next ? "?" : "")) + "</li>";
+      return '<li class="' + (i < next ? "fill" : (i === next ? "next" : "")) + '"><span class="n">' + (i + 1) + "</span>" + slotLab(part, i) + (i < next ? esc(n) : (i === next ? "?" : "")) + "</li>";
     }).join("");
     poolEl.innerHTML = pool.map(function (n) {
       return names.indexOf(n) < next ? "" : '<button type="button" class="chip" data-n="' + esc(n) + '">' + esc(n) + "</button>";
@@ -270,14 +298,22 @@ function orderTask(host, part, opt, done) {
 /* One name is missing from the ordered list: pick it. Calls done(correct). */
 function gapTask(host, part, opt, done) {
   var names = part.names, idx = opt.idx != null ? opt.idx : Math.floor(Math.random() * names.length), want = names[idx], st = ds(opt.deck.id);
-  var same = [], diff = [];
-  opt.deck.parts.forEach(function (p) { if (p !== part) p.names.forEach(function (n) { (p.level === part.level ? same : diff).push(n); }); });
-  var choices = shuffle([want].concat(shuffle(same).concat(shuffle(diff)).slice(0, 3)));
+  var same = [], diff = [], others;
+  if (part.decoys) {
+    /* Same number, other unit first (the real trap), then the rest. */
+    var num = function (s) { return s.replace(/[^\d.]/g, ""); };
+    var d = shuffle(part.decoys.filter(function (x) { return x !== want; }));
+    others = d.filter(function (x) { return num(x) === num(want); }).concat(d.filter(function (x) { return num(x) !== num(want); }));
+  } else {
+    opt.deck.parts.forEach(function (p) { if (p !== part && !p.labels) p.names.forEach(function (n) { (p.level === part.level ? same : diff).push(n); }); });
+    others = shuffle(same).concat(shuffle(diff));
+  }
+  var choices = shuffle([want].concat(others.slice(0, 3)));
   host.innerHTML =
     '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
-    '<p class="mute small">One is missing. Which name goes in the gap?</p>' +
-    '<ol class="slots">' + names.map(function (n, i) {
-      return '<li class="' + (i === idx ? "gap" : "given") + '"><span class="n">' + (i + 1) + "</span>" + (i === idx ? "?" : esc(n)) + "</li>";
+    '<p class="mute small">One is missing. Which ' + (part.labels ? "date" : "name") + " goes in the gap?</p>" +
+    '<ol class="slots' + labsCls(part) + '">' + names.map(function (n, i) {
+      return '<li class="' + (i === idx ? "gap" : "given") + '"><span class="n">' + (i + 1) + "</span>" + slotLab(part, i) + (i === idx ? "?" : esc(n)) + "</li>";
     }).join("") + '</ol><div class="pool"></div><div class="fb" role="status"></div><div class="after"></div>';
   var poolEl = host.querySelector(".pool"), fb = host.querySelector(".fb"), after = host.querySelector(".after");
   poolEl.innerHTML = choices.map(function (n) { return '<button type="button" class="chip" data-n="' + esc(n) + '">' + esc(n) + "</button>"; }).join("");
@@ -313,15 +349,29 @@ function lev(a, b) {
   }
   return d[a.length][b.length];
 }
+/* Dates are checked by value: "4.6 Ga", "4,6 billion", "4600 Ma" are the same; "10 000" and "10,000" are years. */
+function dateVal(s) {
+  s = String(s || "").toLowerCase().replace(/(\d)[,\s](?=\d{3}(?!\d))/g, "$1").replace(/,/g, ".");
+  var m = s.match(/(\d+(?:\.\d+)?)\s*(billion|bn|ga|b|million|mil|ma|m|thousand|ka|k)?/);
+  if (!m) return null;
+  return parseFloat(m[1]) * ({ billion: 1e9, bn: 1e9, ga: 1e9, b: 1e9, million: 1e6, mil: 1e6, ma: 1e6, m: 1e6, thousand: 1e3, ka: 1e3, k: 1e3 }[m[2]] || 1);
+}
+/* 0 = wrong, 1 = right, 2 = right number but "more than" left out. */
+function dateOk(g, want) {
+  var a = dateVal(g), b = dateVal(want);
+  if (a == null || Math.abs(a - b) > b * 0.02) return 0;
+  if (/^\s*>/.test(want) && !/>|more|over|before/.test(String(g).toLowerCase())) return 2;
+  return 1;
+}
 
 /* Write the names from memory, oldest first (like the test). Calls done(mistakes). */
 function writeTask(host, part, opt, done) {
   var names = part.names, st = ds(opt.deck.id), last = names.length - 1;
   host.innerHTML =
     '<p class="eyebrow">' + esc(opt.label) + "</p><h2>" + esc(part.title) + "</h2>" +
-    '<p class="mute small">Write them from memory, <b>oldest first</b>, like in the test.' + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
-    '<ol class="slots write">' + names.map(function (n, i) {
-      return '<li><span class="n">' + (i + 1) + '</span><input type="text" aria-label="Name ' + (i + 1) + '" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="' + (i === last ? "done" : "next") + '"></li>';
+    '<p class="mute small">' + (part.labels ? "Write the date of each event from memory, with its unit (for example <b>7 Ma</b>)." : "Write them from memory, <b>oldest first</b>, like in the test.") + (opt.ctx ? " " + esc(opt.ctx) : "") + "</p>" +
+    '<ol class="slots write' + labsCls(part) + '">' + names.map(function (n, i) {
+      return '<li><span class="n">' + (i + 1) + "</span>" + slotLab(part, i) + '<input type="text" aria-label="' + esc(part.labels ? part.labels[i] : "Name " + (i + 1)) + '" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="' + (i === last ? "done" : "next") + '"></li>';
     }).join("") + "</ol>" +
     '<div class="row"><button type="button" class="btn" id="chk">Check</button></div><div class="fb" role="status"></div>' +
     (opt.hint ? '<div class="hook">' + part.hook + "</div>" : '<button type="button" class="linkbtn showhook">Show the memory hook</button><div class="hook" hidden>' + part.hook + "</div>") +
@@ -345,7 +395,17 @@ function writeTask(host, part, opt, done) {
     inputs.forEach(function (inp, i) {
       var want = names[i], g = norm(inp.value), w = norm(want), li = lis[i];
       inp.disabled = true;
-      if (g === w) li.className = "fill";
+      if (part.kind === "date") {
+        var r = dateOk(inp.value, want);
+        if (r) {
+          li.className = "fill";
+          if (r === 2) { spell.push(want); li.insertAdjacentHTML("beforeend", '<span class="fix">more than: ' + esc(want) + "</span>"); }
+        } else {
+          mistakes++; addMiss(st, want); li.className = "bad";
+          if (!inp.value.trim()) inp.value = "(empty)";
+          li.insertAdjacentHTML("beforeend", '<span class="fix">→ ' + esc(want) + "</span>");
+        }
+      } else if (g === w) li.className = "fill";
       else if (g && w.length >= 5 && lev(g, w) <= 1) {
         li.className = "fill"; spell.push(want);
         li.insertAdjacentHTML("beforeend", '<span class="fix">spelled ' + esc(want) + "</span>");
@@ -359,10 +419,10 @@ function writeTask(host, part, opt, done) {
     if (!mistakes) {
       if (!opt.retry) names.forEach(function (x) { easeMiss(st, x); });
       fb.className = "fb good";
-      fb.textContent = "✓ All " + names.length + " right!" + (spell.length ? " Just check the spelling of " + spell.join(", ") + "." : "");
+      fb.textContent = "✓ All " + names.length + " right!" + (spell.length ? (part.kind === "date" ? " First life is more than 3.5 Ga ago: write the “>”." : " Just check the spelling of " + spell.join(", ") + ".") : "");
     } else {
       fb.className = "fb bad";
-      fb.textContent = "✗ " + mistakes + " of " + names.length + " wrong. The right names are on the right.";
+      fb.textContent = "✗ " + mistakes + " of " + names.length + " wrong. " + (part.labels ? "The right dates are under the wrong ones." : "The right names are on the right.");
     }
     after.innerHTML = '<button type="button" class="btn">Next</button>';
     var nb = after.querySelector(".btn");
@@ -415,14 +475,14 @@ function deckHome(deck) {
     return '<li><span class="st">' + (i < st.done ? "✅" : (i === st.done ? "👉" : "⬜")) + "</span><span>" + esc(p.title) + ' <span class="mute small">(' + p.names.length + ")</span></span></li>";
   }).join("") + "</ul>";
   var main = !learned
-    ? '<button type="button" class="btn wide" id="go">' + (st.done ? "Continue: part " + (st.done + 1) + " of " + n : "Start learning (about 35 min, in short parts)") + "</button>" +
+    ? '<button type="button" class="btn wide" id="go">' + (st.done ? "Continue: part " + (st.done + 1) + " of " + n : "Start learning (about 40 min, in short parts)") + "</button>" +
       (st.done ? '<p class="small mute" style="margin:10px 0 0">Or <button type="button" class="linkbtn" id="train">train the parts you already know</button>.</p>' : "")
     : '<p class="small">' + (trainedToday(st) ? "✓ Trained today. Another short round never hurts." : "Train for about 5 minutes today so you don't forget.") + "</p>" +
       '<button type="button" class="btn wide" id="train">Train (about 5 min)</button>';
   view(progBar(deck, st.done) +
     '<div class="card"><p class="eyebrow">' + esc(deck.subject) + "</p><h1>" + esc(deck.title) + '</h1><p class="mute small">' + esc(deck.sub) + "</p>" + main + "</div>" +
     '<div class="card"><h3>The parts</h3>' + parts + "</div>" +
-    (weak.length ? '<div class="card"><h3>Your weak spots</h3><p class="small">' + weak.slice(0, 8).map(function (w) { return "<b>" + esc(w) + "</b>"; }).join(", ") + '</p><p class="small mute">Training starts with these.</p></div>' : "") +
+    (weak.length ? '<div class="card"><h3>Your weak spots</h3><p class="small">' + weak.slice(0, 8).map(function (w) { return "<b>" + esc(nameLabel(deck, w)) + "</b>"; }).join(", ") + '</p><p class="small mute">Training starts with these.</p></div>' : "") +
     '<div class="card"><button type="button" class="btn ghost" id="tbl">Show the whole table</button>' +
     '<p class="small mute" style="margin:12px 0 0">Progress is saved on this device. <button type="button" class="linkbtn" id="reset">Start over</button>' +
     (DECKS.length > 1 ? ' · <button type="button" class="linkbtn" id="homeb">All decks</button>' : "") + "</p></div>");
