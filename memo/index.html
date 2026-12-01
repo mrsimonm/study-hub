@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <!-- Memorisation: step-by-step drills for lists that have to be known in order.
-     Owner-only in the subject list (hub.json "tools"), but the page itself opens for anyone.
+     Listed for every account in the subject list (hub.json "tools"; an "only" list there would limit it).
      Progress is kept on this device only (localStorage "studyHub.memo.v1"). -->
 <style>
 :root{
@@ -623,7 +623,7 @@ window.__memoOwnerCheck = function (user) {
   if (!user) { box.hidden = true; return; }
   fetch("../hub.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (hub) {
     var tool = (hub.tools || []).filter(function (t) { return t.id === "memo"; })[0];
-    if (((tool && tool.only) || []).indexOf(user.uid) >= 0) { box.hidden = true; return; }
+    if (!tool || !tool.only || tool.only.indexOf(user.uid) >= 0) { box.hidden = true; return; }
     box.hidden = false;
     box.innerHTML = "To show <b>Memorisation</b> in your Subjects list, send this account code to Claude: <code>" + esc(user.uid) + '</code> <button type="button" class="linkbtn" id="cp">Copy</button>';
     box.querySelector("#cp").onclick = function () {

@@ -38,7 +38,7 @@
       hubDoc: ""
     }
   ];
-  var TOOLS = [{"id":"memo","name":"Memorisation","icon":"🧠","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart","only":["JCl8sMwz4YTvVrQf99lHxGFGska2"]}];
+  var TOOLS = [{"id":"memo","name":"Memorisation","icon":"🧠","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"}];
   /* HUB:END */
 
   window.STUDY_HUBS = HUBS;
