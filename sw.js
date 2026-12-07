@@ -2,7 +2,7 @@
 // Study Hub offline support: caches the hub shell and every subject listed in subjects.json.
 // Bump V when you change root shell files or switcher.js. Content files (json, md, js, html)
 // are fetched fresh when online and served from cache when offline.
-const V = "study-hub-ecbf9be7";
+const V = "study-hub-6e96b056";
 const SHELL = [
   "./", "./index.html", "./switcher.js", "./manifest.webmanifest",
   "./lib/firebase-config.js", "./lib/firebase-sync.js", "./lib/cat.js", "./lib/stats.js", "./lib/focus.js",
@@ -11,15 +11,16 @@ const SHELL = [
   "./bio/", "./bio/index.html", "./bio/app.js", "./bio/lib/cat.js",
   "./bio/lib/equations.js", "./bio/lib/firebase-config.js", "./bio/lib/firebase-sync.js", "./bio/lib/focus.js",
   "./bio/lib/lecture-lib.js", "./bio/lib/mathx.js", "./bio/lib/slides.js", "./bio/lib/stats.js",
-  "./bio/courses/bio/course.json",
+  "./bio/lib/wordhelp.js", "./bio/lib/words.js", "./bio/courses/bio/course.json",
   "./eco/", "./eco/index.html", "./eco/app.js", "./eco/lib/cat.js",
   "./eco/lib/firebase-config.js", "./eco/lib/firebase-sync.js", "./eco/lib/focus.js", "./eco/lib/lecture-lib.js",
-  "./eco/lib/path.js", "./eco/lib/stats.js", "./eco/lib/tickall.js", "./eco/courses/eco/course.json",
+  "./eco/lib/path.js", "./eco/lib/stats.js", "./eco/lib/tickall.js", "./eco/lib/wordhelp.js",
+  "./eco/lib/words.js", "./eco/courses/eco/course.json",
   "./geo/", "./geo/index.html", "./geo/app.js", "./geo/lib/cat.js",
   "./geo/lib/firebase-config.js", "./geo/lib/firebase-sync.js", "./geo/lib/focus.js", "./geo/lib/lecture-lib.js",
-  "./geo/lib/slides.js", "./geo/lib/stats.js", "./geo/courses/geology/course.json", "./geo/topics/t1.js",
-  "./geo/topics/t2.js", "./geo/topics/t3.js", "./geo/topics/t4.js", "./geo/topics/t5.js",
-  "./geo/topics/t6.js"
+  "./geo/lib/slides.js", "./geo/lib/stats.js", "./geo/lib/wordhelp.js", "./geo/lib/words.js",
+  "./geo/courses/geology/course.json", "./geo/topics/t1.js", "./geo/topics/t2.js", "./geo/topics/t3.js",
+  "./geo/topics/t4.js", "./geo/topics/t5.js", "./geo/topics/t6.js"
   /* HUB:END */
 ];
 

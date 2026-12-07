@@ -11,6 +11,7 @@ A static, no-build study site for ČZU Fundamentals of Ecology (Martin Bulla & P
 - `courses/eco/path/exam.json`: the "Start studying" walk-through.
 
 ## Rules
+- Every word in questions, options, feedback, drills and flashcards must have a tap explanation (`vocab`, `explain` or `lib/words.js`), and an explanation never gives the answer away. `node tools/validate.js` fails otherwise; see AUTHORING.md.
 - No build step, no npm, no frameworks. Plain HTML, CSS and JS. Script paths stay relative.
 - Must work on a phone (16px side gutters, no horizontal page scroll) and in light and dark mode. Use existing CSS variables, never hard-coded colours.
 - Colour meanings: accent = idea, amber = teacher said, red = exam trap, green = correct, cyan = analogy, grey = don't memorise.

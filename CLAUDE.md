@@ -46,6 +46,7 @@ New folder with `hub.json` + `subjects.json`, add it to `~/Projects/hub-kit/hubs
 
 ## Hard Rules
 - **Sources rule:** facts, formulas, definitions and spelling come strictly from slides, seminar PDFs and official answer keys (`slides/text/*.txt`). Lecture transcripts are context only; anything only in a transcript must be marked *"From the lecture (no slide)"*.
+- **Every word explained:** every word in questions, options, feedback, drills and flashcards has a tap explanation (`vocab`, `explain` or the subject's `lib/words.js`, shown by `lib/wordhelp.js`), and an explanation never gives the answer away. The subject's `node tools/validate.js` fails otherwise. New lectures must add their words in the same commit.
 - **No build step for the site / no npm:** plain HTML, CSS and JS. The Node tools only copy and generate files. Keep phone layout (16px gutters, no horizontal scroll) and light/dark CSS variables working.
 - **Keep user data safe:** don't change `prefix`, subject `key`s or `hubDoc`s, or Firestore paths (`users/{uid}/hubs/{id}`).
 - **Geology Hub** keeps its old cloud location `users/{uid}` (`"hubDoc": ""` in `subjects.json`), and its lectures 1–6 are old JS files in `geo/topics/` (listed in `catalogStatic` and `extraShell`). Don't change these.
