@@ -2,15 +2,16 @@
 // Study Hub offline support: caches the hub shell and every subject listed in subjects.json.
 // Bump V when you change root shell files or switcher.js. Content files (json, md, js, html)
 // are fetched fresh when online and served from cache when offline.
-const V = "study-hub-e8ef3de4";
+const V = "study-hub-c5627b62";
 const SHELL = [
   "./", "./index.html", "./switcher.js", "./manifest.webmanifest",
   "./lib/firebase-config.js", "./lib/firebase-sync.js", "./lib/cat.js", "./lib/stats.js", "./lib/focus.js",
   "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",
   /* HUB:BEGIN */
   "./bio/", "./bio/index.html", "./bio/app.js", "./bio/lib/cat.js",
-  "./bio/lib/firebase-config.js", "./bio/lib/firebase-sync.js", "./bio/lib/focus.js", "./bio/lib/lecture-lib.js",
-  "./bio/lib/slides.js", "./bio/lib/stats.js", "./bio/courses/bio/course.json",
+  "./bio/lib/equations.js", "./bio/lib/firebase-config.js", "./bio/lib/firebase-sync.js", "./bio/lib/focus.js",
+  "./bio/lib/lecture-lib.js", "./bio/lib/mathx.js", "./bio/lib/slides.js", "./bio/lib/stats.js",
+  "./bio/courses/bio/course.json",
   "./eco/", "./eco/index.html", "./eco/app.js", "./eco/lib/cat.js",
   "./eco/lib/firebase-config.js", "./eco/lib/firebase-sync.js", "./eco/lib/focus.js", "./eco/lib/lecture-lib.js",
   "./eco/lib/path.js", "./eco/lib/stats.js", "./eco/lib/tickall.js", "./eco/courses/eco/course.json",
