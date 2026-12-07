@@ -117,6 +117,21 @@ dl.facts dd{margin:0}
 .opt.no{border-color:var(--no);background:var(--no-soft)}
 .opt[disabled]{cursor:default}
 .fb{min-height:1.6em;font-weight:700;margin:10px 0 6px}
+.typein{display:flex;gap:8px;margin:12px 0 0}
+.typein input{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:0 14px;min-height:52px}
+.typein input:focus{outline:none;border-color:var(--acc)}
+.typein input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.typein input.no{border-color:var(--no);background:var(--no-soft)}
+.shake{animation:shake .35s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}}
+.spell{position:fixed;inset:0;z-index:60;background:var(--card);color:var(--ink);display:flex;padding:16px;overflow:auto}
+.spell-in{margin:auto;width:100%;max-width:520px;text-align:center}
+.spell-word{font-size:2rem;font-weight:800;margin:16px 0;overflow-wrap:anywhere;user-select:none;-webkit-user-select:none}
+.spell-word.blur{filter:blur(9px)}
+.spell-n{font-weight:700;min-height:1.5em}
+.spell-row{display:flex;gap:8px}
+.spell-row input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px;border:2px solid var(--line);border-radius:10px;background:var(--soft);color:inherit}
 .fb.good{color:var(--ok)}.fb.bad{color:var(--no)}
 .cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 12px}
 .cmp > div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
@@ -430,10 +445,17 @@ function rock(id, backFn) {
 /* ---------------- quiz ---------------- */
 function quizSetup() {
   crumb.textContent = "Quiz";
-  view('<div class="card"><h1>Quiz</h1><p class="mute">You see a photo and pick the rock. 10 photos per round; rocks you got wrong come back more often.</p>' +
-    "<h3>Which rocks?</h3>" + segHTML(S.scope) + '<button type="button" class="btn wide" id="go">Start</button></div>' +
+  var how = S.how === "type" ? "type" : "pick";
+  view('<div class="card"><h1>Quiz</h1><p class="mute">You see a photo and name the rock. 10 photos per round; rocks you got wrong come back more often.</p>' +
+    "<h3>Which rocks?</h3>" + segHTML(S.scope) +
+    '<h3>How do you answer?</h3><div class="seg" role="group" aria-label="How to answer">' + [["pick", "Pick from 4 names"], ["type", "Type the name"]].map(function (o) {
+      return '<button type="button" data-how="' + o[0] + '" aria-pressed="' + (o[0] === how) + '">' + o[1] + "</button>";
+    }).join("") + "</div>" +
+    '<p class="small mute">' + (how === "type" ? "No choices: type the rock's name. A small spelling slip still counts, but then you type the word correctly 5 times. A hint shows the next letter (that answer doesn't count towards \"known\")." : "Four names, one is right. The wrong ones are look-alikes.") + "</p>" +
+    '<button type="button" class="btn wide" id="go">Start</button></div>' +
     '<button type="button" class="btn ghost" id="bk">Back</button>');
   onSeg(function (sc) { S.scope = sc; save(); quizSetup(); });
+  [].forEach.call(app.querySelectorAll("[data-how]"), function (b) { b.onclick = function () { S.how = b.getAttribute("data-how"); save(); quizSetup(); }; });
   app.querySelector("#go").onclick = function () { quiz(S.scope); };
   app.querySelector("#bk").onclick = home;
 }
@@ -459,11 +481,72 @@ function choicesFor(r, pool) {
   return shuffle(picks);
 }
 
+/* ---------------- typed answers (same rules as the hub's "Type it") ----------------
+   Accents, capitals and brackets don't matter; "Granodiorite / tonalite" takes either name.
+   A slip of about 1 letter in 6 still counts as right, but typing another rock's name is wrong. */
+function normT(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\([^)]*\)/g, " ").replace(/[^a-z0-9]+/g, " ").trim(); }
+function lev(a, b) {
+  var m = a.length, n = b.length, d = [], i, j;
+  for (i = 0; i <= m; i++) d[i] = [i];
+  for (j = 0; j <= n; j++) d[0][j] = j;
+  for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[m][n];
+}
+function names(r) { return String(r.name).replace(/\([^)]*\)/g, " ").split(/\s*(?:\/|,| or )\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
+function slack(w) { return Math.max(1, Math.floor(w.length / 6)); }
+/* → {ok:true, typo:"Granite"?} · {other:"basalt"} (another rock) · {retry:"message"} */
+function readTyped(typed, r) {
+  var a = normT(typed); if (!a) return null;
+  var best = null; /* the closest rock name to what was typed */
+  ROCKS.forEach(function (x) {
+    names(x).forEach(function (nm) {
+      var d = lev(a, normT(nm));
+      if (!best || d < best.d || (d === best.d && x.id === r.id)) best = { id: x.id, nm: nm, d: d };
+    });
+  });
+  if (best.id === r.id && best.d === 0) return { ok: true };
+  if (best.id === r.id && best.d <= slack(normT(best.nm))) return { ok: true, typo: best.nm };
+  if (best.id !== r.id && best.d <= slack(normT(best.nm))) return { other: best.id };
+  if (a === "gneiss" && /gneiss$/.test(r.id)) return { retry: "Which gneiss? Type paragneiss or orthogneiss." };
+  return { retry: "Not quite. Try again, or use a hint." };
+}
+function shake(el) { el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake"); }
+
+/* Spelling practice: after a slip, the name is typed correctly 5 times in a row.
+   Readable until the first right try, then blurred; a mistake goes back to 0 and shows it again. */
+var SPELL_N = 5, SPELL = null;
+function spellLock(word, done) {
+  if (SPELL) { if (done) done(); return; }
+  var box = document.createElement("div"); box.className = "spell"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Spelling practice");
+  box.innerHTML = '<div class="spell-in"><h2>Spelling practice</h2><p>You made a spelling mistake. Type the name correctly <b>' + SPELL_N + ' times in a row</b>.</p><p class="spell-word">' + esc(word) + '</p><p class="spell-n" aria-live="polite"></p><div class="spell-row"><input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Type the name"><button type="button" class="btn">Check</button></div></div>';
+  var n = 0, inp = box.querySelector("input"), shown = box.querySelector(".spell-word"), count = box.querySelector(".spell-n");
+  function paint(msg) { count.textContent = n + " / " + SPELL_N + (msg ? " · " + msg : ""); shown.classList.toggle("blur", n > 0); }
+  function keys(e) {
+    e.stopImmediatePropagation();
+    if (e.key === "Enter") { e.preventDefault(); if (!e.repeat) submit(); }
+    else if (e.key === "Tab") { e.preventDefault(); inp.focus(); }
+    else if (document.activeElement !== inp) inp.focus();
+  }
+  function trap(e) { if (!box.contains(e.target)) inp.focus(); }
+  function close() { window.removeEventListener("keydown", keys, true); document.removeEventListener("focusin", trap); box.remove(); SPELL = null; if (done) done(); }
+  function submit() {
+    if (!inp.value.trim()) return;
+    var ok = normT(inp.value) === normT(word); n = ok ? n + 1 : 0; inp.value = "";
+    if (n >= SPELL_N) { close(); return; }
+    paint(ok ? "" : "Not quite, back to 0. Look at the word again."); if (!ok) shake(inp); inp.focus();
+  }
+  inp.onpaste = inp.ondrop = function (e) { e.preventDefault(); };
+  box.querySelector("button").onclick = submit;
+  SPELL = box; document.body.appendChild(box); paint("");
+  window.addEventListener("keydown", keys, true); document.addEventListener("focusin", trap);
+  inp.focus();
+}
+
 function quiz(scope) {
   S.scope = scope; save();
   var pool = ROCKS.filter(function (r) { return inScope(r, scope) && quizPhotos(r.id).length; });
   if (!pool.length) { quizSetup(); return; }
-  var N = 10, order = pickRocks(pool, N), results = [], used = {}, i = 0;
+  var N = 10, order = pickRocks(pool, N), results = [], used = {}, i = 0, how = S.how === "type" ? "type" : "pick";
   var label = scope === "all" ? "All rocks" : group(scope).name;
   function photoFor(id) {
     var ps = quizPhotos(id), fresh = ps.filter(function (p) { return !used[p.f]; }), from = fresh.length ? fresh : ps;
@@ -477,34 +560,64 @@ function quiz(scope) {
   }
   function ask() {
     if (i >= N) { done(); return; }
-    var r = BY[order[i]], p = photoFor(r.id), ch = choicesFor(r, pool);
+    var r = BY[order[i]], p = photoFor(r.id), typing = how === "type", ch = typing ? [] : choicesFor(r, pool), hints = 0;
     crumb.textContent = "Quiz · " + label + " · " + (i + 1) + " of " + N;
-    view(bar() + '<div class="card"><p class="eyebrow">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>Which rock is this?</h2>" +
+    view(bar() + '<div class="card"><p class="eyebrow">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>" + (typing ? "Name this rock" : "Which rock is this?") + "</h2>" +
       '<img class="qimg" data-zoom alt="A rock to identify" src="' + src(p) + '">' +
-      '<div class="opts">' + ch.map(function (c) { return '<button type="button" class="opt" data-c="' + c + '">' + esc(BY[c].name) + "</button>"; }).join("") + "</div>" +
+      (typing
+        ? '<form class="typein" id="tf"><input id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type the rock name…" aria-label="Rock name"><button type="submit" class="btn" id="tok">Check</button></form>' +
+          '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost" id="thint">Hint: show a letter</button><button type="button" class="btn ghost" id="tskip">I don\'t know</button></div><p class="small mute" id="th" role="status"></p>'
+        : '<div class="opts">' + ch.map(function (c) { return '<button type="button" class="opt" data-c="' + c + '">' + esc(BY[c].name) + "</button>"; }).join("") + "</div>") +
       '<div class="fb" role="status"></div><div class="after"></div></div>' +
       '<button type="button" class="linkbtn" id="quit">Stop the quiz</button>');
     zoomable(app);
     app.querySelector("#quit").onclick = function () { if (!results.length || confirm("Stop this round? Your answers so far are saved.")) home(); };
-    var opts = app.querySelector(".opts"), fb = app.querySelector(".fb"), after = app.querySelector(".after");
-    opts.onclick = function (ev) {
-      var b = ev.target.closest(".opt"); if (!b || b.disabled) return;
-      var c = b.getAttribute("data-c"), ok = c === r.id, s = st(r.id);
-      [].forEach.call(opts.querySelectorAll(".opt"), function (o) { o.disabled = true; if (o.getAttribute("data-c") === r.id) o.classList.add("ok"); });
-      if (ok) { s.right++; s.streak++; } else { s.wrong++; s.streak = 0; b.classList.add("no"); }
+    var fb = app.querySelector(".fb"), after = app.querySelector(".after");
+    /* c = the rock answered (null = "I don't know"); typo = the name as it should be spelled */
+    function finish(c, typo) {
+      var ok = c === r.id, s = st(r.id);
+      if (ok) { s.right++; if (!hints) s.streak++; } else { s.wrong++; s.streak = 0; }
       save();
       results.push({ id: r.id, ok: ok, picked: c });
       fb.className = "fb " + (ok ? "good" : "bad");
-      fb.textContent = ok ? "✓ Yes, " + r.name + "." : "✗ It's " + r.name + ".";
+      fb.textContent = ok ? "✓ Yes, " + r.name + "." + (typo ? " It's spelled " + typo + "." : "") : c ? "✗ It's " + r.name + ", not " + BY[c].name + "." : "✗ It's " + r.name + ".";
       var cmp = '<div class="cmp"><div class="right"><b>' + esc(r.name) + "</b><p>" + esc(r.look) + '</p><p class="small"><span class="acid ' + r.acid + '">' + esc(ACID[r.acid]) + "</span></p></div>";
-      if (!ok) { var w = BY[c]; cmp += '<div class="wrong"><b>Not ' + esc(w.name) + "</b><p>" + esc(w.look) + '</p><p class="small"><span class="acid ' + w.acid + '">' + esc(ACID[w.acid]) + "</span></p></div>"; }
+      if (c && !ok) { var w = BY[c]; cmp += '<div class="wrong"><b>Not ' + esc(w.name) + "</b><p>" + esc(w.look) + '</p><p class="small"><span class="acid ' + w.acid + '">' + esc(ACID[w.acid]) + "</span></p></div>"; }
       after.innerHTML = cmp + '</div><div class="row"><button type="button" class="btn" id="nx">' + (i + 1 < N ? "Next" : "See results") + '</button><button type="button" class="linkbtn" id="card">Open the ' + esc(r.name) + " card</button></div>";
       var nx = after.querySelector("#nx");
       nx.onclick = function () { i++; ask(); };
       after.querySelector("#card").onclick = function () { rock(r.id, function () { i++; ask(); }); };
-      try { nx.focus({ preventScroll: true }); } catch (e) {}
-      after.scrollIntoView({ block: "nearest" });
+      function toNext() { try { nx.focus({ preventScroll: true }); } catch (e) {} after.scrollIntoView({ block: "nearest" }); }
+      if (typo) spellLock(typo, toNext); else toNext();
+    }
+    if (!typing) {
+      var opts = app.querySelector(".opts");
+      opts.onclick = function (ev) {
+        var b = ev.target.closest(".opt"); if (!b || b.disabled) return;
+        var c = b.getAttribute("data-c");
+        [].forEach.call(opts.querySelectorAll(".opt"), function (o) { o.disabled = true; if (o.getAttribute("data-c") === r.id) o.classList.add("ok"); });
+        if (c !== r.id) b.classList.add("no");
+        finish(c);
+      };
+      return;
+    }
+    var tin = app.querySelector("#tin"), th = app.querySelector("#th"), word = names(r)[0];
+    function lockInput() { [].forEach.call(app.querySelectorAll("#tin,#tok,#thint,#tskip"), function (x) { x.disabled = true; }); }
+    app.querySelector("#tf").onsubmit = function (e) {
+      e.preventDefault();
+      var res = readTyped(tin.value, r); if (!res) return;
+      if (res.retry) { shake(tin); th.textContent = res.retry; tin.focus(); return; }
+      lockInput();
+      tin.classList.add(res.ok ? "ok" : "no");
+      finish(res.ok ? r.id : res.other, res.typo);
     };
+    app.querySelector("#thint").onclick = function () {
+      hints = Math.min(hints + 1, word.length);
+      th.textContent = "Starts with: " + word.slice(0, hints) + "… (" + word.replace(/\s/g, "").length + " letters)";
+      tin.focus();
+    };
+    app.querySelector("#tskip").onclick = function () { lockInput(); finish(null); };
+    try { tin.focus({ preventScroll: true }); } catch (e) {}
   }
   function done() {
     var right = results.filter(function (x) { return x.ok; }).length, missed = {};
