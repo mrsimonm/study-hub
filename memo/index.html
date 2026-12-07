@@ -183,6 +183,13 @@ html .dr-task,html .dr-in,html .mg,html .speak{border-radius:6px}
 /* the mouse in the Study Cat's game */
 html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10' shape-rendering='crispEdges'%3E%3Cpath fill='%23A9B4BE' d='M2 0h3v3H2zM7 0h3v3H7zM3 2h6v2h1v4H9v1H3V8H2V4h1z'/%3E%3Cpath fill='%23F59FB4' d='M3 1h1v1H3zM8 1h1v1H8zM5 7h2v1H5z'/%3E%3Cpath fill='%232A211E' d='M4 5h1v1H4zM7 5h1v1H7z'/%3E%3C/svg%3E") center/contain no-repeat}
 /* DESIGN:END */
+.spell{position:fixed;inset:0;z-index:60;background:var(--card);color:var(--ink);display:flex;padding:16px;overflow:auto}
+.spell-in{margin:auto;width:100%;max-width:520px;text-align:center}
+.spell-word{font-size:2rem;font-weight:800;margin:16px 0;overflow-wrap:anywhere;user-select:none;-webkit-user-select:none}
+.spell-word.blur{filter:blur(9px)}
+.spell-n{font-weight:700;min-height:1.5em}
+.spell-row{display:flex;gap:8px}
+.spell-row input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px;border:2px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -434,6 +441,36 @@ function dateOk(g, want) {
   return 1;
 }
 
+/* Spelling practice, as in the other drills: after a slip the name is typed correctly 5 times in a row.
+   Readable until the first right try, then blurred; a mistake goes back to 0 and shows it again. */
+var SPELL_N = 5, SPELL = null;
+function spellLock(word, done) {
+  if (SPELL) { if (done) done(); return; }
+  var box = document.createElement("div"); box.className = "spell"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Spelling practice");
+  box.innerHTML = '<div class="spell-in"><h2>Spelling practice</h2><p>You made a spelling mistake. Type the name correctly <b>' + SPELL_N + ' times in a row</b>.</p><p class="spell-word">' + esc(word) + '</p><p class="spell-n" aria-live="polite"></p><div class="spell-row"><input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Type the name"><button type="button" class="btn">Check</button></div></div>';
+  var n = 0, inp = box.querySelector("input"), shown = box.querySelector(".spell-word"), count = box.querySelector(".spell-n");
+  function paint(msg) { count.textContent = n + " / " + SPELL_N + (msg ? " · " + msg : ""); shown.classList.toggle("blur", n > 0); }
+  function keys(e) {
+    e.stopImmediatePropagation();
+    if (e.key === "Enter") { e.preventDefault(); if (!e.repeat) submit(); }
+    else if (e.key === "Tab") { e.preventDefault(); inp.focus(); }
+    else if (document.activeElement !== inp) inp.focus();
+  }
+  function trap(e) { if (!box.contains(e.target)) inp.focus(); }
+  function close() { window.removeEventListener("keydown", keys, true); document.removeEventListener("focusin", trap); box.remove(); SPELL = null; if (done) done(); }
+  function submit() {
+    if (!inp.value.trim()) return;
+    var ok = norm(inp.value) === norm(word); n = ok ? n + 1 : 0; inp.value = "";
+    if (n >= SPELL_N) { close(); return; }
+    paint(ok ? "" : "Not quite, back to 0. Look at the word again."); inp.focus();
+  }
+  inp.onpaste = inp.ondrop = function (e) { e.preventDefault(); };
+  box.querySelector("button").onclick = submit;
+  SPELL = box; document.body.appendChild(box); paint("");
+  window.addEventListener("keydown", keys, true); document.addEventListener("focusin", trap);
+  inp.focus();
+}
+
 /* Write the names from memory, oldest first (like the test). Calls done(mistakes). */
 function writeTask(host, part, opt, done) {
   var names = part.names, st = ds(opt.deck.id), last = names.length - 1;
@@ -499,6 +536,10 @@ function writeTask(host, part, opt, done) {
     nb.onclick = function () { done(mistakes); };
     try { nb.focus({ preventScroll: true }); } catch (e) {}
     fb.scrollIntoView({ block: "nearest" });
+    if (part.kind !== "date" && spell.length) (function practise(i) {
+      if (i < spell.length) spellLock(spell[i], function () { practise(i + 1); });
+      else try { nb.focus({ preventScroll: true }); } catch (e) {}
+    })(0);
   }
 }
 
