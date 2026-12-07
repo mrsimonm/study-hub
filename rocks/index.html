@@ -117,6 +117,7 @@ dl.facts dd{margin:0}
 .opt.no{border-color:var(--no);background:var(--no-soft)}
 .opt[disabled]{cursor:default}
 .fb{min-height:1.6em;font-weight:700;margin:10px 0 6px}
+.clue{margin:10px 0;font-size:.92rem;min-height:48px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .typein{display:flex;gap:8px;margin:12px 0 0}
 .typein input{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:0 14px;min-height:52px}
 .typein input:focus{outline:none;border-color:var(--acc)}
@@ -451,7 +452,8 @@ function quizSetup() {
     '<h3>How do you answer?</h3><div class="seg" role="group" aria-label="How to answer">' + [["pick", "Pick from 4 names"], ["type", "Type the name"]].map(function (o) {
       return '<button type="button" data-how="' + o[0] + '" aria-pressed="' + (o[0] === how) + '">' + o[1] + "</button>";
     }).join("") + "</div>" +
-    '<p class="small mute">' + (how === "type" ? "No choices: type the rock's name. A small spelling slip still counts, but then you type the word correctly 5 times. A hint shows the next letter (that answer doesn't count towards \"known\")." : "Four names, one is right. The wrong ones are look-alikes.") + "</p>" +
+    '<p class="small mute">' + (how === "type" ? "No choices: type the rock's name. A small spelling slip still counts, but then you type the word correctly 5 times. A hint shows the next letter (that answer doesn't count towards \"known\")." : "Four names, one is right. The wrong ones are look-alikes.") +
+    " Stuck? Every photo has an acid-test clue, like in the practicals. Rocks a photo alone can't separate (paragneiss and orthogneiss, claystone and mudstone, rhyolite, dacite and andesite) are never set against each other.</p>" +
     '<button type="button" class="btn wide" id="go">Start</button></div>' +
     '<button type="button" class="btn ghost" id="bk">Back</button>');
   onSeg(function (sc) { S.scope = sc; save(); quizSetup(); });
@@ -472,14 +474,21 @@ function pickRocks(pool, n) {
   }
   return out;
 }
+/* Pairs a photo alone can't tell apart (see the identification review in the project doc):
+   protolith (para/ortho), clay:silt ratio, and the exact composition of fine-grained volcanic rocks.
+   They are never offered as each other's wrong answer, and typing either one counts as right. */
+var TWINS = [["paragneiss", "orthogneiss"], ["claystone", "mudstone"], ["rhyolite", "dacite"], ["dacite", "andesite"]];
+function twins(a, b) { return TWINS.some(function (t) { return (t[0] === a && t[1] === b) || (t[0] === b && t[1] === a); }); }
 function choicesFor(r, pool) {
   var picks = [r.id];
-  shuffle(r.alike).forEach(function (a) { if (picks.length < 4 && picks.indexOf(a) < 0) picks.push(a); });
-  shuffle((pool.length >= 4 ? pool : ROCKS).map(function (x) { return x.id; })).forEach(function (a) {
-    if (picks.length < 4 && picks.indexOf(a) < 0) picks.push(a);
-  });
+  function add(a) { if (picks.length < 4 && picks.indexOf(a) < 0 && !twins(a, r.id)) picks.push(a); }
+  shuffle(r.alike).forEach(add);
+  shuffle(pool.map(function (x) { return x.id; })).forEach(add);
+  shuffle(ROCKS.map(function (x) { return x.id; })).forEach(add);
   return shuffle(picks);
 }
+/* What the acid test would show, worded so it doesn't name the rock group. */
+var ACID_CLUE = { strong: "Fizzes strongly", weak: "No fizz on the surface; fizzes weakly on scratched powder", maybe: "Varies between specimens: may fizz a little, or not at all", no: "No fizz" };
 
 /* ---------------- typed answers (same rules as the hub's "Type it") ----------------
    Accents, capitals and brackets don't matter; "Granodiorite / tonalite" takes either name.
@@ -504,10 +513,12 @@ function readTyped(typed, r) {
       if (!best || d < best.d || (d === best.d && x.id === r.id)) best = { id: x.id, nm: nm, d: d };
     });
   });
+  var near = best.d <= slack(normT(best.nm));
   if (best.id === r.id && best.d === 0) return { ok: true };
-  if (best.id === r.id && best.d <= slack(normT(best.nm))) return { ok: true, typo: best.nm };
-  if (best.id !== r.id && best.d <= slack(normT(best.nm))) return { other: best.id };
-  if (a === "gneiss" && /gneiss$/.test(r.id)) return { retry: "Which gneiss? Type paragneiss or orthogneiss." };
+  if (best.id === r.id && near) return { ok: true, typo: best.nm };
+  if (near && twins(best.id, r.id)) return { ok: true, twin: best.id, typo: best.d ? best.nm : null };
+  if (near) return { other: best.id };
+  if (a === "gneiss" && /gneiss$/.test(r.id)) return { ok: true, twin: "gneiss" };
   return { retry: "Not quite. Try again, or use a hint." };
 }
 function shake(el) { el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake"); }
@@ -564,6 +575,7 @@ function quiz(scope) {
     crumb.textContent = "Quiz · " + label + " · " + (i + 1) + " of " + N;
     view(bar() + '<div class="card"><p class="eyebrow">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>" + (typing ? "Name this rock" : "Which rock is this?") + "</h2>" +
       '<img class="qimg" data-zoom alt="A rock to identify" src="' + src(p) + '">' +
+      '<p class="clue" id="clue"><button type="button" class="btn ghost" id="acidq">Clue: acid test</button></p>' +
       (typing
         ? '<form class="typein" id="tf"><input id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type the rock name…" aria-label="Rock name"><button type="submit" class="btn" id="tok">Check</button></form>' +
           '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost" id="thint">Hint: show a letter</button><button type="button" class="btn ghost" id="tskip">I don\'t know</button></div><p class="small mute" id="th" role="status"></p>'
@@ -572,15 +584,22 @@ function quiz(scope) {
       '<button type="button" class="linkbtn" id="quit">Stop the quiz</button>');
     zoomable(app);
     app.querySelector("#quit").onclick = function () { if (!results.length || confirm("Stop this round? Your answers so far are saved.")) home(); };
-    var fb = app.querySelector(".fb"), after = app.querySelector(".after");
-    /* c = the rock answered (null = "I don't know"); typo = the name as it should be spelled */
-    function finish(c, typo) {
+    var fb = app.querySelector(".fb"), after = app.querySelector(".after"), clue = app.querySelector("#clue");
+    /* The acid test is what you would do in the practical, so using it costs nothing. */
+    function showAcid() { clue.innerHTML = 'Acid test: <span class="acid ' + r.acid + '">' + esc(ACID_CLUE[r.acid]) + "</span>"; }
+    app.querySelector("#acidq").onclick = showAcid;
+    /* c = the rock answered (null = "I don't know"); typo = the name as it should be spelled;
+       twin = a name accepted because a photo can't separate it from the right one */
+    function finish(c, typo, twin) {
       var ok = c === r.id, s = st(r.id);
       if (ok) { s.right++; if (!hints) s.streak++; } else { s.wrong++; s.streak = 0; }
       save();
       results.push({ id: r.id, ok: ok, picked: c });
+      if (app.querySelector("#acidq")) showAcid();
       fb.className = "fb " + (ok ? "good" : "bad");
-      fb.textContent = ok ? "✓ Yes, " + r.name + "." + (typo ? " It's spelled " + typo + "." : "") : c ? "✗ It's " + r.name + ", not " + BY[c].name + "." : "✗ It's " + r.name + ".";
+      fb.textContent = twin
+        ? "✓ Counts as right. This one is " + r.name + (twin === "gneiss" ? ", but from a photo paragneiss and orthogneiss" : ", but from a photo it and " + BY[twin].name) + " can't be told apart reliably." + (typo ? " It's spelled " + typo + "." : "")
+        : ok ? "✓ Yes, " + r.name + "." + (typo ? " It's spelled " + typo + "." : "") : c ? "✗ It's " + r.name + ", not " + BY[c].name + "." : "✗ It's " + r.name + ".";
       var cmp = '<div class="cmp"><div class="right"><b>' + esc(r.name) + "</b><p>" + esc(r.look) + '</p><p class="small"><span class="acid ' + r.acid + '">' + esc(ACID[r.acid]) + "</span></p></div>";
       if (c && !ok) { var w = BY[c]; cmp += '<div class="wrong"><b>Not ' + esc(w.name) + "</b><p>" + esc(w.look) + '</p><p class="small"><span class="acid ' + w.acid + '">' + esc(ACID[w.acid]) + "</span></p></div>"; }
       after.innerHTML = cmp + '</div><div class="row"><button type="button" class="btn" id="nx">' + (i + 1 < N ? "Next" : "See results") + '</button><button type="button" class="linkbtn" id="card">Open the ' + esc(r.name) + " card</button></div>";
@@ -609,7 +628,7 @@ function quiz(scope) {
       if (res.retry) { shake(tin); th.textContent = res.retry; tin.focus(); return; }
       lockInput();
       tin.classList.add(res.ok ? "ok" : "no");
-      finish(res.ok ? r.id : res.other, res.typo);
+      finish(res.ok ? r.id : res.other, res.typo, res.twin);
     };
     app.querySelector("#thint").onclick = function () {
       hints = Math.min(hints + 1, word.length);
