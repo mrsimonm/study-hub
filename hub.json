@@ -21,6 +21,16 @@
       "eyebrow": "Learn lists by heart",
       "desc": "Learn a list step by step, then train it a few minutes a day so it sticks. First deck: the geological time scale.",
       "note": "Geology: the time scale (lecture 9)"
+    },
+    {
+      "id": "rocks",
+      "name": "Rock ID",
+      "short": "Rocks",
+      "href": "rocks/",
+      "color": "var(--acc)",
+      "eyebrow": "Name rocks from photos",
+      "desc": "The 33 rocks from lectures 3–5: learn what to look for, quiz yourself on photos, or walk the identification key.",
+      "note": "Geology: igneous, metamorphic and sedimentary rocks"
     }
   ]
 }

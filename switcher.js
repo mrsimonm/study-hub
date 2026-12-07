@@ -35,7 +35,7 @@
       hubDoc: ""
     }
   ];
-  var TOOLS = [{"id":"memo","name":"Memorisation","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"}];
+  var TOOLS = [{"id":"memo","name":"Memorisation","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"},{"id":"rocks","name":"Rock ID","href":"rocks/","tint":"var(--acc)","sub":"Name rocks from photos"}];
   /* HUB:END */
 
   window.STUDY_HUBS = HUBS;

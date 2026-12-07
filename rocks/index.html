@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rock ID</title>
+<meta name="theme-color" content="#F2F4F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10161A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<!-- Rock ID: learn the rocks from lectures 3–5, then practise naming them from photos, or walk an identification key.
+     Rock cards: rocks.js. Photos: photos-locked/ holds them encrypted (made by lock-photos.js from the plain photos/, which stays out of git);
+     the page asks for the password once per device and decrypts them in the browser.
+     Progress is kept on this device only (localStorage "studyHub.rocks.v1"). -->
+<style>
+:root{
+  --bg:#F2F4F5; --card:#FFFFFF; --soft:#E7ECEE; --ink:#16212A; --mute:#566673; --line:#D6DEE2;
+  --acc:#2F5D73; --acc-ink:#FFFFFF; --acc-soft:#E0ECF2;
+  --ok:#1A7F4B; --ok-soft:#DDF2E6; --no:#B3261E; --no-soft:#F9E0DE; --hint:#8A5A00; --hint-soft:#FFF1D1;
+  --font-d:"Fraunces", Georgia, serif; --font-b:"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#10161A; --card:#192228; --soft:#222D34; --ink:#E7EEF2; --mute:#A0B1BC; --line:#2E3C45;
+  --acc:#8CC4DC; --acc-ink:#0D161B; --acc-soft:#1A3240;
+  --ok:#5FD39A; --ok-soft:#173828; --no:#FF8A80; --no-soft:#3D1F1E; --hint:#F2C46B; --hint-soft:#3A2E14;
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--font-b)}
+h1,h2,h3{font-family:var(--font-d);line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h1{font-size:1.8rem}h2{font-size:1.3rem}h3{font-size:1.05rem}
+p{margin:0 0 10px}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+.top-in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.top-in b{font-family:var(--font-d);font-size:1.1rem}
+.back{text-decoration:none;font-weight:700;font-size:.92rem;border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:4px 12px;color:var(--ink)}
+.crumb{color:var(--mute);font-size:.88rem;margin-left:auto}
+main{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 14px}
+.mute{color:var(--mute)}
+.small{font-size:.88rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:13px 20px;font-weight:700;background:var(--acc);color:var(--acc-ink);min-height:48px}
+.btn.wide{width:100%}
+.btn.ghost{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.linkbtn{border:0;background:none;color:var(--acc);text-decoration:underline;padding:4px 0;font-size:.9rem}
+.eyebrow{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--acc);font-weight:700;margin:0 0 4px}
+.note{background:var(--hint-soft);border-left:4px solid var(--hint);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.9rem}
+
+/* home */
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 14px}
+.mode{display:block;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.mode:hover:not([disabled]){border-color:var(--acc)}
+.mode[disabled]{opacity:.55;cursor:default}
+.unlock .row{display:flex;gap:8px;flex-wrap:wrap}
+.unlock input{flex:1;min-width:10rem;font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:0 14px;min-height:48px}
+.unlock #pwmsg{margin:8px 0 0;min-height:1.2em}
+.linkbtn{background:none;border:0;padding:0;color:var(--mute);text-decoration:underline;font:inherit;cursor:pointer}
+.mode .ic{font-size:1.8rem;line-height:1;display:block;margin:0 0 8px}
+.mode b{display:block;font-size:1.15rem;margin:0 0 4px}
+.mode span{color:var(--mute);font-size:.9rem}
+.meter{height:8px;background:var(--soft);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;background:var(--ok)}
+
+/* segmented filter */
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.seg button{border:1px solid var(--line);background:var(--card);padding:8px 14px;min-height:42px;font-weight:700}
+.seg button[aria-pressed="true"]{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+
+/* learn grid */
+.subhd{margin:18px 0 8px}
+.subhd p{margin:0;color:var(--mute);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.rk{display:block;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden}
+.rk:hover{border-color:var(--acc)}
+.rk .ph{aspect-ratio:4/3;background:var(--soft);display:block;width:100%;object-fit:cover}
+.rk .nm{display:block;padding:8px 10px 2px;font-weight:700}
+.rk .st{display:block;padding:0 10px 8px;color:var(--mute);font-size:.8rem}
+.rk .st .ok{color:var(--ok);font-weight:700}
+
+/* rock detail */
+.gal{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 12px}
+.gal .big{width:100%;max-height:420px;object-fit:contain;background:var(--soft);border-radius:10px;cursor:zoom-in}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}
+.thumbs button{border:2px solid transparent;padding:0;border-radius:8px;overflow:hidden;background:none;position:relative}
+.thumbs button[aria-current="true"]{border-color:var(--acc)}
+.thumbs img{width:72px;height:56px;object-fit:cover;display:block}
+.thumbs .tag{position:absolute;left:0;right:0;bottom:0;font-size:.6rem;background:rgba(0,0,0,.6);color:#fff;text-align:center}
+.cap{font-size:.82rem;color:var(--mute);margin:0}
+dl.facts{display:grid;grid-template-columns:minmax(7.5rem,max-content) 1fr;gap:6px 14px;margin:0}
+dl.facts dt{color:var(--mute);font-size:.88rem}
+dl.facts dd{margin:0}
+@media (max-width:480px){dl.facts{grid-template-columns:1fr;gap:0}dl.facts dd{margin:0 0 8px}}
+.look{background:var(--acc-soft);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.acid{display:inline-block;border-radius:6px;padding:2px 8px;font-weight:700;font-size:.88rem;background:var(--soft)}
+.acid.strong{background:var(--ok-soft);color:var(--ok)}
+.acid.weak,.acid.maybe{background:var(--hint-soft);color:var(--hint)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px;font-weight:700;min-height:44px}
+.chip:hover{border-color:var(--acc)}
+.nophoto{display:grid;place-items:center;aspect-ratio:4/3;background:var(--soft);color:var(--mute);border-radius:10px;font-size:.9rem;text-align:center;padding:10px}
+
+/* quiz */
+.qimg{width:100%;height:min(52vh,420px);object-fit:contain;background:var(--soft);border-radius:10px;display:block;margin:0 0 12px;cursor:zoom-in}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:480px){.opts{grid-template-columns:1fr}}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;font-weight:700;min-height:52px;text-align:left}
+.opt:hover:not([disabled]){border-color:var(--acc)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.no{border-color:var(--no);background:var(--no-soft)}
+.opt[disabled]{cursor:default}
+.fb{min-height:1.6em;font-weight:700;margin:10px 0 6px}
+.fb.good{color:var(--ok)}.fb.bad{color:var(--no)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 12px}
+.cmp > div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.cmp > div.right{border-color:var(--ok)}
+.cmp > div.wrong{border-color:var(--no)}
+.cmp b{display:block;margin:0 0 4px}
+.cmp p{margin:0 0 4px;font-size:.9rem}
+.qprog{display:flex;gap:4px;margin:0 0 12px}
+.qprog i{flex:1;height:8px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.qprog i.ok{background:var(--ok);border-color:var(--ok)}
+.qprog i.no{background:var(--no);border-color:var(--no)}
+.qprog i.cur{border-color:var(--acc);background:var(--acc-soft)}
+
+/* key */
+.kopts{display:grid;gap:8px;margin:12px 0}
+.kopts button{text-align:left;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;min-height:52px}
+.kopts button:hover{border-color:var(--acc)}
+.trail{font-size:.85rem;color:var(--mute);margin:0 0 10px;padding-left:1.3rem}
+.trail li{margin:2px 0}
+
+/* full-size photo */
+.zoom{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:16px;cursor:zoom-out}
+.zoom img{max-width:100%;max-height:100%;object-fit:contain}
+.zoom[hidden]{display:none}
+/* DESIGN:BEGIN: generated from hub-kit/design.css, edit there */
+/* Shared look for every hub. Edit here, then: node tools/design.js && node tools/build.js engines && node tools/build.js all
+   Neutral greys, one accent, one typeface, small radii. Colour is kept for meaning (right, wrong, trap, teacher). */
+:root{
+  --bg:#F7F7F5; --card:#FFFFFF; --soft:#EFEFEC; --ink:#1C1C1A; --mute:#62625C; --line:#DFDFDA;
+  --brand:#24527A; --brand-soft:#E8EEF4; --acc:var(--brand); --acc-soft:var(--brand-soft); --acc-ink:#FFFFFF;
+  --font-d:var(--font-b);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){
+  --bg:#131313; --card:#1A1A1A; --soft:#242423; --ink:#E9E9E5; --mute:#A2A29B; --line:#30302E;
+  --brand:#93B8DC; --brand-soft:#1D2A36; --acc-ink:#10161C;
+}}
+:root[data-theme=dark]{
+  --bg:#131313; --card:#1A1A1A; --soft:#242423; --ink:#E9E9E5; --mute:#A2A29B; --line:#30302E;
+  --brand:#93B8DC; --brand-soft:#1D2A36; --acc-ink:#10161C;
+}
+/* one accent everywhere, instead of a different colour per lecture */
+html:root body[data-topic][data-topic]{--acc:var(--brand);--acc-soft:var(--brand-soft)}
+
+h1,h2,h3{letter-spacing:-.012em}
+.top-in b,.brand b{font-size:1.05rem}
+
+/* header status: quiet text, not a row of pills */
+.hud{gap:2px}
+.hudchip{background:none;border:0;border-radius:6px;padding:3px 8px;font-weight:400;color:var(--mute)}
+button.hudchip:hover{background:var(--soft);color:var(--ink)}
+.homebtn,.hubsw-btn{border-radius:6px}
+.tab{font-weight:400;border-bottom-width:2px}
+.tab[aria-selected="true"]{font-weight:700}
+
+/* surfaces */
+.card,a.tile,.tile,.out,.chk,.fb,.opt{border-radius:6px}
+.btn,.ghost,.seg,.homebtn{border-radius:6px}
+a.tile,.tile{border-top-width:1px;border-top-color:var(--line)}
+a.tile:hover{border-color:var(--mute);background:var(--card)}
+.card[style*="border-left"],.card[style*="border-color"]{border-left-width:1px!important;border-color:var(--line)!important}
+.chk{border:1px solid var(--line)}
+.box{border-radius:0;border-left-width:2px;background:none;padding:2px 0 2px 14px}
+
+/* labels in sentence case */
+.tile .tn,.box > b:first-child,.chk .qh,th,.pt-kind{text-transform:none;letter-spacing:0;font-size:.82rem}
+.tile .tn{color:var(--mute);font-weight:400}
+.pill,.chip,.badge{border-radius:3px}
+.rail button{border-radius:2px;height:8px;border-width:1px}
+.bar,.bar i{border-radius:2px}
+.bar{height:4px}
+
+/* everything else that was a pill or a soft blob; "html " beats styles injected by scripts */
+html .hudchip,html .hubsw-btn,html .hubsw-cur,html .hubsw-item,html .hubsw-sync,html .hubsw-menu,.vfilter button,.need,.toast,#slidesbtn,
+.flash,.vcard,.mcard,.startbig button,.gamegrid button,.tf button,.tfstate,.match button,.typein input,.search,.mstar,.sdwrap,.sdcard,.glpop,
+.focuspanel,.bitebar,.modal .mbox,html .st-card,html .st-pill,html .pt-card{border-radius:6px}
+.hudchip .lv,.hudchip .lv i,.tile .pb,.mstar .pb,.mtimer,.pips i{border-radius:2px}
+.nexttest,.mcard,html .hubsw-item{border-left-width:1px;border-left-color:var(--line)}
+.toast{font-weight:400}
+html .ftimer-lab,html .hubsw-hd{text-transform:none;letter-spacing:0}
+html .st-kpi,html .st-kpi .kl,html .st-tbl th{text-transform:none;letter-spacing:0;border-radius:6px}
+/* exercise, formula and graph widgets */
+html .ap-chip,html .ap-opt,html .ap-in,html .ap-notes,html .ap-model,html .ap-task,html .ap-fx,html .fx-f,html .fx-q,html .fx-view,html .fx-chip,
+html .om-chip,html .om-grp,html .om-line,html .om-ta,html .mg-svg,html .pt-bar,html .pt-cta,html .pt-opt,html .ftimer-btn{border-radius:6px}
+html .ap-exid,html .fx-g,html .mg-tag,html .pt-kind{text-transform:none;letter-spacing:0}
+/* exam traps and "teacher said" keep their tint so they still stand out */
+.box.trap,.box.teach{padding:8px 14px}
+.box.trap{background:var(--trap-soft)}
+.box.teach{background:var(--teach-soft)}
+/* phone: keep the header status on one line */
+@media (max-width:520px){html .hud{gap:0;width:100%;margin-left:0;justify-content:space-between}html .hud .hudchip{padding:3px 2px;font-size:.74rem}html .hud .lv{display:none}}
+html .dr-task,html .dr-in,html .mg,html .speak{border-radius:6px}
+/* the mouse in the Study Cat's game */
+html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10' shape-rendering='crispEdges'%3E%3Cpath fill='%23A9B4BE' d='M2 0h3v3H2zM7 0h3v3H7zM3 2h6v2h1v4H9v1H3V8H2V4h1z'/%3E%3Cpath fill='%23F59FB4' d='M3 1h1v1H3zM8 1h1v1H8zM5 7h2v1H5z'/%3E%3Cpath fill='%232A211E' d='M4 5h1v1H4zM7 5h1v1H7z'/%3E%3C/svg%3E") center/contain no-repeat}
+/* DESIGN:END */
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="back" href="../?pick=1">← Subjects</a>
+  <b>Rock ID</b>
+  <span class="crumb" id="crumb"></span>
+</div></header>
+<main>
+  <div id="app" aria-live="polite"></div>
+</main>
+<div class="zoom" id="zoom" hidden><img alt=""></div>
+
+<script src="rocks.js"></script>
+<script src="photos-locked/photos.js"></script>
+<script>
+(function () {
+"use strict";
+var ROCKS = window.ROCKS, GROUPS = window.ROCK_GROUPS, KEY = window.ROCK_KEY, ACID = window.ACID_TEXT;
+var PHOTOS = window.ROCK_PHOTOS || {};
+var BY = {}; ROCKS.forEach(function (r) { BY[r.id] = r; });
+
+/* ---------------- storage (this device only) ---------------- */
+var SKEY = "studyHub.rocks.v1";
+var S = { stats: {}, scope: "all" };
+try { var raw = localStorage.getItem(SKEY); if (raw) { var p = JSON.parse(raw); if (p && p.stats) S = p; } } catch (e) {}
+function save() { try { localStorage.setItem(SKEY, JSON.stringify(S)); } catch (e) {} }
+function st(id) { if (!S.stats[id]) S.stats[id] = { right: 0, wrong: 0, streak: 0 }; return S.stats[id]; }
+/* A rock counts as "known" after 2 right answers in a row from a photo. */
+function known(id) { return !!(S.stats[id] && S.stats[id].streak >= 2); }
+
+/* ---------------- helpers ---------------- */
+var app = document.getElementById("app"), crumb = document.getElementById("crumb");
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function view(html) { app.innerHTML = html; window.scrollTo(0, 0); fillPhotos(app); }
+function group(id) { return GROUPS.filter(function (g) { return g.id === id; })[0]; }
+function subOf(r) { return group(r.group).subs.filter(function (s) { return s.id === r.sub; })[0]; }
+function photos(id) { return isLocked() ? [] : PHOTOS[id] || []; }
+function quizPhotos(id) { return photos(id).filter(function (p) { return !p.learnOnly; }); }
+/* A photo starts as a blank image that names its file after "#"; view() then swaps in the decrypted picture. */
+var BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+function src(p) { return PIC[p.f] || BLANK + "#" + encodeURIComponent(p.f); }
+function firstPhoto(id) { var q = quizPhotos(id); return q[0] || photos(id)[0]; }
+function inScope(r, scope) { return scope === "all" || r.group === scope; }
+function hasPhotos() { return Object.keys(PHOTOS).length > 0 && !isLocked(); }
+
+/* ---------------- locked photos ----------------
+   The photos on the site are encrypted (rocks/lock-photos.js). The password turns into a key once
+   (PBKDF2, slow on purpose); the key, not the password, is kept on this device so it opens by itself next time. */
+var LOCK = window.ROCK_LOCK, KKEY = "studyHub.rocks.key", AES = null, PIC = {}, PENDING = {};
+var cs = window.crypto && window.crypto.subtle;
+function isLocked() { return !!LOCK && !AES; }
+function b64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+function unseal(key, bytes) { return cs.decrypt({ name: "AES-GCM", iv: bytes.slice(0, 12) }, key, bytes.slice(12)); }
+function checkKey(key) {
+  return unseal(key, b64(LOCK.check)).then(function (d) { if (new TextDecoder().decode(d) !== "rocks-ok") throw 0; return key; });
+}
+function keyFromPassword(pw) {
+  return cs.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]).then(function (base) {
+    return cs.deriveKey({ name: "PBKDF2", salt: b64(LOCK.salt), iterations: LOCK.iter, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, true, ["decrypt"]);
+  }).then(checkKey);
+}
+function keepKey(key) {
+  return cs.exportKey("raw", key).then(function (raw) {
+    try { localStorage.setItem(KKEY, btoa(String.fromCharCode.apply(null, new Uint8Array(raw))) + "|" + LOCK.salt); } catch (e) {}
+    AES = key;
+  });
+}
+function savedKey() {
+  var v = null; try { v = localStorage.getItem(KKEY); } catch (e) {}
+  if (!LOCK || !cs || !v) return Promise.resolve();
+  var parts = v.split("|");
+  if (parts[1] !== LOCK.salt) { forgetKey(); return Promise.resolve(); } /* photos were re-locked with a new password */
+  return cs.importKey("raw", b64(parts[0]), "AES-GCM", false, ["decrypt"]).then(checkKey)
+    .then(function (k) { AES = k; }, function () { forgetKey(); });
+}
+function forgetKey() { try { localStorage.removeItem(KKEY); } catch (e) {} AES = null; }
+function picture(f) {
+  if (PIC[f]) return Promise.resolve(PIC[f]);
+  if (!PENDING[f]) PENDING[f] = fetch("photos-locked/" + encodeURIComponent(f)).then(function (r) {
+    if (!r.ok) throw new Error(r.status); return r.arrayBuffer();
+  }).then(function (buf) { return unseal(AES, new Uint8Array(buf)); }).then(function (d) {
+    return (PIC[f] = URL.createObjectURL(new Blob([d], { type: "image/jpeg" })));
+  }).catch(function (e) { delete PENDING[f]; throw e; });
+  return PENDING[f];
+}
+function fillPhotos(root) {
+  if (!AES) return;
+  [].forEach.call(root.querySelectorAll('img[src^="data:image/gif"]'), function (im) {
+    var f = decodeURIComponent(im.getAttribute("src").split("#")[1] || "");
+    if (f) picture(f).then(function (u) { im.src = u; }, function () {});
+  });
+}
+
+var zoom = document.getElementById("zoom");
+zoom.onclick = function () { zoom.hidden = true; };
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") zoom.hidden = true; });
+function zoomable(root) {
+  [].forEach.call(root.querySelectorAll("img[data-zoom]"), function (im) {
+    im.onclick = function () { zoom.querySelector("img").src = im.src; zoom.querySelector("img").alt = im.alt; zoom.hidden = false; };
+  });
+}
+function segHTML(cur) {
+  return '<div class="seg" role="group" aria-label="Rock group">' + [["all", "All rocks"]].concat(GROUPS.map(function (g) { return [g.id, g.name]; })).map(function (o) {
+    return '<button type="button" data-scope="' + o[0] + '" aria-pressed="' + (o[0] === cur) + '">' + esc(o[1]) + "</button>";
+  }).join("") + "</div>";
+}
+function onSeg(fn) { [].forEach.call(app.querySelectorAll("[data-scope]"), function (b) { b.onclick = function () { fn(b.getAttribute("data-scope")); }; }); }
+
+/* ---------------- home ---------------- */
+function home() {
+  crumb.textContent = "Geology · lectures 3–5";
+  var n = ROCKS.length, k = ROCKS.filter(function (r) { return known(r.id); }).length;
+  view("<h1>Rock ID</h1><p class=\"mute\">Learn the " + n + " rocks from lectures 3, 4 and 5, then practise naming them from photos, like in the identification practicals.</p>" +
+    (isLocked() ? '<form class="card unlock" id="unlock"><h3>Photos are locked</h3><p class="small mute">The rock photos need a password. Enter it once and this device remembers it. Without it, the cards and the key still work.</p>' +
+        '<div class="row"><input type="password" id="pw" autocomplete="current-password" aria-label="Password" placeholder="Password"' + (cs ? "" : " disabled") + '><button type="submit" class="btn" id="ok"' + (cs ? "" : " disabled") + '>Unlock</button></div>' +
+        '<p class="small" id="pwmsg" role="status">' + (cs ? "" : "This browser can't open the photos here.") + "</p></form>"
+      : hasPhotos() ? "" : '<div class="note">The rock photos are not on this copy of the site yet, so only the cards and the key work here.</div>') +
+    '<div class="modes">' +
+      '<button type="button" class="mode" id="m-learn"><span class="ic" aria-hidden="true">🪨</span><b>Learn</b><span>Every rock with its photos, what to look for, the acid test and its look-alikes.</span></button>' +
+      '<button type="button" class="mode" id="m-quiz"' + (hasPhotos() ? "" : " disabled") + '><span class="ic" aria-hidden="true">📷</span><b>Quiz</b><span>A photo, four names: which rock is it? 10 at a time, your weak rocks more often.</span></button>' +
+      '<button type="button" class="mode" id="m-key"><span class="ic" aria-hidden="true">🔎</span><b>Key</b><span>Answer questions about a rock, step by step, until you reach its name.</span></button>' +
+    "</div>" +
+    '<div class="card"><h3>Your progress</h3><div class="meter" aria-hidden="true"><i style="width:' + Math.round(100 * k / n) + '%"></i></div>' +
+    '<p class="small mute">' + k + " of " + n + " rocks known (named right twice in a row from a photo). Saved on this device.</p>" +
+    GROUPS.map(function (g) {
+      var rs = ROCKS.filter(function (r) { return r.group === g.id; });
+      return '<p class="small" style="margin:0 0 4px"><b>' + esc(g.name) + "</b>: " + rs.filter(function (r) { return known(r.id); }).length + " of " + rs.length + "</p>";
+    }).join("") + "</div>" +
+    (LOCK && AES ? '<p class="small"><button type="button" class="linkbtn" id="forget">Lock the photos again on this device</button></p>' : ""));
+  var un = app.querySelector("#unlock");
+  if (un) un.onsubmit = function (e) {
+    e.preventDefault();
+    var pw = app.querySelector("#pw"), msg = app.querySelector("#pwmsg"), ok = app.querySelector("#ok");
+    if (!pw.value || !cs) return;
+    ok.disabled = true; msg.textContent = "Checking…";
+    keyFromPassword(pw.value).then(keepKey).then(home, function () {
+      ok.disabled = false; msg.textContent = "That password doesn't open the photos. Try again."; pw.select();
+    });
+  };
+  var fg = app.querySelector("#forget");
+  if (fg) fg.onclick = function () { forgetKey(); home(); };
+  app.querySelector("#m-learn").onclick = function () { learn(S.scope); };
+  app.querySelector("#m-quiz").onclick = function () { quizSetup(); };
+  app.querySelector("#m-key").onclick = function () { key(); };
+}
+
+/* ---------------- learn ---------------- */
+function learn(scope) {
+  scope = scope || "all"; S.scope = scope; save();
+  crumb.textContent = "Learn";
+  var html = segHTML(scope);
+  GROUPS.filter(function (g) { return scope === "all" || g.id === scope; }).forEach(function (g) {
+    html += '<h2 style="margin-top:6px">' + esc(g.name) + ' <span class="mute small">(lecture ' + g.lecture + ")</span></h2><p class=\"mute small\">" + esc(g.intro) + "</p>";
+    g.subs.forEach(function (s) {
+      var rs = ROCKS.filter(function (r) { return r.group === g.id && r.sub === s.id; });
+      if (!rs.length) return;
+      html += '<div class="subhd"><h3>' + esc(s.name) + "</h3><p>" + esc(s.intro) + '</p></div><div class="grid">' + rs.map(function (r) {
+        var ph = firstPhoto(r.id);
+        return '<button type="button" class="rk" data-rock="' + r.id + '">' +
+          (ph ? '<img class="ph" loading="lazy" alt="" src="' + src(ph) + '">' : '<span class="ph"></span>') +
+          '<span class="nm">' + esc(r.name) + '</span><span class="st">' + (known(r.id) ? '<span class="ok">✓ known</span>' : isLocked() ? "photos locked" : photos(r.id).length + " photos") + "</span></button>";
+      }).join("") + "</div>";
+    });
+  });
+  view(html + '<p style="margin-top:18px"><button type="button" class="btn ghost" id="bk">Back</button></p>');
+  onSeg(learn);
+  [].forEach.call(app.querySelectorAll("[data-rock]"), function (b) { b.onclick = function () { rock(b.getAttribute("data-rock"), function () { learn(scope); }); }; });
+  app.querySelector("#bk").onclick = home;
+}
+
+function factsHTML(r) {
+  var rows = [];
+  function add(k, v) { if (v) rows.push("<dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd>"); }
+  add("Composition", r.comp); add("Protolith", r.protolith); add("Grade", r.grade);
+  add(r.group === "sedimentary" && r.sub !== "clastic" ? "Made of" : "Minerals", r.minerals);
+  add("Colour", r.colour); add("Grain size", r.grain); add("Texture", r.texture); add("Where it forms", r.env);
+  rows.push('<dt>Acid test</dt><dd><span class="acid ' + r.acid + '">' + esc(ACID[r.acid]) + "</span>" + (r.acidNote ? ' <span class="small mute">' + esc(r.acidNote) + "</span>" : "") + "</dd>");
+  return '<dl class="facts">' + rows.join("") + "</dl>";
+}
+
+function rock(id, backFn) {
+  var r = BY[id], s = subOf(r), g = group(r.group), ps = photos(id), cur = 0;
+  crumb.textContent = g.name + " · " + s.name;
+  function gal() {
+    if (!ps.length) return '<div class="nophoto">' + (isLocked() ? "Photos are locked: unlock them on the Rock ID start page" : "No photos yet") + "</div>";
+    var p = ps[cur];
+    return '<div class="gal"><img class="big" data-zoom alt="' + esc(r.name) + " photo " + (cur + 1) + '" src="' + src(p) + '">' +
+      '<p class="cap">Photo ' + (cur + 1) + " of " + ps.length + (p.field ? " · in the field" : "") + (p.learnOnly ? " · example, not used in the quiz" : "") + " · tap to enlarge</p>" +
+      (ps.length > 1 ? '<div class="thumbs">' + ps.map(function (q, i) {
+        return '<button type="button" data-ph="' + i + '" aria-current="' + (i === cur) + '" aria-label="Photo ' + (i + 1) + '"><img alt="" loading="lazy" src="' + src(q) + '">' + (q.field ? '<span class="tag">field</span>' : "") + "</button>";
+      }).join("") + "</div>" : "") + "</div>";
+  }
+  function draw() {
+    view('<div class="card"><p class="eyebrow">' + esc(g.name) + " · " + esc(s.name) + "</p><h1>" + esc(r.name) + "</h1>" + gal() +
+      '<div class="look"><b>What to look for:</b> ' + esc(r.look) + "</div>" + factsHTML(r) +
+      '<p class="small mute" style="margin:10px 0 0">Slides: lecture ' + esc(r.slide.replace(/^L(\d+) s(\d+)$/, "$1, slide $2")) + "</p></div>" +
+      '<div class="card"><h3>Easily mistaken for</h3><div class="chips">' + r.alike.map(function (a) {
+        return '<button type="button" class="chip" data-rock="' + a + '">' + esc(BY[a].name) + "</button>";
+      }).join("") + '</div><p class="small mute" style="margin:10px 0 0">Open one to compare what tells them apart.</p></div>' +
+      '<div class="row"><button type="button" class="btn ghost" id="bk">Back</button>' +
+      (quizPhotos(id).length ? '<button type="button" class="btn" id="qz">Quiz me on ' + esc(g.name.toLowerCase()) + " rocks</button>" : "") + "</div>");
+    zoomable(app);
+    [].forEach.call(app.querySelectorAll("[data-ph]"), function (b) {
+      b.onclick = function () { cur = +b.getAttribute("data-ph"); var y = window.scrollY; draw(); window.scrollTo(0, y); };
+    });
+    [].forEach.call(app.querySelectorAll(".chip[data-rock]"), function (b) {
+      b.onclick = function () { rock(b.getAttribute("data-rock"), function () { rock(id, backFn); }); };
+    });
+    app.querySelector("#bk").onclick = backFn || home;
+    var qz = app.querySelector("#qz"); if (qz) qz.onclick = function () { quiz(r.group); };
+  }
+  draw();
+}
+
+/* ---------------- quiz ---------------- */
+function quizSetup() {
+  crumb.textContent = "Quiz";
+  view('<div class="card"><h1>Quiz</h1><p class="mute">You see a photo and pick the rock. 10 photos per round; rocks you got wrong come back more often.</p>' +
+    "<h3>Which rocks?</h3>" + segHTML(S.scope) + '<button type="button" class="btn wide" id="go">Start</button></div>' +
+    '<button type="button" class="btn ghost" id="bk">Back</button>');
+  onSeg(function (sc) { S.scope = sc; save(); quizSetup(); });
+  app.querySelector("#go").onclick = function () { quiz(S.scope); };
+  app.querySelector("#bk").onclick = home;
+}
+
+/* Weak rocks (more wrong, fewer right, not yet known) are picked more often. */
+function weight(id) { var s = S.stats[id]; if (!s) return 3; return Math.max(1, 3 + 2 * s.wrong - s.right - (known(id) ? 2 : 0)); }
+function pickRocks(pool, n) {
+  var out = [], last = null;
+  for (var i = 0; i < n; i++) {
+    var bag = [];
+    pool.forEach(function (r) { if (r.id !== last || pool.length === 1) for (var w = weight(r.id); w > 0; w--) bag.push(r.id); });
+    var id = bag[Math.floor(Math.random() * bag.length)];
+    out.push(id); last = id;
+  }
+  return out;
+}
+function choicesFor(r, pool) {
+  var picks = [r.id];
+  shuffle(r.alike).forEach(function (a) { if (picks.length < 4 && picks.indexOf(a) < 0) picks.push(a); });
+  shuffle((pool.length >= 4 ? pool : ROCKS).map(function (x) { return x.id; })).forEach(function (a) {
+    if (picks.length < 4 && picks.indexOf(a) < 0) picks.push(a);
+  });
+  return shuffle(picks);
+}
+
+function quiz(scope) {
+  S.scope = scope; save();
+  var pool = ROCKS.filter(function (r) { return inScope(r, scope) && quizPhotos(r.id).length; });
+  if (!pool.length) { quizSetup(); return; }
+  var N = 10, order = pickRocks(pool, N), results = [], used = {}, i = 0;
+  var label = scope === "all" ? "All rocks" : group(scope).name;
+  function photoFor(id) {
+    var ps = quizPhotos(id), fresh = ps.filter(function (p) { return !used[p.f]; }), from = fresh.length ? fresh : ps;
+    var p = from[Math.floor(Math.random() * from.length)];
+    used[p.f] = true; return p;
+  }
+  function bar() {
+    return '<div class="qprog" aria-hidden="true">' + order.map(function (_, k) {
+      return '<i class="' + (k < results.length ? (results[k].ok ? "ok" : "no") : (k === i ? "cur" : "")) + '"></i>';
+    }).join("") + "</div>";
+  }
+  function ask() {
+    if (i >= N) { done(); return; }
+    var r = BY[order[i]], p = photoFor(r.id), ch = choicesFor(r, pool);
+    crumb.textContent = "Quiz · " + label + " · " + (i + 1) + " of " + N;
+    view(bar() + '<div class="card"><p class="eyebrow">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>Which rock is this?</h2>" +
+      '<img class="qimg" data-zoom alt="A rock to identify" src="' + src(p) + '">' +
+      '<div class="opts">' + ch.map(function (c) { return '<button type="button" class="opt" data-c="' + c + '">' + esc(BY[c].name) + "</button>"; }).join("") + "</div>" +
+      '<div class="fb" role="status"></div><div class="after"></div></div>' +
+      '<button type="button" class="linkbtn" id="quit">Stop the quiz</button>');
+    zoomable(app);
+    app.querySelector("#quit").onclick = function () { if (!results.length || confirm("Stop this round? Your answers so far are saved.")) home(); };
+    var opts = app.querySelector(".opts"), fb = app.querySelector(".fb"), after = app.querySelector(".after");
+    opts.onclick = function (ev) {
+      var b = ev.target.closest(".opt"); if (!b || b.disabled) return;
+      var c = b.getAttribute("data-c"), ok = c === r.id, s = st(r.id);
+      [].forEach.call(opts.querySelectorAll(".opt"), function (o) { o.disabled = true; if (o.getAttribute("data-c") === r.id) o.classList.add("ok"); });
+      if (ok) { s.right++; s.streak++; } else { s.wrong++; s.streak = 0; b.classList.add("no"); }
+      save();
+      results.push({ id: r.id, ok: ok, picked: c });
+      fb.className = "fb " + (ok ? "good" : "bad");
+      fb.textContent = ok ? "✓ Yes, " + r.name + "." : "✗ It's " + r.name + ".";
+      var cmp = '<div class="cmp"><div class="right"><b>' + esc(r.name) + "</b><p>" + esc(r.look) + '</p><p class="small"><span class="acid ' + r.acid + '">' + esc(ACID[r.acid]) + "</span></p></div>";
+      if (!ok) { var w = BY[c]; cmp += '<div class="wrong"><b>Not ' + esc(w.name) + "</b><p>" + esc(w.look) + '</p><p class="small"><span class="acid ' + w.acid + '">' + esc(ACID[w.acid]) + "</span></p></div>"; }
+      after.innerHTML = cmp + '</div><div class="row"><button type="button" class="btn" id="nx">' + (i + 1 < N ? "Next" : "See results") + '</button><button type="button" class="linkbtn" id="card">Open the ' + esc(r.name) + " card</button></div>";
+      var nx = after.querySelector("#nx");
+      nx.onclick = function () { i++; ask(); };
+      after.querySelector("#card").onclick = function () { rock(r.id, function () { i++; ask(); }); };
+      try { nx.focus({ preventScroll: true }); } catch (e) {}
+      after.scrollIntoView({ block: "nearest" });
+    };
+  }
+  function done() {
+    var right = results.filter(function (x) { return x.ok; }).length, missed = {};
+    results.forEach(function (x) { if (!x.ok) missed[x.id] = true; });
+    var miss = Object.keys(missed);
+    crumb.textContent = "Quiz · " + label;
+    view(bar() + '<div class="card"><h1>' + right + " of " + N + " right</h1>" +
+      (miss.length ? "<p>Look at these again; they come back more often next round:</p><div class=\"chips\">" + miss.map(function (id) {
+        return '<button type="button" class="chip" data-rock="' + id + '">' + esc(BY[id].name) + "</button>";
+      }).join("") + "</div>" : "<p>All right! Rocks you know well come up less often from now on.</p>") +
+      '<div class="row" style="margin-top:14px"><button type="button" class="btn" id="again">Another round</button><button type="button" class="btn ghost" id="hm">Done</button></div></div>');
+    [].forEach.call(app.querySelectorAll(".chip[data-rock]"), function (b) { b.onclick = function () { rock(b.getAttribute("data-rock"), done); }; });
+    app.querySelector("#again").onclick = function () { quiz(scope); };
+    app.querySelector("#hm").onclick = home;
+  }
+  ask();
+}
+
+/* ---------------- key ---------------- */
+function key() {
+  var trail = [];
+  function trailHTML() { return '<ol class="trail">' + trail.map(function (t) { return "<li>" + esc(t.a) + "</li>"; }).join("") + "</ol>"; }
+  function node(nid) {
+    var n = KEY[nid];
+    crumb.textContent = "Key · question " + (trail.length + 1);
+    view('<div class="card"><p class="eyebrow">Identification key</p>' +
+      (trail.length ? trailHTML() : '<p class="small mute">Have the rock (or a photo) in front of you. The key is a hint, not a rule: always check the rock card at the end.</p>') +
+      "<h2>" + esc(n.q) + '</h2><div class="kopts">' + n.opts.map(function (o, k) { return '<button type="button" data-k="' + k + '">' + esc(o[0]) + "</button>"; }).join("") + "</div>" +
+      '<div class="row">' + (trail.length ? '<button type="button" class="btn ghost" id="up">← Back one step</button>' : "") + '<button type="button" class="btn ghost" id="hm">Close</button></div></div>');
+    [].forEach.call(app.querySelectorAll("[data-k]"), function (b) {
+      b.onclick = function () {
+        var o = n.opts[+b.getAttribute("data-k")];
+        trail.push({ n: nid, a: o[0] });
+        if (KEY[o[1]]) node(o[1]); else result(o[1]);
+      };
+    });
+    var up = app.querySelector("#up"); if (up) up.onclick = function () { var t = trail.pop(); node(t.n); };
+    app.querySelector("#hm").onclick = home;
+  }
+  function result(id) {
+    var r = BY[id], ph = firstPhoto(id);
+    crumb.textContent = "Key · result";
+    view('<div class="card"><p class="eyebrow">The key says</p><h1>' + esc(r.name) + "</h1>" + trailHTML() +
+      (ph ? '<img class="qimg" data-zoom alt="' + esc(r.name) + '" src="' + src(ph) + '">' : "") +
+      '<div class="look"><b>Check:</b> ' + esc(r.look) + "</div>" +
+      '<p class="small mute">Doesn\'t match? Compare it with ' + r.alike.map(function (a) { return esc(BY[a].name); }).join(", ") + ".</p>" +
+      '<div class="row"><button type="button" class="btn" id="card">Open the card</button><button type="button" class="btn ghost" id="up">← Back one step</button><button type="button" class="btn ghost" id="again">Start again</button></div></div>');
+    zoomable(app);
+    app.querySelector("#card").onclick = function () { rock(id, function () { result(id); }); };
+    app.querySelector("#up").onclick = function () { var t = trail.pop(); node(t.n); };
+    app.querySelector("#again").onclick = key;
+  }
+  node("start");
+}
+
+savedKey().then(home, home);
+})();
+</script>
+</body>
+</html>
