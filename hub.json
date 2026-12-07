@@ -16,7 +16,6 @@
       "id": "memo",
       "name": "Memorisation",
       "short": "Memo",
-      "icon": "🧠",
       "href": "memo/",
       "color": "var(--acc)",
       "eyebrow": "Learn lists by heart",
