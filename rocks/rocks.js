@@ -84,7 +84,7 @@ window.ROCKS = [
     protolith: "Mudstone or shale", grade: "Low", minerals: "Fine mica, chlorite, quartz, feldspar",
     colour: "Dark gray, black, greenish-gray, purple, reddish", grain: "Very fine (grains invisible)", texture: "Foliated, slaty cleavage",
     look: "Dense and smooth; splits into thin, flat sheets; dull surface.",
-    acid: "no", alike: ["shale", "phyllite", "basalt"] },
+    acid: "no", alike: ["mudstone", "phyllite", "basalt"] },
   { id: "phyllite", name: "Phyllite", group: "metamorphic", sub: "foliated", slide: "L5 s46",
     protolith: "Shale or mudstone", grade: "Low to medium", minerals: "Fine mica, chlorite, quartz, feldspar",
     colour: "Gray, silvery-gray, greenish-gray, dark gray", grain: "Fine", texture: "Foliated, phyllitic sheen",
@@ -157,17 +157,12 @@ window.ROCKS = [
     grain: "Very fine (< 0.004 mm)", minerals: "Mostly clay minerals (kaolinite, illite), ± quartz",
     colour: "Gray, brown, reddish, greenish, yellowish", texture: "Extremely fine, compact, smooth",
     look: "Smooth, earthy and even; grains invisible; doesn't split into thin sheets like shale.",
-    env: "Lakes, deep sea, lagoons, floodplains", acid: "no", alike: ["mudstone", "siltstone", "shale"] },
-  { id: "mudstone", name: "Mudstone", group: "sedimentary", sub: "clastic", slide: "L4 s40",
+    env: "Lakes, deep sea, lagoons, floodplains", acid: "no", alike: ["mudstone", "siltstone"] },
+  { id: "mudstone", name: "Mudstone / Shale", group: "sedimentary", sub: "clastic", slide: "L4 s40–41",
     grain: "Fine: clay + silt (< 0.0625 mm)", minerals: "Quartz, clay minerals, a little feldspar",
-    colour: "Gray, dark gray, brown, reddish, greenish", texture: "Very fine, compact, massive",
-    look: "Smooth and even, no visible grains; does not split into thin layers (that would be shale).",
-    env: "Lakes, deep sea, lagoons, floodplains, deltas", acid: "maybe", alike: ["claystone", "shale", "siltstone"] },
-  { id: "shale", name: "Shale", group: "sedimentary", sub: "clastic", slide: "L4 s41",
-    grain: "Fine: clay + silt (< 0.0625 mm)", minerals: "Quartz, clay minerals, a little feldspar",
-    colour: "Dark gray, black, brown, reddish, greenish", texture: "Very fine, fissile",
-    look: "Like mudstone, but splits into thin, flat, parallel sheets; layered; smooth or earthy. Softer than slate.",
-    env: "Lakes, deep sea, lagoons, floodplains, deltas", acid: "maybe", alike: ["mudstone", "slate", "claystone"] },
+    colour: "Gray, dark gray, black, brown, reddish, greenish", texture: "Very fine, compact; massive (mudstone) or fissile (shale)",
+    look: "Smooth and even, no visible grains. Mudstone breaks in blocks; shale splits into thin, flat, parallel sheets. Softer than slate. Both are the same rock, so either name counts.",
+    env: "Lakes, deep sea, lagoons, floodplains, deltas", acid: "maybe", alike: ["claystone", "siltstone", "slate"] },
   /* ---------- Sedimentary: chemical ---------- */
   { id: "limestone", name: "Limestone", group: "sedimentary", sub: "chemical", slide: "L4 s47",
     minerals: "Calcite (CaCO₃)", colour: "Gray, white, cream, beige, yellowish", grain: "Variable, often fine",
@@ -199,7 +194,7 @@ window.ROCKS = [
     minerals: "Organic carbon from plants", colour: "Black to dark brown", grain: "Compact, fine",
     texture: "Layered; dull and earthy to shiny",
     look: "Black with a dull to glossy shine; light for its size; may show bands or plant imprints.",
-    env: "Swamps and peat wetlands", acid: "no", alike: ["shale", "basalt", "slate"] }
+    env: "Swamps and peat wetlands", acid: "no", alike: ["mudstone", "basalt", "slate"] }
 ];
 
 window.ACID_TEXT = {
@@ -226,7 +221,7 @@ window.ROCK_KEY = {
     ["Light and dark bands", "bands"] ] },
   sheets: { q: "How hard is it?", opts: [
     ["Hard; rings when tapped; doesn't crumble (metamorphic)", "slate"],
-    ["Softer; crumbles and feels earthy (sedimentary)", "shale"] ] },
+    ["Softer; crumbles and feels earthy (sedimentary)", "mudstone"] ] },
   bands: { q: "What are the bands like?", opts: [
     ["Looks like granite with bands: pink or white feldspar, even grains", "orthogneiss"],
     ["Thin, wavy or folded bands, rich in mica (from a sediment)", "paragneiss"] ] },
@@ -262,7 +257,6 @@ window.ROCK_KEY = {
     ["Dark gray to black", "basalt"] ] },
   mud: { q: "Rub it with your finger and look at the edges.", opts: [
     ["Slightly gritty", "siltstone"],
-    ["Smooth, and it splits into thin layers", "shale"],
-    ["Smooth, massive, no layers (clay and silt)", "mudstone"],
+    ["Smooth, no visible grains; breaks in blocks or splits into thin sheets (clay and silt)", "mudstone"],
     ["Very smooth, compact and earthy (pure clay)", "claystone"] ] }
 };

@@ -248,6 +248,10 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
 "use strict";
 var ROCKS = window.ROCKS, GROUPS = window.ROCK_GROUPS, KEY = window.ROCK_KEY, ACID = window.ACID_TEXT;
 var PHOTOS = window.ROCK_PHOTOS || {};
+/* Mudstone and shale are one rock here (Mudstone / Shale): the shale photos join the mudstone ones. */
+if (PHOTOS.shale) { PHOTOS.mudstone = (PHOTOS.mudstone || []).concat(PHOTOS.shale); delete PHOTOS.shale; }
+/* Rocks a photo can't tell apart by size alone: the quiz offers their grain size as a clue (from the rock cards). */
+var GRAIN_CLUE = ["sandstone", "siltstone", "claystone", "mudstone", "limestone", "travertine"];
 var BY = {}; ROCKS.forEach(function (r) { BY[r.id] = r; });
 
 /* ---------------- storage (this device only) ---------------- */
@@ -611,10 +615,12 @@ function quiz(scope) {
   function ask() {
     if (i >= N) { done(); return; }
     var r = BY[order[i]], p = photoFor(r.id), typing = how === "type", ch = typing ? [] : choicesFor(r, pool), hints = 0;
+    var qps = quizPhotos(r.id), qi = Math.max(0, qps.indexOf(p));
     crumb.textContent = "Quiz · " + label + " · " + (i + 1) + " of " + N;
-    view(bar() + '<div class="card"><p class="eyebrow">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>" + (typing ? "Name this rock" : "Which rock is this?") + "</h2>" +
+    view(bar() + '<div class="card"><p class="eyebrow" id="qeye">Photo ' + (i + 1) + " of " + N + (p.field ? " · in the field" : "") + "</p><h2>" + (typing ? "Name this rock" : "Which rock is this?") + "</h2>" +
       '<img class="qimg" data-zoom alt="A rock to identify" src="' + src(p) + '">' +
-      '<p class="clue" id="clue"><button type="button" class="btn ghost" id="acidq">Clue: acid test</button></p>' +
+      (qps.length > 1 ? '<p class="small" style="margin:6px 0"><button type="button" class="btn ghost" id="nphoto">Next photo (' + (qi + 1) + " of " + qps.length + ")</button></p>" : "") +
+      '<p class="clue" id="clue"></p>' +
       (typing
         ? '<form class="typein" id="tf"><input id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type the rock name…" aria-label="Rock name"><button type="submit" class="btn" id="tok">Check</button></form>' +
           '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost" id="thint">Hint: show a letter</button><button type="button" class="btn ghost" id="tskip">I don\'t know</button></div><p class="small mute" id="th" role="status"></p>'
@@ -624,9 +630,25 @@ function quiz(scope) {
     zoomable(app);
     app.querySelector("#quit").onclick = function () { if (!results.length || confirm("Stop this round? Your answers so far are saved.")) home(); };
     var fb = app.querySelector(".fb"), after = app.querySelector(".after"), clue = app.querySelector("#clue");
-    /* The acid test is what you would do in the practical, so using it costs nothing. */
-    function showAcid() { clue.innerHTML = 'Acid test: <span class="acid ' + r.acid + '">' + esc(ACID_CLUE[r.acid]) + "</span>"; }
-    app.querySelector("#acidq").onclick = showAcid;
+    /* The acid test is what you would do in the practical, so using it costs nothing. The grain size is on the rock cards too. */
+    var hasGrain = GRAIN_CLUE.indexOf(r.id) >= 0 && !!r.grain, acidOn = false, grainOn = false;
+    function drawClue() {
+      clue.innerHTML = (acidOn ? 'Acid test: <span class="acid ' + r.acid + '">' + esc(ACID_CLUE[r.acid]) + "</span>" : '<button type="button" class="btn ghost" id="acidq">Clue: acid test</button>') +
+        (hasGrain ? " " + (grainOn ? "<br>Grain size: <b>" + esc(r.grain) + "</b>" : '<button type="button" class="btn ghost" id="grainq">Clue: grain size</button>') : "");
+      var a = clue.querySelector("#acidq"), g = clue.querySelector("#grainq");
+      if (a) a.onclick = function () { acidOn = true; drawClue(); };
+      if (g) g.onclick = function () { grainOn = true; drawClue(); };
+    }
+    function showAcid() { acidOn = true; grainOn = hasGrain; drawClue(); }
+    drawClue();
+    /* Next photo: look at the same rock from another angle (every quiz photo of it, one after the other). */
+    var np = app.querySelector("#nphoto");
+    if (np) np.onclick = function () {
+      qi = (qi + 1) % qps.length; var q = qps[qi]; used[q.f] = true;
+      var im = app.querySelector(".qimg"); im.src = src(q); fillPhotos(app);
+      app.querySelector("#qeye").textContent = "Photo " + (i + 1) + " of " + N + (q.field ? " · in the field" : "");
+      np.textContent = "Next photo (" + (qi + 1) + " of " + qps.length + ")";
+    };
     /* c = the rock answered (null = "I don't know"); typo = the name as it should be spelled;
        twin = a name accepted because a photo can't separate it from the right one */
     function finish(c, typo, twin) {
@@ -634,7 +656,7 @@ function quiz(scope) {
       if (ok) { s.right++; if (!hints) s.streak++; } else { s.wrong++; s.streak = 0; }
       save();
       results.push({ id: r.id, ok: ok, picked: c });
-      if (app.querySelector("#acidq")) showAcid();
+      showAcid();
       fb.className = "fb " + (ok ? "good" : "bad");
       fb.textContent = twin
         ? "✓ Counts as right. This one is " + r.name + (twin === "gneiss" ? ", but from a photo paragneiss and orthogneiss" : ", but from a photo it and " + BY[twin].name) + " can't be told apart reliably." + (typo ? " It's spelled " + typo + "." : "")
