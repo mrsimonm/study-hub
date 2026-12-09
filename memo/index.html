@@ -197,6 +197,7 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
   <a class="back" href="../?pick=1">← Subjects</a>
   <b>Memorisation</b>
   <span class="crumb" id="crumb"></span>
+  <button type="button" class="setbtn" id="setbtn" aria-haspopup="dialog">Settings</button>
 </div></header>
 <main>
   <div id="app" aria-live="polite"></div>
@@ -441,11 +442,49 @@ function dateOk(g, want) {
   return 1;
 }
 
+/* Settings: same shared switch as the subject hubs (one key for every hub on this device). */
+var SETTINGS = [
+  { id: "spellRepeat", label: "Repeat the word after a spelling slip", desc: "When you make a spelling mistake you must type the word correctly 5 times in a row before you can go on. Switch it off to see the right spelling and carry on straight away.", def: true }
+];
+var SET_KEY = "hubKit.settings.v1";
+function setAll() { try { var p = JSON.parse(localStorage.getItem(SET_KEY)); return p && typeof p === "object" && !Array.isArray(p) ? p : {}; } catch (e) { return {}; } }
+function setGet(id) { var v = setAll()[id]; if (typeof v === "boolean") return v; for (var i = 0; i < SETTINGS.length; i++) if (SETTINGS[i].id === id) return SETTINGS[i].def; return false; }
+function setPut(id, v) { var a = setAll(); a[id] = !!v; try { localStorage.setItem(SET_KEY, JSON.stringify(a)); } catch (e) {} }
+function spellOn() { return setGet("spellRepeat"); }
+function openSettings(opener) {
+  if (document.getElementById("setov")) return;
+  if (!document.getElementById("setcss")) {
+    var s = document.createElement("style"); s.id = "setcss";
+    s.textContent = ".setbtn{margin-left:auto;border:0;background:none;color:var(--mute);font:inherit;font-size:.84rem;padding:3px 8px;border-radius:6px;cursor:pointer}.setbtn:hover{background:var(--soft);color:var(--ink)}.setov{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.5);display:flex;padding:16px;overflow:auto}.setbox{margin:auto;width:100%;max-width:480px;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ccc);border-radius:14px;padding:18px}.setbox h2{margin:0 0 10px}.set-row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line,#ccc);cursor:pointer}.set-row input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--acc,#2F5D73)}.set-row b{display:block}.set-row small{display:block;color:var(--mute,#666);font-size:.88rem;margin-top:3px}.set-end{display:flex;justify-content:flex-end;margin-top:8px}";
+    document.head.appendChild(s);
+  }
+  var ov = document.createElement("div"); ov.className = "setov"; ov.id = "setov";
+  ov.innerHTML = '<div class="setbox" role="dialog" aria-modal="true" aria-labelledby="settitle"><h2 id="settitle">Settings</h2>' + SETTINGS.map(function (x) { return '<label class="set-row"><input type="checkbox" data-set="' + esc(x.id) + '"' + (setGet(x.id) ? " checked" : "") + '><span><b>' + esc(x.label) + '</b><small>' + esc(x.desc) + '</small></span></label>'; }).join("") + '<div class="set-end"><button type="button" class="btn" data-setdone>Done</button></div></div>';
+  var box = ov.firstChild;
+  function close() { document.removeEventListener("keydown", keys, true); ov.remove(); if (opener && opener.focus) opener.focus(); }
+  function keys(e) {
+    if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); return; }
+    if (e.key === "Tab") {
+      var f = [].slice.call(box.querySelectorAll("input,button")), i = f.indexOf(document.activeElement);
+      if (i < 0 || (e.shiftKey && i === 0) || (!e.shiftKey && i === f.length - 1)) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+    }
+    if (box.contains(e.target)) e.stopPropagation();
+  }
+  box.onchange = function (e) { var t = e.target; if (t && t.getAttribute && t.getAttribute("data-set")) setPut(t.getAttribute("data-set"), t.checked); };
+  box.querySelector("[data-setdone]").onclick = close;
+  ov.onclick = function (e) { if (e.target === ov) close(); };
+  document.body.appendChild(ov); document.addEventListener("keydown", keys, true);
+  box.querySelector("input").focus();
+}
+(function () {
+  var b = document.getElementById("setbtn"); if (!b) return;
+  b.onclick = function (e) { e.stopPropagation(); openSettings(b); };
+})();
 /* Spelling practice, as in the other drills: after a slip the name is typed correctly 5 times in a row.
    Readable until the first right try, then blurred; a mistake goes back to 0 and shows it again. */
 var SPELL_N = 5, SPELL = null;
 function spellLock(word, done) {
-  if (SPELL) { if (done) done(); return; }
+  if (SPELL || !spellOn()) { if (done) done(); return; }
   var box = document.createElement("div"); box.className = "spell"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Spelling practice");
   box.innerHTML = '<div class="spell-in"><h2>Spelling practice</h2><p>You made a spelling mistake. Type the name correctly <b>' + SPELL_N + ' times in a row</b>.</p><p class="spell-word">' + esc(word) + '</p><p class="spell-n" aria-live="polite"></p><div class="spell-row"><input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Type the name"><button type="button" class="btn">Check</button></div></div>';
   var n = 0, inp = box.querySelector("input"), shown = box.querySelector(".spell-word"), count = box.querySelector(".spell-n");

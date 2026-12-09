@@ -19,18 +19,18 @@
 
   var CATALOG = {
     bio: [
-      { id: "t1", num: 1, short: "Cell nucleus", steps: 7, q: 12, voc: 20, mas: true },
-      { id: "t2", num: 2, short: "Genetic mechanisms", steps: 7, q: 12, voc: 22, mas: true },
-      { id: "t3", num: 3, short: "Viruses", steps: 8, q: 12, voc: 17, mas: true },
-      { id: "t4", num: 4, short: "Cells I", steps: 9, q: 12, voc: 16, mas: true },
-      { id: "t5", num: 5, short: "Cells II", steps: 9, q: 12, voc: 19, mas: true },
-      { id: "t6", num: 6, short: "Cell cycle", steps: 7, q: 12, voc: 22, mas: true },
-      { id: "t7", num: 7, short: "Respiration", steps: 7, q: 12, voc: 16, mas: true },
-      { id: "t8", num: 8, short: "Photosynthesis", steps: 7, q: 12, voc: 24, mas: true },
-      { id: "t9", num: 9, short: "Plant physiology", steps: 14, q: 14, voc: 26, mas: true },
-      { id: "t10", num: 10, short: "Animal physiology", steps: 8, q: 12, voc: 22, mas: true },
-      { id: "t11", num: 11, short: "Taxonomy", steps: 8, q: 12, voc: 22, mas: true },
-      { id: "t12", num: 12, short: "Evolution", steps: 8, q: 12, voc: 22, mas: true }
+      { id: "t1", num: 1, short: "Cell nucleus", steps: 7, q: 88, voc: 20, mas: true },
+      { id: "t2", num: 2, short: "Genetic mechanisms", steps: 7, q: 76, voc: 22, mas: true },
+      { id: "t3", num: 3, short: "Viruses", steps: 8, q: 84, voc: 17, mas: true },
+      { id: "t4", num: 4, short: "Cells I", steps: 9, q: 103, voc: 16, mas: true },
+      { id: "t5", num: 5, short: "Cells II", steps: 9, q: 92, voc: 19, mas: true },
+      { id: "t6", num: 6, short: "Cell cycle", steps: 7, q: 71, voc: 22, mas: true },
+      { id: "t7", num: 7, short: "Respiration", steps: 7, q: 67, voc: 16, mas: true },
+      { id: "t8", num: 8, short: "Photosynthesis", steps: 7, q: 67, voc: 24, mas: true },
+      { id: "t9", num: 9, short: "Plant physiology", steps: 14, q: 183, voc: 26, mas: true },
+      { id: "t10", num: 10, short: "Animal physiology", steps: 8, q: 92, voc: 22, mas: true },
+      { id: "t11", num: 11, short: "Taxonomy", steps: 8, q: 78, voc: 22, mas: true },
+      { id: "t12", num: 12, short: "Evolution", steps: 8, q: 67, voc: 22, mas: true }
     ],
     eco: [
       { id: "t1", num: 1, short: "Basics & history", steps: 3, q: 15, voc: 16, mas: true },
