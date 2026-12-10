@@ -153,6 +153,11 @@ dl.facts dd{margin:0}
 .trail{font-size:.85rem;color:var(--mute);margin:0 0 10px;padding-left:1.3rem}
 .trail li{margin:2px 0}
 
+/* describe */
+.fchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:8px}
+.fchip{border:2px solid var(--ok);background:var(--ok-soft);border-radius:12px;padding:6px 12px;font-weight:700}
+.fchip.miss{border-color:var(--line);background:var(--soft);color:var(--mute);font-weight:400}
+
 /* full-size photo */
 .zoom{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:16px;cursor:zoom-out}
 .zoom img{max-width:100%;max-height:100%;object-fit:contain}
@@ -242,6 +247,7 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
 <div class="zoom" id="zoom" hidden><img alt=""></div>
 
 <script src="rocks.js"></script>
+<script src="keywords.js"></script>
 <script src="photos-locked/photos.js"></script>
 <script>
 (function () {
@@ -354,6 +360,7 @@ function home() {
     '<div class="modes">' +
       '<button type="button" class="mode" id="m-learn"><span class="ic" aria-hidden="true">🪨</span><b>Learn</b><span>Every rock with its photos, what to look for, the acid test and its look-alikes.</span></button>' +
       '<button type="button" class="mode" id="m-quiz"' + (hasPhotos() ? "" : " disabled") + '><span class="ic" aria-hidden="true">📷</span><b>Quiz</b><span>A photo, four names: which rock is it? 10 at a time, your weak rocks more often.</span></button>' +
+      '<button type="button" class="mode" id="m-desc"><span class="ic" aria-hidden="true">✍️</span><b>Describe</b><span>Say what you see in your own words, one feature at a time. The app tells you which ones are key signs of the rock.</span></button>' +
       '<button type="button" class="mode" id="m-key"><span class="ic" aria-hidden="true">🔎</span><b>Key</b><span>Answer questions about a rock, step by step, until you reach its name.</span></button>' +
     "</div>" +
     '<div class="card"><h3>Your progress</h3><div class="meter" aria-hidden="true"><i style="width:' + Math.round(100 * k / n) + '%"></i></div>' +
@@ -377,6 +384,7 @@ function home() {
   if (fg) fg.onclick = function () { forgetKey(); home(); };
   app.querySelector("#m-learn").onclick = function () { learn(S.scope); };
   app.querySelector("#m-quiz").onclick = function () { quizSetup(); };
+  app.querySelector("#m-desc").onclick = function () { describeSetup(); };
   app.querySelector("#m-key").onclick = function () { key(); };
 }
 
@@ -712,6 +720,143 @@ function quiz(scope) {
     [].forEach.call(app.querySelectorAll(".chip[data-rock]"), function (b) { b.onclick = function () { rock(b.getAttribute("data-rock"), done); }; });
     app.querySelector("#again").onclick = function () { quiz(scope); };
     app.querySelector("#hm").onclick = home;
+  }
+  ask();
+}
+
+/* ---------------- describe (keyword recognition) ----------------
+   You type one feature at a time ("large fragments"). The words are matched against the concepts in keywords.js:
+   every phrase counts in any order, plural/ending differences and small typos are ignored.
+   A feature that is a key sign of this rock is ticked; a real feature that isn't one of its key signs is said so;
+   anything else is "not recognised". */
+var WORDS = window.ROCK_WORDS || { concepts: [], rocks: {} }, CON = {}, STOP = {};
+"a an the of with and is are it its has have in on to that very for like".split(" ").forEach(function (w) { STOP[w] = 1; });
+function wnorm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
+function wstem(w) {
+  if (/^colou?r$/.test(w)) return "colour";
+  if (w === "grey") return "gray";
+  if (w.length > 5 && /ly$/.test(w)) w = w.slice(0, -2);
+  if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + "y";
+  if (w.length > 4 && /(ss|x|z|ch|sh)es$/.test(w)) return w.slice(0, -2);
+  if (w.length > 4 && /ed$/.test(w)) return w.slice(0, -2);
+  if (w.length > 5 && /ing$/.test(w)) return w.slice(0, -3);
+  if (w.length > 3 && /[^su]s$/.test(w)) return w.slice(0, -1);
+  return w;
+}
+function wtoks(s) { return wnorm(s).split(" ").filter(function (w) { return w && !STOP[w]; }).map(wstem); }
+WORDS.concepts.forEach(function (s) {
+  var p = s.split("|");
+  CON[p[0]] = { id: p[0], cat: p[1], label: p[2], tags: p[3].split(";").map(wtoks).filter(function (t) { return t.length; }) };
+});
+/* 2 = same word, 1 = one letter off (only for longer words), 0 = different */
+function wsame(a, b) { return a === b ? 2 : (a.length >= 6 && b.length >= 6 && lev(a, b) <= 1) ? 1 : 0; }
+/* → the concepts that the typed text says (best phrase per concept; a longer phrase beats the shorter one inside it) */
+function readWords(text) {
+  var inp = wtoks(text), out = [];
+  if (!inp.length) return out;
+  Object.keys(CON).forEach(function (id) {
+    var best = null;
+    CON[id].tags.forEach(function (t) {
+      var exact = true, ok = t.every(function (w) {
+        var m = 0; inp.forEach(function (x) { var s = wsame(x, w); if (s > m) m = s; });
+        if (m === 0) return false; if (m === 1) exact = false; return true;
+      });
+      if (ok && (!best || t.length > best.t.length || (t.length === best.t.length && exact && !best.exact))) best = { c: CON[id], t: t, exact: exact };
+    });
+    if (best) out.push(best);
+  });
+  out = out.filter(function (a) { return !out.some(function (b) { return b !== a && b.t.length > a.t.length && a.t.every(function (w) { return b.t.indexOf(w) >= 0; }); }); });
+  if (out.some(function (x) { return x.exact; })) out = out.filter(function (x) { return x.exact; });
+  return out.map(function (x) { return x.c; });
+}
+
+function describeSetup() {
+  crumb.textContent = "Describe";
+  var pool = ROCKS.filter(function (r) { return inScope(r, S.scope) && WORDS.rocks[r.id]; });
+  var photo = hasPhotos();
+  view('<div class="card"><h1>Describe</h1><p class="mute">Practise the words for what you see. ' + (photo ? "You get a photo with the name hidden" : "You get a rock name (the photos are locked, so it is from memory)") +
+    ". Type one feature at a time (like <i>large fragments</i> or <i>no visible grains</i>) and press Enter. The app ticks the ones that are key signs of that rock. Different wordings work.</p>" +
+    "<h3>Which rocks?</h3>" + segHTML(S.scope) +
+    '<p class="small mute">' + pool.length + ' rocks in this set. The key signs come from the rock cards: grain size, colour, minerals, layers, the shape of pieces, hardness and the acid test.</p>' +
+    '<button type="button" class="btn wide" id="go"' + (pool.length ? "" : " disabled") + '>Start</button></div><button type="button" class="btn ghost" id="bk">Back</button>');
+  onSeg(function (sc) { S.scope = sc; save(); describeSetup(); });
+  app.querySelector("#go").onclick = function () { describe(S.scope); };
+  app.querySelector("#bk").onclick = home;
+}
+
+function describe(scope) {
+  S.scope = scope; save();
+  var pool = ROCKS.filter(function (r) { return inScope(r, scope) && WORDS.rocks[r.id]; });
+  if (!pool.length) { describeSetup(); return; }
+  var order = shuffle(pool).slice(0, 10).map(function (x) { return x.id; }), N = order.length, i = 0, label = scope === "all" ? "All rocks" : group(scope).name;
+  function ask() {
+    if (i >= N) { describeSetup(); return; }
+    var r = BY[order[i]], need = WORDS.rocks[r.id], found = {}, hinted = 0, ps = quizPhotos(r.id), withPhoto = ps.length > 0, pi = 0;
+    crumb.textContent = "Describe · " + label + " · " + (i + 1) + " of " + N;
+    view('<div class="card"><p class="eyebrow">Rock ' + (i + 1) + " of " + N + '</p><h2 id="dt">' + (withPhoto ? "Describe this rock" : "Describe " + esc(r.name) + " from memory") + "</h2>" +
+      (withPhoto ? '<img class="qimg" data-zoom alt="A rock to describe" src="' + src(ps[0]) + '">' +
+        (ps.length > 1 ? '<p class="small" style="margin:6px 0"><button type="button" class="btn ghost" id="nphoto">Next photo (1 of ' + ps.length + ")</button></p>" : "") : "") +
+      '<form class="typein" id="df"><input id="din" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="One feature, then Enter…" aria-label="A feature of the rock"><button type="submit" class="btn">Add</button></form>' +
+      '<div class="fb" id="dfb" role="status"></div><div class="fchips" id="dfound" aria-label="Features found"></div><p class="small mute" id="dcount"></p>' +
+      '<div class="row" id="dbtns"><button type="button" class="btn ghost" id="dhint">Hint</button><button type="button" class="btn" id="ddone">I\'m done</button></div><div class="after" id="dafter"></div></div>' +
+      '<button type="button" class="linkbtn" id="quit">Stop</button>');
+    zoomable(app);
+    var din = app.querySelector("#din"), dfb = app.querySelector("#dfb"), dfound = app.querySelector("#dfound"), dcount = app.querySelector("#dcount");
+    app.querySelector("#quit").onclick = describeSetup;
+    var np = app.querySelector("#nphoto");
+    if (np) np.onclick = function () {
+      pi = (pi + 1) % ps.length; app.querySelector(".qimg").src = src(ps[pi]); fillPhotos(app);
+      np.textContent = "Next photo (" + (pi + 1) + " of " + ps.length + ")";
+    };
+    function count() { return need.filter(function (c) { return found[c]; }).length; }
+    function paint() {
+      dfound.innerHTML = need.filter(function (c) { return found[c]; }).map(function (c) { return '<span class="fchip">✓ ' + esc(CON[c].label) + "</span>"; }).join("");
+      dcount.textContent = count() + " of " + need.length + " key signs found.";
+    }
+    paint();
+    function finish() {
+      din.disabled = true; app.querySelector("#df button").disabled = true;
+      var miss = need.filter(function (c) { return !found[c]; });
+      app.querySelector("#dbtns").style.display = "none";
+      app.querySelector("#dafter").innerHTML = '<p class="fb ' + (miss.length ? "" : "good") + '">' + (miss.length ? "It was " + esc(r.name) + ". You found " + count() + " of " + need.length + "." : "✓ All " + need.length + " found. It was " + esc(r.name) + ".") + "</p>" +
+        (miss.length ? "<p class=\"small mute\" style=\"margin:0 0 6px\">Key signs you didn't mention:</p><div class=\"fchips\">" + miss.map(function (c) { return '<span class="fchip miss">' + esc(CON[c].label) + "</span>"; }).join("") + "</div>" : "") +
+        '<div class="look"><b>What to look for:</b> ' + esc(r.look) + "</div>" +
+        '<div class="row"><button type="button" class="btn" id="dnx">' + (i + 1 < N ? "Next rock" : "Finish") + '</button><button type="button" class="linkbtn" id="dcard">Open the ' + esc(r.name) + " card</button></div>";
+      app.querySelector("#dnx").onclick = function () { i++; ask(); };
+      app.querySelector("#dcard").onclick = function () { rock(r.id, function () { i++; ask(); }); };
+      var t = app.querySelector("#dnx"); try { t.focus({ preventScroll: true }); } catch (e) {} t.scrollIntoView({ block: "nearest" });
+    }
+    app.querySelector("#ddone").onclick = finish;
+    app.querySelector("#dhint").onclick = function () {
+      var miss = need.filter(function (c) { return !found[c]; });
+      if (!miss.length) return;
+      hinted++;
+      var cats = []; miss.forEach(function (c) { if (cats.indexOf(CON[c].cat) < 0) cats.push(CON[c].cat); });
+      dfb.className = "fb"; dfb.textContent = "Hint: you haven't said anything about " + cats.slice(0, hinted).join(" or ").toLowerCase() + " yet.";
+      din.focus();
+    };
+    app.querySelector("#df").onsubmit = function (e) {
+      e.preventDefault();
+      var v = din.value; if (!v.trim()) return;
+      var hit = readWords(v), mine = hit.filter(function (c) { return need.indexOf(c.id) >= 0; });
+      din.value = "";
+      if (mine.length) {
+        var fresh = mine.filter(function (c) { return !found[c.id]; });
+        mine.forEach(function (c) { found[c.id] = true; });
+        dfb.className = "fb good";
+        dfb.textContent = fresh.length ? "✓ " + fresh.map(function (c) { return c.label; }).join("; ") : "You already have that one.";
+        paint();
+        if (count() === need.length) finish();
+      } else if (hit.length) {
+        dfb.className = "fb bad"; shake(din);
+        dfb.textContent = "✗ " + hit.map(function (c) { return c.label; }).join("; ") + ": not one of this rock's key signs. It can still be true, so check the card at the end.";
+      } else {
+        dfb.className = "fb bad"; shake(din);
+        dfb.textContent = "Not recognised. Try other words: grain size, colour, minerals, layers or sheets, the shape of pieces, hardness, acid test.";
+      }
+      din.focus();
+    };
+    try { din.focus({ preventScroll: true }); } catch (e) {}
   }
   ask();
 }
