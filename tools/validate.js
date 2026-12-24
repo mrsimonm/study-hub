@@ -11,7 +11,8 @@ const RUNS = [
   /* HUB:BEGIN */
   { label: "Bio Hub", cwd: path.join(ROOT, "bio"), args: ["tools/validate.js", "courses/bio"] },
   { label: "Eco Hub", cwd: path.join(ROOT, "eco"), args: ["tools/validate.js", "courses/eco"] },
-  { label: "Geology Hub", cwd: path.join(ROOT, "geo"), args: ["tools/validate.js", "courses/geology"] }
+  { label: "Geology Hub", cwd: path.join(ROOT, "geo"), args: ["tools/validate.js", "courses/geology"] },
+  { label: "Zoology Hub", cwd: path.join(ROOT, "zoo"), args: ["tools/validate.js", "courses/zoo"] }
   /* HUB:END */
 ];
 

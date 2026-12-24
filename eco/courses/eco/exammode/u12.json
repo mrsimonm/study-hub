@@ -1,0 +1,55 @@
+{
+ "id": "u12",
+ "title": "Science by everyone",
+ "big": "Volunteers collect a huge amount of ecological data. It is powerful, if you know its weak spots.",
+ "words": {
+  "check": "To look if something is right.",
+  "discovery": "Something found for the first time.",
+  "ethics": "Ideas about what is right and wrong.",
+  "gathers": "Brings together.",
+  "hear": "Here: be told.",
+  "looked": "Tried to see or find something.",
+  "newspaper": "Printed or online news.",
+  "observer": "A person who watches and writes down what they see.",
+  "problem": "Here: the question that a study wants to answer.",
+  "project": "A planned piece of work.",
+  "researchers": "People who do scientific studies.",
+  "respected": "Followed and taken seriously.",
+  "secret": "Not shown to others.",
+  "sightings": "Times when somebody saw an animal.",
+  "somebody": "A person.",
+  "train": "To teach somebody how to do something.",
+  "walkers": "People who go for a walk.",
+  "wildlife": "Wild animals and plants."
+ },
+ "art": {
+  "map": "<svg viewBox='0 0 320 200'><rect x='0' y='0' width='320' height='200' fill='var(--teach-soft)'/><path d='M0 165 C80 165 110 150 150 200' fill='none' stroke='var(--mute)' stroke-width='12'/><path d='M0 165 C80 165 110 150 150 200' fill='none' stroke='var(--card)' stroke-width='2' stroke-dasharray='8 6'/><path d='M19 75 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M51 60 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M87 72 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M17 145 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M101 125 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M59 148 v-14 l11 -10 l11 10 v14 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M181 60 L190 36 L199 60 Z' fill='var(--teach)'/><path d='M206 40 L215 16 L224 40 Z' fill='var(--teach)'/><path d='M241 35 L250 11 L259 35 Z' fill='var(--teach)'/><path d='M281 45 L290 21 L299 45 Z' fill='var(--teach)'/><path d='M196 95 L205 71 L214 95 Z' fill='var(--teach)'/><path d='M296 85 L305 61 L314 85 Z' fill='var(--teach)'/><path d='M216 125 L225 101 L234 125 Z' fill='var(--teach)'/><path d='M251 120 L260 96 L269 120 Z' fill='var(--teach)'/><path d='M286 125 L295 101 L304 125 Z' fill='var(--teach)'/><path d='M191 165 L200 141 L209 165 Z' fill='var(--teach)'/><path d='M236 165 L245 141 L254 165 Z' fill='var(--teach)'/><path d='M276 170 L285 146 L294 170 Z' fill='var(--teach)'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Volunteers and their data","src":"Symposium group 10; glossary 10a", "items": [
+   {"t":"learn","h":"Citizen science","b":"In <b>citizen science</b> members of the public take part in real research. The modern form began in 1900 with the Christmas Bird Count. Today many people use apps."},
+   {"t":"sort","q":"Is it citizen science?","bins":["Yes","No"],"items":[["Volunteers count birds for a study",0],["A newspaper reports on a discovery",1],["Walkers photograph insects for researchers",0],["Paid scientists work alone in a laboratory",1],["Volunteers sort photos from wildlife cameras",0]],"why":"The public must take part in the research itself."},
+   {"t":"learn","h":"eBird and GBIF","b":"Effort means how long and how hard somebody looked.","pts":[["eBird","collects bird sightings with effort: start time and duration"],["GBIF","gathers records of all kinds of species from many sources. At least half come from volunteers."]]},
+   {"t":"match","q":"Match the pairs.","pairs":[["eBird","Bird sightings with start time and duration"],["GBIF","Records of all kinds of species from many sources"],["Effort","How long and how hard somebody looked"]]},
+   {"t":"learn","h":"Volunteer data are biased","b":"Biased means pulled to one side. There are more records from easy places (near towns and roads) and easy times (daytime, weekends). So scientists filter for quality and include the effort in their models."},
+   {"t":"label","q":"Think of the bias. Tap the right place on the map.","art":"map","spots":[["Most volunteer records",22,50],["Fewest volunteer records",80,38]],"why":"More records does not mean more animals. It means more people looked there."}
+  ]},
+  {"id":"l2","title":"How deep do people go?","src":"Symposium group 10; glossary 10b, 10c", "items": [
+   {"t":"learn","h":"Four levels by Haklay","b":"1. <b>Crowdsourcing</b>: volunteers collect data.<br>2. <b>Distributed intelligence</b>: they also interpret.<br>3. <b>Participatory science</b>: they help define the problem.<br>4. <b>Extreme citizen science</b>: they help design every stage."},
+   {"t":"order","q":"Order the levels, from the least to the most participation.","items":["Crowdsourcing","Distributed intelligence","Participatory science","Extreme citizen science"],"why":"Every level has its own value. It is not a scale from bad to good."},
+   {"t":"match","q":"What do volunteers do at each level?","pairs":[["Crowdsourcing","Collect data"],["Distributed intelligence","Help to interpret data"],["Participatory science","Help to define the problem"],["Extreme citizen science","Help to design every stage"]]},
+   {"t":"learn","h":"The Ten Principles","b":"The <b>Ten Principles of Citizen Science</b> come from ECSA, the European Citizen Science Association. They ask for real scientific results, feedback to volunteers, open data, credit for the work, and care for law and ethics."},
+   {"t":"sort","q":"Does it fit the Ten Principles?","bins":["Belongs","Does not belong"],"items":[["Volunteers get feedback",0],["Results are kept secret",1],["Data are open",0],["Volunteers get credit",0],["Volunteers never hear about the results",1],["Law and ethics are respected",0]]},
+   {"t":"learn","h":"Good data","pts":[["Quality assurance","before and during collection, such as training"],["Quality control","after collection, such as checking photos"]]},
+   {"t":"order","q":"Put the work in order.","items":["Quality assurance: train the volunteers","Collect the records","Quality control: check the photos"],"why":"Assurance comes before and during collection, control comes after."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Haklay level 1, where volunteers only collect data, is called …","a":"crowdsourcing","alt":["crowd sourcing","crowd-sourcing"],"hint":"Crowd, plus a word for getting something."},
+   {"t":"order","q":"Build the levels again, from least to most participation.","items":["Crowdsourcing","Distributed intelligence","Participatory science","Extreme citizen science"]},
+   {"t":"type","q":"More records from easy places and times: the data are …","a":"biased","alt":["bias"],"hint":"Pulled to one side."},
+   {"t":"lie","q":"Find the false statement about the levels of Haklay.","true":["At level 4 volunteers help to design every stage","Every level has its own value"],"lie":"Level 1 is the worst and level 4 is the best","why":"The levels show how deep people go, not how good a project is."},
+   {"t":"type","q":"Which platform collects bird sightings with start time and duration?","a":"eBird","alt":["e-bird","e bird"],"hint":"Its name says which animals."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["eBird records the effort of the observer",0],["Volunteer data are spread evenly over all places",1],["Quality control happens before data collection",1],["GBIF gathers records from many sources",0],["ECSA wrote the Ten Principles",0],["Citizen science started with smartphones",1]],"why":"Data are biased to easy places. Control comes after collection. The Christmas Bird Count began in 1900."}
+  ]}
+ ]
+}

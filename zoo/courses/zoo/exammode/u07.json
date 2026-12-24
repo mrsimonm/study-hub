@@ -1,0 +1,692 @@
+{
+ "id": "u07",
+ "title": "Sponges, jellyfish, snails and worms",
+ "big": "Four phyla, each with one or two features that give it away.",
+ "words": {
+  "cnidaria": "The Latin name of a phylum.",
+  "mollusca": "The Latin name of a phylum.",
+  "annelida": "The Latin name of a phylum.",
+  "gastropoda": "A class of molluscs.",
+  "bivalvia": "A class of molluscs.",
+  "cephalopoda": "A class of molluscs.",
+  "caenogastropoda": "A subclass of snails.",
+  "heterobranchia": "A subclass of snails.",
+  "basommatophora": "An order of snails.",
+  "stylommatophora": "An order of snails.",
+  "viviparus": "A genus of snails or slugs.",
+  "lymnaea": "A genus of snails or slugs.",
+  "planorbarius": "A genus of snails or slugs.",
+  "helix": "A genus of snails or slugs.",
+  "arion": "A genus of snails or slugs.",
+  "polychaeta": "A class of ringed worms.",
+  "oligochaeta": "A class of ringed worms.",
+  "hirudinea": "A class of ringed worms.",
+  "hydrozoa": "A class of cnidarians.",
+  "hydra": "A small freshwater animal with tentacles.",
+  "phylum": "One of the biggest groups of animals.",
+  "cuticle": "A tough outer layer made by the skin.",
+  "shed": "To throw off an old outer layer.",
+  "sheds": "To throw off an old outer layer.",
+  "mollusc": "An animal with a soft body, often with a shell.",
+  "sponge": "A simple animal that sits in water.",
+  "polyp": "One of the body shapes of cnidarians.",
+  "worm": "An animal with a long, soft body.",
+  "ringed worms": "Worms whose body is made of rings.",
+  "ringed": "Worms whose body is made of rings.",
+  "earthworm": "A common worm that lives in soil.",
+  "snail": "A soft animal that creeps on one foot.",
+  "slug": "A soft animal that creeps on one foot and has no visible shell.",
+  "mussel": "A water animal with a hard shell.",
+  "clams": "Water animals with a hard shell.",
+  "bivalves": "Mussels, clams and their relatives.",
+  "leech": "A worm that often sucks blood.",
+  "ostia": "A part of a sponge.",
+  "osculum": "A part of a sponge.",
+  "spicules": "A part of a sponge.",
+  "gemmules": "Something that freshwater sponges make.",
+  "choanocytes": "A kind of cell.",
+  "cnidocytes": "A kind of cell.",
+  "medusa": "One of the two body shapes of some water animals.",
+  "tentacle": "A long, soft arm for touching or catching.",
+  "pulsing": "Opening and closing again and again.",
+  "stings": "Hurts with a poison.",
+  "asexually": "Without male and female cells.",
+  "sexually": "With male and female cells.",
+  "skeleton": "The firm support of a body.",
+  "needles": "Thin, pointed pieces.",
+  "needle": "Thin, pointed pieces.",
+  "filter": "To take small pieces out of water.",
+  "foot": "A part of a mollusc.",
+  "mantle": "A body part of some animals.",
+  "visceral mass": "A part of a mollusc.",
+  "shell": "A hard cover of a body or an egg.",
+  "radula": "A band of tiny teeth in the mouth.",
+  "ligament": "A part of a mussel.",
+  "adductor muscle": "A part of a mussel.",
+  "glochidium": "A word from the life of freshwater mussels.",
+  "valves": "The two halves of a mussel shell.",
+  "operculum": "A lid on the foot of some snails.",
+  "tips": "The far ends.",
+  "coiled": "Wound round in a spiral.",
+  "pointed": "With a sharp end.",
+  "pond": "A small lake.",
+  "arms": "Long limbs around the mouth.",
+  "suction cups": "Round parts that stick to things.",
+  "parapodia": "Flaps on the sides of a body.",
+  "bristles": "Short, stiff hairs.",
+  "suckers": "Round parts that hold on by suction.",
+  "sucker": "Round parts that hold on by suction.",
+  "clitellum": "A thick belt around the body of some animals.",
+  "cocoon": "A case that protects eggs or young.",
+  "hermaphrodites": "Animals that are male and female in one.",
+  "sexes": "Male and female.",
+  "female": "The animal that lays the eggs.",
+  "eggs": "The first stage in the life of most animals.",
+  "poly": "A Greek word part. It means many.",
+  "oligo": "A Greek word part. It means few.",
+  "gills": "Organs of many water animals.",
+  "breathes": "Takes in air or oxygen.",
+  "muscle": "The part of a body that pulls and moves it.",
+  "sting": "A sharp point that can inject poison."
+ },
+ "art": {
+  "sponge": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M112 188 C78 145 82 75 124 32 L196 32 C238 75 242 145 208 188 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M136 166 C112 130 118 80 142 32 L178 32 C202 80 208 130 184 166 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='124' cy='75' r='5' fill='var(--acc)'/><circle cx='196' cy='75' r='5' fill='var(--acc)'/><circle cx='120' cy='97' r='5' fill='var(--acc)'/><circle cx='200' cy='97' r='5' fill='var(--acc)'/><circle cx='121' cy='119' r='5' fill='var(--acc)'/><circle cx='199' cy='119' r='5' fill='var(--acc)'/><circle cx='127' cy='141' r='5' fill='var(--acc)'/><circle cx='193' cy='141' r='5' fill='var(--acc)'/><path d='M98 64 H122 M222 64 H222' stroke='var(--card)' stroke-width='6'/><path d='M58 64 H80 M75 60 L80 64 L75 68' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 64 H240 M245 60 L240 64 L245 68' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 86 H116 M204 86 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 86 H80 M75 82 L80 86 L75 90' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 86 H240 M245 82 L240 86 L245 90' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 108 H116 M204 108 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 108 H80 M75 104 L80 108 L75 112' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 108 H240 M245 104 L240 108 L245 112' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 130 H116 M204 130 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 130 H80 M75 126 L80 130 L75 134' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 130 H240 M245 126 L240 130 L245 134' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 60 V8 M154 15 L160 8 L166 15' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+  "mollusc": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M66 128 C62 14 270 14 276 128 L256 128 C250 40 88 40 86 128 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M86 128 C88 40 250 40 256 128 L236 128 C230 64 108 64 106 128 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M106 128 C108 64 230 64 236 128 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M62 128 L282 128 C296 160 262 178 180 178 C100 178 66 168 62 128 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='44' cy='132' rx='26' ry='22' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M32 113 L22 88 M46 110 L42 84' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='34' cy='128' r='3' fill='var(--ink)'/></svg>",
+  "snails": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M50 146 C58 90 100 84 142 40 C146 90 136 130 112 150 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M84 100 C100 104 120 112 128 122 M112 76 C122 80 132 86 138 92' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M12 160 C10 120 46 112 58 140 L148 160 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M30 124 L18 92 L40 122 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='37' cy='130' r='4' fill='var(--ink)'/><ellipse cx='268' cy='104' rx='42' ry='42' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M268 104 C276 92 288 104 278 116 C262 130 242 112 252 92 C264 74 296 80 300 104' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M177 160 C175 120 211 112 223 140 L313 160 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M196 124 L186 78 M206 122 L208 76 M182 140 L172 130 M186 134 L178 122' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='186' cy='76' r='5' fill='var(--ink)'/><circle cx='208' cy='74' r='5' fill='var(--ink)'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Sponges and jellyfish",
+   "src": "Lecture 2, pages 3-17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "How a sponge eats",
+     "b": "A sponge (phylum <b>Porifera</b>) sits still and filters water. Water enters through many small pores, the <b>ostia</b>. Collar cells inside, the <b>choanocytes</b>, catch food. Water leaves through one big opening, the <b>osculum</b>."
+    },
+    {
+     "t": "label",
+     "q": "The arrows show the water. Tap the right part of the sponge.",
+     "art": "sponge",
+     "spots": [
+      [
+       "Ostia",
+       27.5,
+       54
+      ],
+      [
+       "Choanocytes",
+       62.2,
+       59.5
+      ],
+      [
+       "Osculum",
+       50,
+       15
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Skeleton and survival",
+     "b": "The skeleton of a sponge is made of tiny needles, the <b>spicules</b>, or of <b>spongin</b>. Freshwater sponges survive cold and drought as <b>gemmules</b>, small tough capsules."
+    },
+    {
+     "t": "match",
+     "q": "Match the sponge word and its job.",
+     "pairs": [
+      [
+       "Spicules",
+       "Needles of the skeleton"
+      ],
+      [
+       "Gemmules",
+       "Survive cold and drought"
+      ],
+      [
+       "Choanocytes",
+       "Catch food from the water"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Cnidaria: two body shapes",
+     "b": "Radial symmetry, tentacles, and stinging cells called <b>cnidocytes</b>.",
+     "pts": [
+      [
+       "Polyp",
+       "Sits attached. Thin jelly layer. Reproduces asexually."
+      ],
+      [
+       "Medusa",
+       "Swims free, like an upside-down bowl. Thick jelly layer. Reproduces sexually."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Polyp or medusa?",
+     "bins": [
+      "Polyp",
+      "Medusa"
+     ],
+     "items": [
+      [
+       "Swims by pulsing",
+       1
+      ],
+      [
+       "Sits attached",
+       0
+      ],
+      [
+       "Thick jelly layer",
+       1
+      ],
+      [
+       "Reproduces asexually",
+       0
+      ],
+      [
+       "Reproduces sexually",
+       1
+      ],
+      [
+       "Thin jelly layer",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Hydrozoa, the class for the test",
+     "b": "The class <b>Hydrozoa</b> includes <b>Hydra</b>, a small freshwater polyp with a ring of tentacles. Hydra never has a medusa stage. Many other Hydrozoa grow as small branched colonies of polyps."
+    },
+    {
+     "t": "fill",
+     "q": "Hydra belongs to the class {Hydrozoa}. It is always a {polyp} and it stings with {cnidocytes}.",
+     "extra": [
+      "medusa",
+      "choanocytes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Molluscs",
+   "src": "Lecture 2, pages 19-22 and 32-36; Seminar 2 (2019), slides 36-37",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The mollusc body",
+     "b": "A mollusc is soft and has no segments. It has a <b>head</b>, a muscular <b>foot</b>, and a <b>visceral mass</b> that holds the organs. A fold of skin, the <b>mantle</b>, covers it and builds the <b>shell</b>."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of this simple mollusc.",
+     "art": "mollusc",
+     "spots": [
+      [
+       "Head",
+       15,
+       69
+      ],
+      [
+       "Foot",
+       56.3,
+       77.5
+      ],
+      [
+       "Visceral mass",
+       53.4,
+       52
+      ],
+      [
+       "Mantle",
+       76.9,
+       54.5
+      ],
+      [
+       "Shell",
+       34.4,
+       32.5
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A tongue with teeth",
+     "b": "Molluscs scrape and cut food with the <b>radula</b>, a band of tiny teeth in the mouth. Bivalves are the exception. They have no radula and no head."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Snails feed with a radula",
+      "The mantle builds the shell"
+     ],
+     "lie": "Bivalves have a head with a radula",
+     "why": "Bivalves have neither a head nor a radula. They filter their food."
+    },
+    {
+     "t": "learn",
+     "h": "Three classes of molluscs",
+     "pts": [
+      [
+       "Gastropoda",
+       "Snails and slugs. One shell, often coiled, or none."
+      ],
+      [
+       "Bivalvia",
+       "Mussels and clams. A shell of two valves."
+      ],
+      [
+       "Cephalopoda",
+       "Octopus and squid. 8 or 10 arms with suction cups."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which class of molluscs?",
+     "bins": [
+      "Gastropoda",
+      "Bivalvia",
+      "Cephalopoda"
+     ],
+     "items": [
+      [
+       "Mussel",
+       1
+      ],
+      [
+       "Squid",
+       2
+      ],
+      [
+       "Slug",
+       0
+      ],
+      [
+       "Shell of two valves",
+       1
+      ],
+      [
+       "Arms with suction cups",
+       2
+      ],
+      [
+       "One coiled shell",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "How a mussel works",
+     "b": "A <b>ligament</b> opens the two valves. <b>Adductor muscles</b> close them. The gills breathe and filter food. Freshwater mussels can have a larva, the <b>glochidium</b>, that lives on the gills of fish."
+    },
+    {
+     "t": "match",
+     "q": "Match the part and its job.",
+     "pairs": [
+      [
+       "Ligament",
+       "Opens the valves"
+      ],
+      [
+       "Adductor muscle",
+       "Closes the valves"
+      ],
+      [
+       "Gills",
+       "Take food from the water"
+      ],
+      [
+       "Glochidium",
+       "Young stage that lives on fish"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Which snail is it?",
+   "src": "Lecture 2, pages 25-31; Seminar 2 (2022), pages 47-60; List of taxa for the invertebrate test",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Look at the lid and the eyes",
+     "pts": [
+      [
+       "Caenogastropoda",
+       "A lid (operculum) closes the shell. Gills. Mostly in the sea."
+      ],
+      [
+       "Basommatophora",
+       "No lid. 1 pair of tentacles, eyes at the base. Mostly fresh water."
+      ],
+      [
+       "Stylommatophora",
+       "2 pairs of tentacles, eyes on the tips. Mostly on land."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which group of snails?",
+     "bins": [
+      "Caenogastropoda",
+      "Basommatophora",
+      "Stylommatophora"
+     ],
+     "items": [
+      [
+       "Has an operculum",
+       0
+      ],
+      [
+       "Two pairs of tentacles",
+       2
+      ],
+      [
+       "Eyes at the base, and no lid",
+       1
+      ],
+      [
+       "Eyes on the tips",
+       2
+      ],
+      [
+       "Breathes with gills",
+       0
+      ],
+      [
+       "Mostly on land",
+       2
+      ],
+      [
+       "Mostly in fresh water",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the eyes and tentacles. Tap the right snail.",
+     "art": "snails",
+     "spots": [
+      [
+       "Basommatophora",
+       11.3,
+       71
+      ],
+      [
+       "Stylommatophora",
+       62.5,
+       71
+      ]
+     ],
+     "why": "Eyes at the base: Basommatophora. Eyes on the tips: Stylommatophora."
+    },
+    {
+     "t": "learn",
+     "h": "Snails to know",
+     "pts": [
+      [
+       "Caenogastropoda",
+       "<b>Viviparus</b>, a river snail with a lid"
+      ],
+      [
+       "Basommatophora",
+       "<b>Lymnaea</b> with an oval, pointed shell. <b>Planorbarius</b> with a flat coil."
+      ],
+      [
+       "Stylommatophora",
+       "<b>Helix</b>, a big land snail. <b>Arion</b>, a slug."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the snail and its look.",
+     "pairs": [
+      [
+       "Viviparus",
+       "River snail with a lid"
+      ],
+      [
+       "Planorbarius",
+       "Shell coiled flat"
+      ],
+      [
+       "Lymnaea",
+       "Oval, pointed shell in a pond"
+      ],
+      [
+       "Helix",
+       "Big land snail with a shell"
+      ],
+      [
+       "Arion",
+       "Slug"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Write the lowest name",
+     "b": "In the specimen test, write the <b>lowest</b> name on the list. Basommatophora and Stylommatophora are orders inside the subclass <b>Heterobranchia</b>. Writing only the subclass is not enough."
+    },
+    {
+     "t": "pick",
+     "q": "There is a slug in the test. What do you write?",
+     "a": "Stylommatophora",
+     "w": [
+      "Heterobranchia",
+      "Gastropoda",
+      "Mollusca"
+     ],
+     "why": "All four are true for a slug, but only the lowest name on the list counts."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Ringed worms",
+   "src": "Lecture 2, pages 38-51; Seminar 2 (2022), pages 20-25",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Rings all the way",
+     "b": "The body of a ringed worm (phylum <b>Annelida</b>) is a row of many similar <b>segments</b>. Its thin cuticle is never shed. Its blood flows in a closed system of vessels."
+    },
+    {
+     "t": "fill",
+     "q": "Annelida have a body made of {segments}. They {never} shed the cuticle. Their blood system is {closed}.",
+     "extra": [
+      "often",
+      "open"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three classes of ringed worms",
+     "pts": [
+      [
+       "Polychaeta",
+       "Side flaps (parapodia) with many bristles. Mostly in the sea."
+      ],
+      [
+       "Oligochaeta",
+       "Earthworms. No parapodia, only 4 pairs of bristles per segment."
+      ],
+      [
+       "Hirudinea",
+       "Leeches. Two suckers, no bristles."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which class of ringed worms?",
+     "bins": [
+      "Polychaeta",
+      "Oligochaeta",
+      "Hirudinea"
+     ],
+     "items": [
+      [
+       "Two suckers",
+       2
+      ],
+      [
+       "Earthworm",
+       1
+      ],
+      [
+       "Parapodia with many bristles",
+       0
+      ],
+      [
+       "Four pairs of bristles per segment",
+       1
+      ],
+      [
+       "Leech",
+       2
+      ],
+      [
+       "Mostly in the sea",
+       0
+      ]
+     ],
+     "why": "Poly means many bristles. Oligo means few bristles."
+    },
+    {
+     "t": "learn",
+     "h": "The belt of the earthworm",
+     "b": "An adult earthworm wears a thick belt, the <b>clitellum</b>. It makes the slimy cocoon for the eggs. Earthworms and leeches are <b>hermaphrodites</b>: one animal is both male and female. Polychaeta have separate sexes."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "The clitellum makes a cocoon for the eggs",
+      "An earthworm is both male and female"
+     ],
+     "lie": "Polychaeta are hermaphrodites",
+     "why": "Polychaeta have separate sexes. Earthworms and leeches are hermaphrodites."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "order",
+     "q": "Follow the water through a sponge.",
+     "items": [
+      "Ostia",
+      "Choanocytes",
+      "Osculum"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which class does Hydra belong to?",
+     "a": "Hydrozoa"
+    },
+    {
+     "t": "sort",
+     "q": "Which phylum is it?",
+     "bins": [
+      "Cnidaria",
+      "Mollusca",
+      "Annelida"
+     ],
+     "items": [
+      [
+       "Has cnidocytes",
+       0
+      ],
+      [
+       "Has a mantle",
+       1
+      ],
+      [
+       "Has parapodia",
+       2
+      ],
+      [
+       "Has a radula",
+       1
+      ],
+      [
+       "Has a clitellum",
+       2
+      ],
+      [
+       "Has a medusa stage",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the class of leeches.",
+     "a": "Hirudinea"
+    },
+    {
+     "t": "type",
+     "q": "Type the class of mussels and clams.",
+     "a": "Bivalvia"
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Caenogastropoda have an operculum",
+      "Stylommatophora have two pairs of tentacles"
+     ],
+     "lie": "Basommatophora have eyes on the tips of the tentacles",
+     "why": "Their eyes sit at the base of the tentacles."
+    },
+    {
+     "t": "type",
+     "q": "Type the order of land snails with eyes on the tentacle tips.",
+     "a": "Stylommatophora",
+     "hint": "It starts with S."
+    },
+    {
+     "t": "match",
+     "q": "Match the class and its feature.",
+     "pairs": [
+      [
+       "Oligochaeta",
+       "Few bristles, belt with cocoon"
+      ],
+      [
+       "Polychaeta",
+       "Side flaps with many bristles"
+      ],
+      [
+       "Cephalopoda",
+       "Arms with suction cups"
+      ],
+      [
+       "Gastropoda",
+       "One coiled shell"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

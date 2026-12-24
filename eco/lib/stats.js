@@ -14,7 +14,8 @@
   var HUBS = [
     { id: "bio", name: "Bio Hub", short: "Bio", code: "ZEX108E", color: "var(--c1)", key: "bioHub.v1", examKey: "exam40" },
     { id: "eco", name: "Eco Hub", short: "Eco", code: "Ecology", color: "var(--ok)", key: "ecoHub.v1", examKey: "examfull" },
-    { id: "geo", name: "Geology Hub", short: "Geo", code: "ZOX101E", color: "var(--c4)", key: "geoHub.v1", examKey: "exam40" }
+    { id: "geo", name: "Geology Hub", short: "Geo", code: "ZOX101E", color: "var(--c4)", key: "geoHub.v1", examKey: "exam40" },
+    { id: "zoo", name: "Zoology Hub", short: "Zoo", code: "ZEX109E", color: "var(--c2)", key: "zooHub.v1", examKey: "exam40" }
   ];
 
   var CATALOG = {
@@ -56,6 +57,8 @@
       { id: "t7", num: 7, short: "Structural & tectonics", steps: 12, q: 70, voc: 49, mas: true },
       { id: "t8", num: 8, short: "Historical geology I", steps: 12, q: 46, voc: 36, mas: true },
       { id: "t9", num: 9, short: "Historical geology II", steps: 6, q: 42, voc: 32, mas: true }
+    ],
+    zoo: [
     ]
   };
   /* HUB:END */

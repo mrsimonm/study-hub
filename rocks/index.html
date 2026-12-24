@@ -63,7 +63,6 @@ main{max-width:860px;margin:0 auto;padding:20px 16px 80px}
 .unlock input{flex:1;min-width:10rem;font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:0 14px;min-height:48px}
 .unlock #pwmsg{margin:8px 0 0;min-height:1.2em}
 .linkbtn{background:none;border:0;padding:0;color:var(--mute);text-decoration:underline;font:inherit;cursor:pointer}
-.mode .ic{font-size:1.8rem;line-height:1;display:block;margin:0 0 8px}
 .mode b{display:block;font-size:1.15rem;margin:0 0 4px}
 .mode span{color:var(--mute);font-size:.9rem}
 .meter{height:8px;background:var(--soft);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:8px 0 4px}
@@ -375,10 +374,10 @@ function home() {
         '<p class="small" id="pwmsg" role="status">' + (cs ? "" : "This browser can't open the photos here.") + "</p></form>"
       : hasPhotos() ? "" : '<div class="note">The rock photos are not on this copy of the site yet, so only the cards and the key work here.</div>') +
     '<div class="modes">' +
-      '<button type="button" class="mode" id="m-learn"><span class="ic" aria-hidden="true">🪨</span><b>Learn</b><span>Every rock with its photos, what to look for, the acid test and its look-alikes.</span></button>' +
-      '<button type="button" class="mode" id="m-quiz"' + (hasPhotos() ? "" : " disabled") + '><span class="ic" aria-hidden="true">📷</span><b>Quiz</b><span>A photo, four names: which rock is it? 10 at a time, your weak rocks more often.</span></button>' +
-      '<button type="button" class="mode" id="m-desc"><span class="ic" aria-hidden="true">✍️</span><b>Rock profile</b><span>Build the whole picture of a rock: name its features one by one, each key sign lights up green and scores a point. Then name the rock.</span></button>' +
-      '<button type="button" class="mode" id="m-key"><span class="ic" aria-hidden="true">🔎</span><b>Key</b><span>Answer questions about a rock, step by step, until you reach its name.</span></button>' +
+      '<button type="button" class="mode" id="m-learn"><b>Learn</b><span>Every rock with its photos, what to look for, the acid test and its look-alikes.</span></button>' +
+      '<button type="button" class="mode" id="m-quiz"' + (hasPhotos() ? "" : " disabled") + '><b>Quiz</b><span>A photo, four names: which rock is it? 10 at a time, your weak rocks more often.</span></button>' +
+      '<button type="button" class="mode" id="m-desc"><b>Rock profile</b><span>Build the whole picture of a rock: name its features one by one, each key sign lights up green and scores a point. Then name the rock.</span></button>' +
+      '<button type="button" class="mode" id="m-key"><b>Key</b><span>Answer questions about a rock, step by step, until you reach its name.</span></button>' +
     "</div>" +
     '<div class="card"><h3>Your progress</h3><div class="meter" aria-hidden="true"><i style="width:' + Math.round(100 * k / n) + '%"></i></div>' +
     '<p class="small mute">' + k + " of " + n + " rocks known (named right twice in a row from a photo). Full rock profiles: " + profDone() + " of " + n + ". Saved on this device.</p>" +

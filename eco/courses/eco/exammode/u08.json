@@ -1,0 +1,42 @@
+{
+ "id": "u08",
+ "title": "How many species are there?",
+ "big": "Nobody knows the exact number. It depends on what we call a species and on what we have not found yet.",
+ "words": {
+  "alive": "Living.",
+  "beaks": "The hard mouth parts of birds.",
+  "breed": "To have young.",
+  "demand": "To ask for something strongly.",
+  "going": "Here: moving on from one thing to the next.",
+  "horses": "Large animals that people ride.",
+  "hybridise": "To have young with a different species.",
+  "meet": "To come together in the same place.",
+  "problem": "Something that makes a thing hard or not possible."
+ },
+ "lessons": [
+  {"id":"l1","title":"What is a species?","src":"Symposium group 6; glossary 6f, 6g", "items": [
+   {"t":"learn","h":"Three species concepts","pts":[["Biological","they can breed with each other, and are reproductively isolated from others"],["Morphological","they look different"],["Phylogenetic","the smallest separate branch of the family tree"]]},
+   {"t":"sort","q":"Which species concept is used?","bins":["Biological","Morphological","Phylogenetic"],"items":[["Two birds have different beaks and colours",1],["They breed only with each other",0],["The smallest branch with its own ancestor",2],["Horse and donkey: their young, the mule, is infertile",0],["The shape of the body is different",1],["Based on ancestors and descendants",2]],"why":"Infertile means it cannot have young."},
+   {"t":"learn","h":"Where the biological concept fails","b":"It comes from Ernst Mayr. It fails for <b>asexual</b> organisms (one parent only) and prokaryotes such as bacteria, for populations that never meet, and where different species often hybridise (breed with each other)."},
+   {"t":"sort","q":"Does the biological concept work here?","bins":["Works","Fails"],"items":[["Bacteria that just divide in two",1],["Horses and donkeys",0],["Plants that often hybridise",1],["Populations on islands far apart that never meet",1],["Animals that share a forest but never breed together",0]]},
+   {"t":"learn","h":"Cryptic diversity","b":"Cryptic means hidden. In <b>cryptic diversity</b> separate species share one name because they look alike. The African savanna elephant and the African forest elephant are an example."},
+   {"t":"lie","q":"Find the false statement.","true":["Cryptic species look very similar","There are more real species than our lists show"],"lie":"Cryptic species are species that have died out","why":"Cryptic means hidden behind a similar look. The species are alive."}
+  ]},
+  {"id":"l2","title":"Counting the unknown","src":"Symposium group 6 (Mora et al. 2011, Wiens 2023, Wiens: Global biodiversity and the expanding Tree of Life); glossary 6h", "items": [
+   {"t":"learn","h":"Mora et al. 2011","b":"They estimated about <b>8.7 million</b> species. They used the numbers of higher groups, such as genus, family and order, and <b>extrapolated</b>: they went from known data to the unknown."},
+   {"t":"fill","q":"Mora et al. estimated about {8.7} million species. Going from known data to the unknown is called {extrapolation}.","extra":["87","isolation"]},
+   {"t":"learn","h":"Wiens: the problems","b":"There are few DNA data. Prokaryotes are underestimated. And Mora et al. assumed that finding new higher groups had levelled off. That is wrong: over 700 new genera (plural of genus) are described each year."},
+   {"t":"sort","q":"Who says it?","bins":["Mora et al.","Wiens"],"items":[["About 8.7 million species",0],["Prokaryotes are underestimated",1],["Finding new higher groups has levelled off",0],["Over 700 new genera are described each year",1],["We have too few DNA data",1]]},
+   {"t":"learn","h":"Why count at all?","b":"To find threatened species, to calculate extinction rates, to follow climate change, and for education."},
+   {"t":"lie","q":"Which one is NOT a reason to count species?","true":["To find threatened species","To calculate extinction rates","To follow climate change"],"lie":"Because laws demand a fixed number","why":"The reasons are threatened species, extinction rates, climate change and education."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Mora et al. estimated about 8.7 million species",0],["The biological species concept works well for bacteria",1],["Different species concepts can give different counts",0],["The number of prokaryotes is probably underestimated",0],["No new genera are found today",1],["Species that look alike can be separate species",0]],"why":"Bacteria are asexual, so the biological concept fails. Over 700 genera are described each year."},
+   {"t":"type","q":"Separate species that look alike and share one name are called … diversity.","a":"cryptic","alt":["cryptic diversity"],"hint":"The word means hidden."},
+   {"t":"match","q":"Match the concept with its test.","pairs":[["Biological","Can they breed with each other?"],["Morphological","Do they look different?"],["Phylogenetic","Are they a separate branch?"]]},
+   {"t":"type","q":"Whose biological species concept is it? Ernst …","a":"Mayr","alt":["Ernst Mayr","Mayer","Meyr"],"hint":"It starts with M."},
+   {"t":"sort","q":"Is this a problem for the biological concept?","bins":["Problem","No problem"],"items":[["Asexual organisms",0],["Populations that never meet",0],["Species that often hybridise",0],["Animals that breed only with their own kind",1]]},
+   {"t":"type","q":"Going from known data to the unknown total is called …","a":"extrapolation","alt":["extrapolating","extrapolate"],"hint":"It starts with extra."}
+  ]}
+ ]
+}

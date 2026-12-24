@@ -1,0 +1,792 @@
+{
+ "id": "u02",
+ "title": "Life with fins and gills",
+ "big": "Sharks have a skeleton of cartilage, most other fish have bones. Fins, scales and gills tell you who is who.",
+ "words": {
+  "afterwards": "Later, after that.",
+  "bone": "The hard material of a skeleton.",
+  "bony": "Made of bone.",
+  "dries": "Loses its water.",
+  "eggs": "Round bodies from which young animals hatch.",
+  "eyes": "Organs for seeing.",
+  "slits": "Long, narrow openings.",
+  "sound": "What you hear.",
+  "species": "One kind of living thing.",
+  "teeth": "Hard parts used for biting.",
+  "fins": "Flat body parts used for swimming and steering.",
+  "fin": "A flat body part used for swimming and steering.",
+  "finned": "Having fins of a certain kind.",
+  "paired": "Coming in twos, left and right.",
+  "pair": "Two that belong together, left and right.",
+  "pectoral": "Having to do with the chest.",
+  "pelvic": "Having to do with the hip area.",
+  "dorsal": "Having to do with the upper side of an animal.",
+  "caudal": "A Latin word used for one end of the body.",
+  "anal": "Near the opening where waste leaves the body.",
+  "belly": "The lower side of an animal.",
+  "lateral line": "A row of small sense organs on a fish.",
+  "barbels": "Soft, thin growths on the head of some fish.",
+  "organ": "A body part with its own job.",
+  "currents": "Moving water.",
+  "placoid": "One of the four types of fish scale.",
+  "ganoid": "One of the four types of fish scale. It is thick and shiny.",
+  "cycloid": "One of the four types of fish scale. The name means like a circle.",
+  "ctenoid": "One of the four types of fish scale. The name means like a comb.",
+  "gars": "Long fish with a long snout from North and Central America.",
+  "shark": "A large hunting fish of the sea.",
+  "sharks": "Large hunting fish of the sea.",
+  "rays": "Flat fish that look as if they fly through water.",
+  "carp": "A large pond fish, often eaten in Czechia.",
+  "perch": "A striped fish with a spiny back fin.",
+  "catfish": "A bottom fish with a wide mouth.",
+  "trout": "A fish of cold rivers.",
+  "hairs": "Thin threads that grow from the skin of mammals.",
+  "naked": "With nothing on it.",
+  "anadromous": "A word for one kind of migration between sea and river.",
+  "catadromous": "A word for one kind of migration between sea and river.",
+  "adipose": "A word from Latin, used for a kind of body tissue.",
+  "chondrichthyes": "A class of fish. The name comes from Greek chondros and ichthys (fish).",
+  "osteichthyes": "A class of fish. The name comes from Greek osteon and ichthys (fish).",
+  "chimaera": "A strange-looking fish of the deep sea.",
+  "cartilage": "A firm but bendable body material.",
+  "skeleton": "The frame that supports a body.",
+  "spiracle": "A small opening on the head of some fish.",
+  "ovovivipary": "One of the ways animals have their young.",
+  "vivipary": "Giving birth to live young.",
+  "placenta": "An organ that connects mother and young.",
+  "mother": "The female parent.",
+  "threads": "Long, thin strings.",
+  "laying": "Here: putting eggs out of the body.",
+  "whale shark": "A very large spotted fish.",
+  "whale": "Here part of a name. It is a very large sea animal.",
+  "plankton": "Tiny living things that float in water.",
+  "dangerous": "Able to hurt you.",
+  "harmless": "Not able to hurt you.",
+  "operculum": "A body part of many fish and of some snails.",
+  "gills": "Organs for breathing in water.",
+  "gill": "Belonging to the organs for breathing in water.",
+  "gill arches": "Curved bones in the head of a fish.",
+  "oxygen": "The gas that animals need to breathe.",
+  "mouth": "The opening for food.",
+  "atrium": "One of the rooms of a heart.",
+  "atria": "Rooms of a heart (plural of atrium).",
+  "ventricle": "One of the rooms of a heart.",
+  "ventricles": "Rooms of a heart.",
+  "lungs": "Organs for breathing air.",
+  "poor": "Here: having only a little of something.",
+  "weber's apparatus": "A set of small bones in some fish.",
+  "weber": "The scientist this body part is named after.",
+  "apparatus": "A set of parts that work together.",
+  "swim bladder": "An organ inside many fish.",
+  "bladder": "A bag inside the body.",
+  "swim": "To move through water.",
+  "actinopterygii": "A big group of bony fish. The name comes from Greek aktis and pteryx (fin).",
+  "sarcopterygii": "A group of bony fish. The name comes from Greek sarx (flesh) and pteryx (fin).",
+  "lobe": "A rounded, fleshy part.",
+  "lobe-finned": "Having fleshy, rounded fins.",
+  "sturgeon": "A large, old type of fish with a long snout.",
+  "latimeria": "A large, rare fish, also called coelacanth.",
+  "lungfish": "A long freshwater fish of warm countries.",
+  "fossil": "The remains of a very old living thing in rock.",
+  "fossils": "Remains of very old living things in rock.",
+  "plates": "Flat, hard pieces.",
+  "clue": "A piece of information that helps you find something.",
+  "teleostei": "The scientific name of a large group of fish.",
+  "genera": "Groups of closely related species (plural of genus).",
+  "vertebrates": "Animals with a backbone.",
+  "vertebrate": "An animal with a backbone.",
+  "eel": "A long fish that looks like a snake.",
+  "fatty": "Containing a lot of fat.",
+  "percent": "Parts out of a hundred."
+ },
+ "art": {
+  "fish": "<svg viewBox='0 0 320 190'><path d='M250 95 L306 52 Q292 95 306 138 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M112 58 Q128 16 150 20 Q176 26 200 62 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M186 132 Q196 168 212 168 Q222 146 226 120 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M118 138 Q122 174 142 176 Q152 158 150 138 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M14 98 Q60 48 140 50 Q210 56 256 88 L256 102 Q210 138 140 142 Q60 144 14 98 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5'/><circle cx='46' cy='86' r='6' fill='var(--ink)'/><path d='M14 98 L32 102' stroke='var(--ink)' stroke-width='2'/><path d='M76 62 Q98 98 76 134' fill='none' stroke='var(--ink)' stroke-width='2.5'/><path d='M94 82 Q170 74 254 95' fill='none' stroke='var(--mute)' stroke-width='2.5' stroke-dasharray='6 5'/><path d='M92 106 Q112 98 132 112 Q116 128 92 116 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "How a fish is built",
+   "src": "Lecture 9 Fish, slides 4-14",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Fins in pairs",
+     "b": "Fish have two pairs of fins: the <b>pectoral fins</b> behind the head and the <b>pelvic fins</b> on the belly."
+    },
+    {
+     "t": "fill",
+     "q": "The paired fins are the {pectoral} fins behind the head and the {pelvic} fins on the belly.",
+     "extra": [
+      "tail",
+      "dorsal"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Single fins",
+     "pts": [
+      [
+       "Dorsal fin",
+       "on the back"
+      ],
+      [
+       "Caudal fin",
+       "the tail fin"
+      ],
+      [
+       "Anal fin",
+       "under the body, in front of the tail"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "One pair or a single fin?",
+     "bins": [
+      "Pair",
+      "Single"
+     ],
+     "items": [
+      [
+       "Pectoral",
+       0
+      ],
+      [
+       "Dorsal",
+       1
+      ],
+      [
+       "Caudal",
+       1
+      ],
+      [
+       "Pelvic",
+       0
+      ],
+      [
+       "Anal",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right fin.",
+     "art": "fish",
+     "spots": [
+      [
+       "Dorsal fin",
+       47.5,
+       20
+      ],
+      [
+       "Caudal fin",
+       89.4,
+       50
+      ],
+      [
+       "Anal fin",
+       65.6,
+       78.9
+      ],
+      [
+       "Pelvic fin",
+       42.5,
+       84.2
+      ],
+      [
+       "Pectoral fin",
+       35,
+       58.4
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Fish senses",
+     "pts": [
+      [
+       "Lateral line",
+       "feels water currents and pressure along the side"
+      ],
+      [
+       "Barbels",
+       "soft whiskers at the mouth for touching"
+      ],
+      [
+       "Eyes",
+       "have a round lens and focus on close things"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the sense organ with its job.",
+     "pairs": [
+      [
+       "Lateral line",
+       "Feels currents and pressure"
+      ],
+      [
+       "Barbels",
+       "Touch things near the mouth"
+      ],
+      [
+       "Eyes",
+       "Focus on close things"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Read the scales",
+   "src": "Lecture 9 Fish, slides 11, 22, 45-67",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two old types of scale",
+     "pts": [
+      [
+       "Placoid scales",
+       "sharks and rays; built like tiny teeth"
+      ],
+      [
+       "Ganoid scales",
+       "old groups of bony fish, such as gars and bichirs"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Sharks have {placoid} scales, which are built like tiny {teeth}. Gars have {ganoid} scales.",
+     "extra": [
+      "feathers",
+      "hairs"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three modern looks",
+     "pts": [
+      [
+       "Cycloid scales",
+       "carp and its relatives; smooth edge"
+      ],
+      [
+       "Ctenoid scales",
+       "perch and its relatives; edge like a comb"
+      ],
+      [
+       "No scales",
+       "catfish; naked skin, barbels at the mouth"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the skin with the fish.",
+     "pairs": [
+      [
+       "Cycloid",
+       "Carp"
+      ],
+      [
+       "Ctenoid",
+       "Perch"
+      ],
+      [
+       "Placoid",
+       "Shark"
+      ],
+      [
+       "Ganoid",
+       "Gar"
+      ],
+      [
+       "No scales",
+       "Catfish"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Salmon and eel swap places",
+     "b": "Salmon also have a small extra fin made of fat, the <b>adipose fin</b>.",
+     "pts": [
+      [
+       "Salmon (anadromous)",
+       "breeds in rivers, grows up in the sea"
+      ],
+      [
+       "Eel (catadromous)",
+       "breeds in the sea, grows up in rivers"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Salmon or eel?",
+     "bins": [
+      "Salmon",
+      "Eel"
+     ],
+     "items": [
+      [
+       "Breeds in rivers",
+       0
+      ],
+      [
+       "Breeds in the sea",
+       1
+      ],
+      [
+       "Is anadromous",
+       0
+      ],
+      [
+       "Is catadromous",
+       1
+      ],
+      [
+       "Grows up in the sea",
+       0
+      ],
+      [
+       "Grows up in rivers",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "What is the small extra fin of a salmon called?",
+     "a": "Adipose fin",
+     "w": [
+      "Pectoral fin",
+      "Anal fin",
+      "Pelvic fin"
+     ],
+     "why": "Adipose means fatty. This fin is made of fat."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "The cartilage club",
+   "src": "Lecture 9 Fish, slides 17-27",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Soft skeleton",
+     "b": "Sharks, rays and chimaeras are <b>Chondrichthyes</b>: their skeleton is made of <b>cartilage</b>, like your ears. Perch, trout and carp are <b>Osteichthyes</b>: they have bones."
+    },
+    {
+     "t": "sort",
+     "q": "Cartilage or bone?",
+     "bins": [
+      "Chondrichthyes",
+      "Osteichthyes"
+     ],
+     "items": [
+      [
+       "Shark",
+       0
+      ],
+      [
+       "Carp",
+       1
+      ],
+      [
+       "Ray",
+       0
+      ],
+      [
+       "Trout",
+       1
+      ],
+      [
+       "Chimaera",
+       0
+      ],
+      [
+       "Perch",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Open gills",
+     "b": "Sharks and rays have open <b>gill slits</b> without a cover. Sharks have them on the sides, rays on the belly side. Most also have a <b>spiracle</b>, a small hole behind the eye."
+    },
+    {
+     "t": "fill",
+     "q": "Sharks have their gill slits on the {sides}, rays on the {belly}. The small hole behind the eye is the {spiracle}.",
+     "extra": [
+      "tail",
+      "lateral line"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three ways to have young",
+     "b": "Fertilization is always inside the body.",
+     "pts": [
+      [
+       "Eggs",
+       "big, with threads as anchors"
+      ],
+      [
+       "Ovovivipary",
+       "eggs develop in the mother, but she does not feed them"
+      ],
+      [
+       "True vivipary",
+       "a placenta feeds the young"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the way of having young.",
+     "pairs": [
+      [
+       "Laying eggs",
+       "Threads hold them in place"
+      ],
+      [
+       "Ovovivipary",
+       "Inside the mother, no food from her"
+      ],
+      [
+       "True vivipary",
+       "Placenta feeds the young"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The biggest fish",
+     "b": "The <b>whale shark</b> is the largest fish in the world, almost 18 m long. It eats plankton and small fish and is not dangerous for people."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "The whale shark eats plankton",
+      "The whale shark is the largest fish"
+     ],
+     "lie": "The whale shark is dangerous for people",
+     "why": "It eats plankton and small fish and is harmless."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Inside a bony fish",
+   "src": "Lecture 9 Fish, slides 28-34 and 60",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Gills under a lid",
+     "b": "In bony fish the gills sit on gill arches under a lid, the <b>operculum</b>. Water comes in through the mouth, flows over the gills, and leaves under the lid."
+    },
+    {
+     "t": "order",
+     "q": "Follow the water through a bony fish.",
+     "items": [
+      "In through the mouth",
+      "Over the gills, oxygen goes into the blood",
+      "Out under the operculum"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A simple heart",
+     "b": "A fish heart has only two rooms. Blood enters the <b>atrium</b>, then the <b>ventricle</b> pumps it to the gills. The heart holds only blood that is poor in oxygen."
+    },
+    {
+     "t": "fill",
+     "q": "Blood first enters the {atrium}. Then the {ventricle} pumps it to the {gills}.",
+     "extra": [
+      "lungs",
+      "operculum"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A bladder that also hears",
+     "b": "The <b>swim bladder</b> is a gas bag that came from air sacs. In carp, catfish and piranhas, small bones called <b>Weber's apparatus</b> carry sound from it to the inner ear."
+    },
+    {
+     "t": "match",
+     "q": "Match the part with its job.",
+     "pairs": [
+      [
+       "Weber's apparatus",
+       "Carries sound to the inner ear"
+      ],
+      [
+       "Swim bladder",
+       "Gas bag inside the body"
+      ],
+      [
+       "Operculum",
+       "Lid over the gills"
+      ],
+      [
+       "Gill arches",
+       "Hold the gills"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "A fish heart has one atrium and one ventricle",
+      "Carp have Weber's apparatus"
+     ],
+     "lie": "A fish heart holds blood rich in oxygen",
+     "why": "The heart holds only blood that is poor in oxygen. It gets oxygen in the gills afterwards."
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Old-timers and modern fish",
+   "src": "Lecture 9 Fish, slides 37-51",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two kinds of fins",
+     "pts": [
+      [
+       "Ray-finned fish (Actinopterygii)",
+       "fins held by thin rays; carp, perch, salmon, sturgeon"
+      ],
+      [
+       "Lobe-finned fish (Sarcopterygii)",
+       "fleshy fins built almost like legs; mostly fossils"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Ray-finned or lobe-finned?",
+     "bins": [
+      "Ray-finned",
+      "Lobe-finned"
+     ],
+     "items": [
+      [
+       "Carp",
+       0
+      ],
+      [
+       "Fins built almost like legs",
+       1
+      ],
+      [
+       "Sturgeon",
+       0
+      ],
+      [
+       "Mostly fossils",
+       1
+      ],
+      [
+       "Perch",
+       0
+      ]
+     ],
+     "why": "Land vertebrates came from the lobe-finned side."
+    },
+    {
+     "t": "learn",
+     "h": "Three famous old-timers",
+     "pts": [
+      [
+       "Latimeria",
+       "a lobe-finned living fossil from the deep Indian Ocean"
+      ],
+      [
+       "Lungfish",
+       "Africa, Australia, South America; gills and air sacs; survives when the water dries up"
+      ],
+      [
+       "Sturgeon",
+       "five rows of bone plates; critically endangered"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the fish with its clue.",
+     "pairs": [
+      [
+       "Latimeria",
+       "Living fossil from the deep sea"
+      ],
+      [
+       "Lungfish",
+       "Survives when the water dries up"
+      ],
+      [
+       "Sturgeon",
+       "Five rows of bone plates"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The winners",
+     "b": "Modern fish are called <b>Teleostei</b>. They make up about 96 percent of all living fish species. No other vertebrate group has so many species."
+    },
+    {
+     "t": "fill",
+     "q": "Modern fish are called {Teleostei}. They make up about {96} percent of living fish species.",
+     "extra": [
+      "Sarcopterygii",
+      "50"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "Lungfish live on three continents. Which one has no lungfish?",
+     "a": "Europe",
+     "w": [
+      "Africa",
+      "Australia",
+      "South America"
+     ],
+     "why": "There are three genera: one in Africa, one in Australia and one in South America."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "label",
+     "q": "Tap the right fin.",
+     "art": "fish",
+     "spots": [
+      [
+       "Pectoral fin",
+       35,
+       58.4
+      ],
+      [
+       "Pelvic fin",
+       42.5,
+       84.2
+      ],
+      [
+       "Anal fin",
+       65.6,
+       78.9
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the skeleton of a shark made of?",
+     "a": "cartilage"
+    },
+    {
+     "t": "sort",
+     "q": "Shark or bony fish?",
+     "bins": [
+      "Shark",
+      "Perch"
+     ],
+     "items": [
+      [
+       "Open gill slits",
+       0
+      ],
+      [
+       "Operculum over the gills",
+       1
+      ],
+      [
+       "Placoid scales",
+       0
+      ],
+      [
+       "Ctenoid scales",
+       1
+      ],
+      [
+       "Skeleton of bone",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which sense organ along the side feels water currents?",
+     "a": "lateral line",
+     "alt": [
+      "the lateral line",
+      "sideline"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word with the fish.",
+     "pairs": [
+      [
+       "Anadromous",
+       "Salmon"
+      ],
+      [
+       "Catadromous",
+       "Eel"
+      ],
+      [
+       "Living fossil",
+       "Latimeria"
+      ],
+      [
+       "Naked skin and barbels",
+       "Catfish"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the lid over the gills of a bony fish called?",
+     "a": "operculum",
+     "alt": [
+      "gill cover"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Land vertebrates came from lobe-finned fish",
+      "Most living fish species are Teleostei"
+     ],
+     "lie": "A fish heart has two atria and two ventricles",
+     "why": "A fish heart has one atrium and one ventricle."
+    },
+    {
+     "t": "type",
+     "q": "Which type of scale do carp have?",
+     "a": "cycloid",
+     "alt": [
+      "cycloid scales",
+      "cycloid scale"
+     ]
+    }
+   ]
+  }
+ ]
+}

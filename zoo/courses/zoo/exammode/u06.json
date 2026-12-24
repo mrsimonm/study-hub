@@ -1,0 +1,661 @@
+{
+ "id": "u06",
+ "title": "How animals are built",
+ "big": "Symmetry, body layers and the way a body grows sort all animals into a few big groups.",
+ "words": {
+  "porifera": "The Latin name of a phylum.",
+  "cnidaria": "The Latin name of a phylum.",
+  "platyhelminthes": "The Latin name of a phylum.",
+  "mollusca": "The Latin name of a phylum.",
+  "annelida": "The Latin name of a phylum.",
+  "nematoda": "The Latin name of a phylum.",
+  "arthropoda": "The Latin name of a group.",
+  "crustacea": "The Latin name of a subphylum of arthropods.",
+  "chelicerata": "The Latin name of a subphylum of arthropods.",
+  "myriapoda": "The Latin name of a subphylum of arthropods.",
+  "hexapoda": "The Latin name of a subphylum of arthropods.",
+  "parazoa": "One of the big groups of animals.",
+  "diploblastica": "One of the big groups of animals.",
+  "triploblastica": "One of the big groups of animals.",
+  "protostomia": "One of two big groups of animals with three body layers.",
+  "deuterostomia": "One of two big groups of animals with three body layers.",
+  "ecdysozoa": "One of the two branches of the Protostomia.",
+  "spiralia": "One of the two branches of the Protostomia.",
+  "insecta": "The Latin name of a group.",
+  "diptera": "The Latin name of a group.",
+  "drosophila": "The Latin name of a group.",
+  "phylum": "A rank used to group animals.",
+  "subphylum": "A group just below a phylum.",
+  "genus": "A rank used to group animals.",
+  "species": "One kind of animal.",
+  "symmetry": "When the parts of a body match each other.",
+  "bilateral": "A kind of symmetry.",
+  "radial": "A kind of symmetry.",
+  "embryo": "A very young animal, before it hatches or is born.",
+  "ectoderm": "A layer of cells in the embryo.",
+  "mesoderm": "A layer of cells in the embryo.",
+  "endoderm": "A layer of cells in the embryo.",
+  "tissues": "Groups of cells that do the same job.",
+  "blastopore": "The first opening of a young embryo.",
+  "cuticle": "A tough outer layer made by the skin.",
+  "ecdysis": "Losing the old outer layer to grow.",
+  "shed": "To throw off an old outer layer.",
+  "sheds": "To throw off an old outer layer.",
+  "shedding": "To throw off an old outer layer.",
+  "cephalisation": "A trend in how animal bodies are built.",
+  "segmentation": "A trend in how animal bodies are built.",
+  "tagmatisation": "A trend in how animal bodies are built.",
+  "invertebrates": "Animals without a backbone.",
+  "vertebrates": "Animals with a backbone, such as fish and birds.",
+  "gather": "To come together in one place.",
+  "mirrors": "Is the same shape, but flipped.",
+  "centre": "The middle point.",
+  "slice": "A thin piece cut off something.",
+  "latin": "The old language used for scientific names.",
+  "newer": "Made later.",
+  "working": "Doing a job.",
+  "double": "Two times.",
+  "triple": "Three times.",
+  "diplo": "A Greek word part. It means double.",
+  "triplo": "A Greek word part. It means triple.",
+  "proto": "A Greek word part. It means first.",
+  "senses": "Seeing, smelling, feeling and so on.",
+  "nerve": "Something that carries signals through the body.",
+  "front": "The side that points forward.",
+  "arthropod": "An animal with a hard outer skin and jointed legs.",
+  "mollusc": "An animal with a soft body, often with a shell.",
+  "sponge": "A simple animal that sits in water.",
+  "jellyfish": "A soft sea animal that drifts in the water.",
+  "polyp": "An animal with tentacles that sits attached.",
+  "worm": "An animal with a long, soft body.",
+  "ringed worms": "Worms whose body is made of rings.",
+  "ringed": "Worms whose body is made of rings.",
+  "flatworms": "Worms with a flattened body.",
+  "flatworm": "Worms with a flattened body.",
+  "earthworm": "A common worm that lives in soil.",
+  "roundworm": "A worm with a round body and no rings.",
+  "snail": "A soft animal that creeps on one foot.",
+  "mussel": "A water animal with a hard shell.",
+  "crab": "A sea animal with big claws.",
+  "spider": "A small hunter with eight legs.",
+  "centipede": "A long animal with many legs.",
+  "beetle": "A common insect, such as the ladybird."
+ },
+ "art": {
+  "layers": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><ellipse cx='160' cy='100' rx='92' ry='92' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='68' ry='68' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='40' ry='40' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='15' ry='15' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Halves, slices and layers",
+   "src": "Lecture 1, slides 23-26",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three kinds of symmetry",
+     "b": "Look at how a body could be cut into matching parts.",
+     "pts": [
+      [
+       "No symmetry",
+       "No cut gives matching halves. Example: a sponge."
+      ],
+      [
+       "Radial",
+       "Parts sit around a centre, like cake slices. Example: a jellyfish."
+      ],
+      [
+       "Bilateral",
+       "Left mirrors right. Example: a beetle."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of symmetry is it?",
+     "bins": [
+      "None",
+      "Radial",
+      "Bilateral"
+     ],
+     "items": [
+      [
+       "Beetle",
+       2
+      ],
+      [
+       "Jellyfish",
+       1
+      ],
+      [
+       "Sponge",
+       0
+      ],
+      [
+       "Parts sit around a centre",
+       1
+      ],
+      [
+       "Left mirrors right",
+       2
+      ],
+      [
+       "Human",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Layers in the embryo",
+     "b": "A young embryo builds its body from layers of cells. The outer layer is the <b>ectoderm</b>. The inner layer is the <b>endoderm</b>. Most animals also have a middle layer, the <b>mesoderm</b>."
+    },
+    {
+     "t": "label",
+     "q": "This is a slice through a simple embryo. Tap the right layer.",
+     "art": "layers",
+     "spots": [
+      [
+       "Ectoderm",
+       50,
+       10
+      ],
+      [
+       "Mesoderm",
+       64.7,
+       63.5
+      ],
+      [
+       "Endoderm",
+       41.6,
+       50
+      ]
+     ],
+     "why": "From outside to inside: ectoderm, mesoderm, endoderm."
+    },
+    {
+     "t": "learn",
+     "h": "Layers make three big groups",
+     "pts": [
+      [
+       "Parazoa",
+       "No real tissues, no symmetry. Only the sponges."
+      ],
+      [
+       "Diploblastica",
+       "2 layers, radial symmetry. Jellyfish and their relatives."
+      ],
+      [
+       "Triploblastica",
+       "3 layers, usually bilateral symmetry. All the other animals."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which big group does it belong to?",
+     "bins": [
+      "Parazoa",
+      "Diploblastica",
+      "Triploblastica"
+     ],
+     "items": [
+      [
+       "Jellyfish",
+       1
+      ],
+      [
+       "Three body layers",
+       2
+      ],
+      [
+       "No real tissues",
+       0
+      ],
+      [
+       "Beetle",
+       2
+      ],
+      [
+       "Two body layers",
+       1
+      ],
+      [
+       "Sponge",
+       0
+      ]
+     ],
+     "why": "Diplo means double: two layers. Triplo means triple: three layers."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Hollow bodies, mouths and moulting",
+   "src": "Lecture 1, slides 27-32; Lecture 3, pages 6 and 68",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Is there a space inside?",
+     "b": "Animals with three layers differ in the body cavity.",
+     "pts": [
+      [
+       "Acoelomata",
+       "No cavity. Example: flatworms."
+      ],
+      [
+       "Pseudocoelomata",
+       "A cavity that touches the gut. Example: roundworms."
+      ],
+      [
+       "Coelomata",
+       "A true cavity (coelom), lined by mesoderm. Example: ringed worms."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Which worm has which body cavity?",
+     "pairs": [
+      [
+       "Flatworms",
+       "No cavity at all"
+      ],
+      [
+       "Roundworms",
+       "A cavity that touches the gut"
+      ],
+      [
+       "Ringed worms",
+       "A true cavity lined by mesoderm"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One opening, two futures",
+     "b": "The young embryo has one opening, the <b>blastopore</b>. In <b>Protostomia</b> it becomes the mouth. In <b>Deuterostomia</b> it becomes the anus. Most invertebrates are Protostomia. Vertebrates are Deuterostomia."
+    },
+    {
+     "t": "sort",
+     "q": "Protostomia or Deuterostomia?",
+     "bins": [
+      "Protostomia",
+      "Deuterostomia"
+     ],
+     "items": [
+      [
+       "Insects",
+       0
+      ],
+      [
+       "Birds",
+       1
+      ],
+      [
+       "Blastopore becomes the anus",
+       1
+      ],
+      [
+       "Snails",
+       0
+      ],
+      [
+       "Blastopore becomes the mouth",
+       0
+      ],
+      [
+       "Fish",
+       1
+      ]
+     ],
+     "why": "Proto means first: the mouth comes first."
+    },
+    {
+     "t": "learn",
+     "h": "Who sheds the skin?",
+     "b": "Protostomia split into two branches.",
+     "pts": [
+      [
+       "Ecdysozoa",
+       "They shed their outer skin (cuticle) to grow. Roundworms and arthropods."
+      ],
+      [
+       "Spiralia",
+       "They never shed it. Flatworms, molluscs and ringed worms. Also called Lophotrochozoa."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Does this group shed its cuticle?",
+     "bins": [
+      "Ecdysozoa: yes",
+      "Spiralia: no"
+     ],
+     "items": [
+      [
+       "Ringed worms",
+       1
+      ],
+      [
+       "Arthropods",
+       0
+      ],
+      [
+       "Molluscs",
+       1
+      ],
+      [
+       "Roundworms",
+       0
+      ],
+      [
+       "Flatworms",
+       1
+      ]
+     ],
+     "why": "Ecdysis is the word for shedding the cuticle."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Names and ranks",
+   "src": "Lecture 1, slides 13-15 and 34; Seminar 1, slides 4-6",
+   "items": [
+    {
+     "t": "learn",
+     "h": "A ladder of ranks",
+     "b": "Every animal has a place on a ladder. From big to small: <b>phylum, class, order, family, genus, species</b>. The vinegar fly: Arthropoda, Insecta, Diptera, Drosophilidae, Drosophila, Drosophila melanogaster."
+    },
+    {
+     "t": "order",
+     "q": "Put the ranks in order, biggest group first.",
+     "items": [
+      "Phylum",
+      "Class",
+      "Order",
+      "Family",
+      "Genus",
+      "Species"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A species has two names",
+     "b": "A species name has two words: first the genus, then the species. Example: <b>Drosophila melanogaster</b>. If one species was named twice, the <b>older</b> name counts. This is the principle of priority."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "The first word of a species name is the genus",
+      "A species name has two words"
+     ],
+     "lie": "If a species was named twice, the newer name counts",
+     "why": "The older name counts. This is the principle of priority."
+    },
+    {
+     "t": "learn",
+     "h": "Three trends in building a body",
+     "pts": [
+      [
+       "Segmentation",
+       "The body is a row of repeated pieces."
+      ],
+      [
+       "Tagmatisation",
+       "Several segments join into one working unit."
+      ],
+      [
+       "Cephalisation",
+       "Mouth, senses and nerve centres gather at the front."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the word and what happens.",
+     "pairs": [
+      [
+       "Segmentation",
+       "The same piece is repeated in a row"
+      ],
+      [
+       "Tagmatisation",
+       "Segments join into a working unit"
+      ],
+      [
+       "Cephalisation",
+       "Senses and nerves gather in front"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Meet the phyla",
+   "src": "Lecture 2, pages 1 and 53; Lecture 3, page 86; List of taxa for the invertebrate test",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three simple phyla",
+     "pts": [
+      [
+       "Porifera",
+       "Sponges"
+      ],
+      [
+       "Cnidaria",
+       "Jellyfish and polyps, with stinging cells"
+      ],
+      [
+       "Platyhelminthes",
+       "Flatworms, with a flattened body"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the Latin name and the animals.",
+     "pairs": [
+      [
+       "Porifera",
+       "Sponges"
+      ],
+      [
+       "Cnidaria",
+       "Jellyfish"
+      ],
+      [
+       "Platyhelminthes",
+       "Flatworms"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three more phyla",
+     "pts": [
+      [
+       "Mollusca",
+       "Soft body, often with a shell. Snails, mussels."
+      ],
+      [
+       "Annelida",
+       "Ringed worms, such as the earthworm"
+      ],
+      [
+       "Nematoda",
+       "Roundworms, smooth and without rings"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which phylum is it?",
+     "bins": [
+      "Mollusca",
+      "Annelida",
+      "Nematoda"
+     ],
+     "items": [
+      [
+       "Earthworm",
+       1
+      ],
+      [
+       "Snail",
+       0
+      ],
+      [
+       "Smooth worm without rings",
+       2
+      ],
+      [
+       "Mussel",
+       0
+      ],
+      [
+       "Worm made of rings",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The giant phylum: Arthropoda",
+     "b": "Arthropods have a hard cuticle and legs made of segments. Four subphyla: <b>Crustacea</b> (crabs), <b>Chelicerata</b> (spiders), <b>Myriapoda</b> (centipedes) and <b>Hexapoda</b> (insects)."
+    },
+    {
+     "t": "match",
+     "q": "Match the subphylum and an example.",
+     "pairs": [
+      [
+       "Crustacea",
+       "Crab"
+      ],
+      [
+       "Chelicerata",
+       "Spider"
+      ],
+      [
+       "Myriapoda",
+       "Centipede"
+      ],
+      [
+       "Hexapoda",
+       "Beetle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Type the Latin name of the phylum of sponges.",
+     "a": "Porifera"
+    },
+    {
+     "t": "sort",
+     "q": "Two layers or three layers in the embryo?",
+     "bins": [
+      "Diploblastica",
+      "Triploblastica"
+     ],
+     "items": [
+      [
+       "Jellyfish",
+       0
+      ],
+      [
+       "Earthworm",
+       1
+      ],
+      [
+       "Spider",
+       1
+      ],
+      [
+       "Has mesoderm",
+       1
+      ],
+      [
+       "Polyp",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Name the middle layer of the embryo.",
+     "a": "mesoderm",
+     "hint": "It lies between ectoderm and endoderm."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "In Protostomia the blastopore becomes the mouth",
+      "Vertebrates are Deuterostomia"
+     ],
+     "lie": "Insects are Deuterostomia",
+     "why": "Insects are Protostomia, like most invertebrates."
+    },
+    {
+     "t": "type",
+     "q": "Which branch of Protostomia sheds its cuticle?",
+     "a": "Ecdysozoa"
+    },
+    {
+     "t": "match",
+     "q": "Match the phylum and an example.",
+     "pairs": [
+      [
+       "Annelida",
+       "Earthworm"
+      ],
+      [
+       "Mollusca",
+       "Snail"
+      ],
+      [
+       "Arthropoda",
+       "Beetle"
+      ],
+      [
+       "Cnidaria",
+       "Jellyfish"
+      ]
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "Which worms have no body cavity?",
+     "a": "Flatworms",
+     "w": [
+      "Roundworms",
+      "Ringed worms"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Biggest group first.",
+     "items": [
+      "Arthropoda",
+      "Insecta",
+      "Diptera",
+      "Drosophila"
+     ],
+     "why": "Phylum, class, order, genus."
+    }
+   ]
+  }
+ ]
+}

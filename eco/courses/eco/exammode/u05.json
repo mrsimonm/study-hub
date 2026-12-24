@@ -1,0 +1,52 @@
+{
+ "id": "u05",
+ "title": "Hunters or food",
+ "big": "Are animals limited by those who eat them, or by what they eat? The snowshoe hare shows it is both.",
+ "words": {
+  "beetle": "An insect with hard wing covers.",
+  "booms": "Grows very fast.",
+  "cascade": "Something that falls or passes down step by step.",
+  "compete": "To try to get the same thing that others also want.",
+  "dead": "No longer living.",
+  "deer": "A plant-eating animal with long legs.",
+  "doubles": "Becomes two times as large.",
+  "keeping": "Here: making something stay in or out.",
+  "marked": "Given a sign, such as a tag, to know it again.",
+  "nests": "Builds a home for eggs and young.",
+  "wolves": "Wild relatives of the dog that hunt in groups."
+ },
+ "art": {
+  "levels": "<svg viewBox='0 0 320 200'><rect x='40' y='8' width='240' height='42' rx='10' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='2'/><text x='58' y='34' font-size='15' fill='var(--ink)'>predators</text><rect x='40' y='79' width='240' height='42' rx='10' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><text x='58' y='105' font-size='15' fill='var(--ink)'>hares</text><rect x='40' y='150' width='240' height='42' rx='10' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='2'/><text x='58' y='176' font-size='15' fill='var(--ink)'>plants</text><path d='M160 150 L160 123' stroke='var(--ink)' stroke-width='2.5'/><path d='M160 123 L155.7 132 L164.3 132 Z' fill='var(--ink)'/><path d='M160 79 L160 52' stroke='var(--ink)' stroke-width='2.5'/><path d='M160 52 L155.7 61 L164.3 61 Z' fill='var(--ink)'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Who controls whom?","src":"Symposium group 3; glossary 4a to 4d", "items": [
+   {"t":"learn","h":"Levels of a food web","b":"Each step is a <b>trophic level</b>.","pts":[["Primary producers","plants, they make their own food"],["Primary consumers","animals that eat plants"],["Secondary consumers","predators that eat the plant eaters"]]},
+   {"t":"label","q":"Arrows go from the food to the eater. Tap the right level.","art":"levels","spots":[["Primary producers",72,85.5],["Primary consumers",72,50],["Secondary consumers",72,14.5]]},
+   {"t":"learn","h":"Two kinds of control","pts":[["Top-down","consumers control the levels below. Predators keep hares few."],["Bottom-up","the supply of food and nutrients controls the levels above. Little food, few hares."]]},
+   {"t":"sort","q":"Top-down or bottom-up?","bins":["Top-down","Bottom-up"],"items":[["Wolves keep deer numbers low",0],["Poor plant growth keeps hares few",1],["Fences keep predators out and hares increase",0],["Extra food makes hares increase",1],["More nutrients, more plants, more hares",1],["Fewer predators, more hares",0]]},
+   {"t":"learn","h":"Trophic cascade","b":"In a <b>trophic cascade</b> a change at one level passes down the food web, up and down in turn. More predators, fewer herbivores (plant eaters), more plants."},
+   {"t":"order","q":"Now turn it around. The predators are lost. What follows?","items":["Predators disappear","Herbivores increase","Plants decrease"],"why":"Down, up, down. The levels change in turn."},
+   {"t":"learn","h":"Predation is wide","b":"<b>Predation</b> is any interaction that cuts the future survival or reproduction of the prey to zero. It includes eating plants or seeds, and parasitoids: they grow on a host and always kill it."},
+   {"t":"sort","q":"Does it count as predation?","bins":["Belongs","Does not belong"],"items":[["A lynx eats a hare",0],["Two plants compete for light",1],["A parasitoid kills its host",0],["A beetle eats a seed",0],["A bird nests in a tree",1],["Bacteria break down a dead log",1]]}
+  ]},
+  {"id":"l2","title":"The snowshoe hare","src":"Symposium group 3 (Krebs et al. 1995, Oli et al. 2026)", "items": [
+   {"t":"learn","h":"Boom and crash","b":"Snowshoe hares live in the forests of Yukon in Canada. Every <b>9 to 11 years</b> their numbers grow very large and then crash."},
+   {"t":"fill","q":"Every {9 to 11} years the number of hares booms and then {crashes}.","extra":["2 to 3","doubles"]},
+   {"t":"learn","h":"Krebs et al. 1995","b":"They gave hares extra food, or fenced out mammal predators, or did both. Each one raised hare numbers. Both together worked best: about <b>11 times</b> more hares. Food and predation interact."},
+   {"t":"sort","q":"What did Krebs et al. find?","bins":["True","False"],"items":[["Extra food raised hare numbers",0],["Keeping predators out raised hare numbers",0],["Extra food alone had the biggest effect",1],["Both together had the biggest effect",0],["Predators made no difference",1]]},
+   {"t":"learn","h":"The crash still came","b":"In the fenced plots the decline was only delayed, not prevented. Birds of prey could still hunt from the air, and hares could leave the plots."},
+   {"t":"pick","q":"Why did hares still decline inside the fences?","a":"Birds of prey still hunted them","w":["The extra food ran out","A disease killed most of them","The fences were taken away"],"why":"Fences only stop mammals."},
+   {"t":"learn","h":"Oli et al. 2026","b":"They used 43 years of <b>capture-mark-recapture</b>: catch, mark, catch again. Declines came from lower survival, mainly before weaning, while the young still drink milk. So predators matter, but food and survival of the young matter too."},
+   {"t":"sort","q":"Which study is it?","bins":["Krebs et al. 1995","Oli et al. 2026"],"items":[["Fences and extra food",0],["43 years of data",1],["About 11 times more hares",0],["Animals were caught, marked and caught again",1],["Fewer young survive until weaning",1]]}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Control from above, by predators, is called …","a":"top-down","alt":["top down","top-down control","topdown"],"hint":"Two short words."},
+   {"t":"lie","q":"Find the false statement about the hares.","true":["Food and predation interact","Survival before weaning is important for declines"],"lie":"Only predators matter for the hare cycle","why":"Predation plays a major role, but food and survival of the young are essential too."},
+   {"t":"type","q":"Control by the supply of food and nutrients is called …","a":"bottom-up","alt":["bottom up","bottom-up control","bottomup"],"hint":"It starts with the plants."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Top-down: consumers regulate the levels below",0],["Bottom-up: predators control their prey",1],["Predation covers only killing and eating",1],["Food plus predator exclusion had the biggest effect on hares",0],["The hare cycle lasts about 2 years",1],["The hare decline was delayed, not prevented",0]],"why":"Bottom-up is control by food supply. Predation also covers parasitoids and seed eating."},
+   {"t":"type","q":"A change that passes down the food web, up and down in turn, is a trophic …","a":"cascade","alt":["trophic cascade"],"hint":"Also a word for a small waterfall."},
+   {"t":"order","q":"More predators arrive. Build the cascade.","items":["Predators increase","Herbivores decrease","Plants increase"]},
+   {"t":"match","q":"Match the hare food web.","pairs":[["Plants","Primary producers"],["Hares","Primary consumers"],["Predators","Secondary consumers"]]}
+  ]}
+ ]
+}

@@ -11,7 +11,7 @@
   "The **biological species concept** (Mayr) fails for asexual organisms and prokaryotes, geographic isolation and hybridisation.",
   "**Mora et al. 2011**: extrapolated from higher taxa (regression) → about **8.75 million** species.",
   "**Cryptic diversity**: lookalike species lumped under one name (e.g. African savanna vs forest elephant).",
-  "Wiens 2023 problems: limited DNA data, cryptic diversity, underestimated **prokaryotes**, and Mora's wrong **assumption of stagnation** (>700 new genera are described each year).",
+  "Wiens 2023 problems: limited DNA data, cryptic diversity, underestimated **prokaryotes**. Another Wiens paper (*Global biodiversity and the expanding Tree of Life*) counters Mora's **assumption of stagnation**: >700 new genera are described each year.",
   "**Extrapolation** = estimating total richness beyond what was sampled."
  ],
  "must": "species concepts and why estimates differ",
@@ -107,7 +107,7 @@
     "That all species are insects",
     "That DNA data are complete"
    ],
-   "e": "Over 700 new genera are described each year."
+   "e": "Over 700 new genera are described each year (Wiens, “Global biodiversity and the expanding Tree of Life”)."
   },
   {
    "id": "t8-prok",

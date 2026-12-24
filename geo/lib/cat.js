@@ -12,7 +12,8 @@
   var HUB_SOURCES = [
     { id: "bio", key: "bioHub.v1", short: "Bio", hubDoc: "bio" },
     { id: "eco", key: "ecoHub.v1", short: "Eco", hubDoc: "eco" },
-    { id: "geo", key: "geoHub.v1", short: "Geo", hubDoc: "" }
+    { id: "geo", key: "geoHub.v1", short: "Geo", hubDoc: "" },
+    { id: "zoo", key: "zooHub.v1", short: "Zoo", hubDoc: "zoo" }
   ];
   /* HUB:END */
   var LEGACY_KEYS = HUB_SOURCES.map(function (h) { return h.key.replace(/\.v\d+$/, ".cat"); });

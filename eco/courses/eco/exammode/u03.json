@@ -1,0 +1,39 @@
+{
+ "id": "u03",
+ "title": "Live fast or live slow",
+ "big": "Some species breed early and die young. Others take their time. That line explains a lot, but not everything.",
+ "words": {
+  "amphibians": "Animals such as frogs that live in water and on land.",
+  "limbs": "Arms, legs or wings.",
+  "metabolic": "To do with how a body uses energy.",
+  "reptiles": "Animals such as lizards and snakes.",
+  "tetra": "A Greek word part for a number.",
+  "title": "The name of a paper or book."
+ },
+ "lessons": [
+  {"id":"l1","title":"Fast lives and slow lives","src":"Symposium group 1; glossary 2a, 2b", "items": [
+   {"t":"learn","h":"Life-history traits","b":"<b>Life-history traits</b> describe how an organism spends its life: growth, age at maturity (when it can first breed), number and size of offspring, and lifespan."},
+   {"t":"sort","q":"Is it a life-history trait?","bins":["Belongs","Does not belong"],"items":[["Age at maturity",0],["Feather colour",1],["Number of offspring",0],["Lifespan",0],["Type of habitat",1],["Size of offspring",0]],"why":"Life-history traits are about growth, reproduction and survival."},
+   {"t":"learn","h":"Fast and slow","b":"Mortality is the share of individuals that die.","pts":[["Fast","breeds early, many small offspring, short life, high mortality"],["Slow","breeds late, few large offspring, long life, low mortality"]]},
+   {"t":"sort","q":"Fast or slow life history?","bins":["Fast","Slow"],"items":[["Many small offspring",0],["Late reproduction",1],["High mortality",0],["Few large offspring",1],["Short lifespan",0],["Low mortality",1],["Early reproduction",0]]},
+   {"t":"learn","h":"A line with two ends","b":"The <b>slow-fast continuum</b> is a line between both ends. It is a trade-off: time for reproduction and development, or time for survival. The fruit fly is fast. Przewalski's horse, which lives about 20 years, is slow."},
+   {"t":"fill","q":"The trade-off is between {reproduction} and development on one side, and {survival} on the other. The {fruit fly} sits at the fast end.","extra":["Przewalski's horse","colour"]}
+  ]},
+  {"id":"l2","title":"Is one line enough?","src":"Symposium group 1 (Stearns 1977, Stott et al. 2024); glossary 2c", "items": [
+   {"t":"learn","h":"Pace-of-life syndromes","b":"<b>Pace-of-life syndromes</b> add behaviour and physiology (how the body works). Metabolism is how quickly a body uses energy.","pts":[["Fast","bold, high metabolism"],["Slow","shy, low metabolism"]]},
+   {"t":"sort","q":"Which end of the line?","bins":["Fast end","Slow end"],"items":[["Bold",0],["Low metabolism",1],["Many small offspring",0],["Shy",1],["High metabolism",0],["Long lifespan",1]]},
+   {"t":"learn","h":"The answer of group 1","b":"The fast to slow line is the main axis in <b>tetrapods</b> (amphibians, reptiles, birds and mammals). But many organisms do not fit it. So we need <b>multiple axes</b>, not just one."},
+   {"t":"lie","q":"Find the false statement.","true":["The fast to slow line is the main axis in tetrapods","Many organisms do not fit the line","More than one axis is needed"],"lie":"The fast to slow line explains all life histories","why":"Life histories are not just fast or slow. That is the title of the paper by Stott et al. 2024."},
+   {"t":"learn","h":"Another axis: newborns","pts":[["Altricial","born helpless, needs care from parents"],["Precocial","born well developed, can move around"]]},
+   {"t":"fill","q":"{Altricial} young are born helpless. {Precocial} young are well developed and soon move around.","extra":["Tetrapod","Metabolic"]}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"sort","q":"Sort like in the exam. Does it describe a FAST life history?","bins":["Belongs","Does not belong"],"items":[["Early maturity",0],["Few large offspring",1],["Short lifespan",0],["High mortality",0],["Long lifespan",1],["Bold behaviour",0]]},
+   {"t":"type","q":"Late breeding, few large offspring, long life. This life history is…","a":"slow","alt":["slow life history","a slow one"],"hint":"One of the two ends of the line."},
+   {"t":"sort","q":"True or false?","bins":["True","False"],"items":[["Age at maturity is a life-history trait",0],["One axis is enough for all species",1],["Pace-of-life syndromes ignore behaviour",1],["There is a trade-off between reproduction and survival",0]],"why":"Pace-of-life syndromes add behaviour and physiology. Multiple axes are needed."},
+   {"t":"type","q":"Young that are born helpless and need care are called…","a":"altricial","hint":"The opposite is precocial."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Fruit fly","Fast species"],["Przewalski's horse","Slow species"],["Precocial","Mobile soon after birth"],["Metabolism","How quickly a body uses energy"]]},
+   {"t":"type","q":"In which animals is the fast to slow line the main axis? Amphibians, reptiles, birds and mammals together are called…","a":"tetrapods","alt":["tetrapod"],"hint":"Tetra means four, and they have four limbs."}
+  ]}
+ ]
+}

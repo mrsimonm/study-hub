@@ -1,0 +1,61 @@
+{
+ "id": "u01",
+ "title": "Life and its home",
+ "big": "Ecology asks why living things live where they do. Evolution and the niche are the two main keys.",
+ "words": {
+  "beetle": "An insect with hard wing covers.",
+  "children": "Young people; here, the next generation.",
+  "compete": "To try to get the same thing that others also want.",
+  "driving": "Here: pushing something forward, being the main cause.",
+  "frog": "A small jumping animal that lives near water.",
+  "inherit": "To get something from your parents.",
+  "latin": "The old language used for scientific names.",
+  "owls": "Birds that hunt at night.",
+  "pond": "A small area of still water.",
+  "shade": "A darker, cooler place without direct sun.",
+  "shapes": "Here: changes something or gives it its form.",
+  "story": "What happened, told step by step.",
+  "suitable": "Good enough for living there.",
+  "suits": "Is good for, fits.",
+  "temperatures": "How warm or cold it is."
+ },
+ "art": {
+  "mountain": "<svg viewBox='0 0 320 200'><path d='M20 180 L160 20 L300 180 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M20 180 L72 120 L248 120 L300 180 Z' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='2'/><path d='M60 174 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='60' cy='159' r='5' fill='var(--teach)'/><path d='M95 150 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='95' cy='135' r='5' fill='var(--teach)'/><path d='M110 174 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='110' cy='159' r='5' fill='var(--teach)'/><path d='M210 174 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='210' cy='159' r='5' fill='var(--teach)'/><path d='M225 150 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='225' cy='135' r='5' fill='var(--teach)'/><path d='M260 174 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='260' cy='159' r='5' fill='var(--teach)'/><path d='M118 110 L125 92 L132 110 Z' fill='var(--trap)'/><path d='M188 110 L195 92 L202 110 Z' fill='var(--trap)'/><path d='M133 72 L140 54 L147 72 Z' fill='var(--trap)'/><path d='M173 72 L180 54 L187 72 Z' fill='var(--trap)'/><path d='M18 34 v-12' stroke='var(--teach)' stroke-width='2'/><circle cx='18' cy='19' r='5' fill='var(--teach)'/><text x='30' y='30' font-size='13' fill='var(--ink)'>our plant</text><path d='M223 34 L230 16 L237 34 Z' fill='var(--trap)'/><text x='242' y='30' font-size='13' fill='var(--ink)'>competitor</text></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"What ecology asks","src":"Lecture 2; glossary 1a, 1e", "items": [
+   {"t":"learn","h":"What is ecology?","b":"<b>Ecology</b> is the science of how organisms interact with each other and with their physical environment. An organism is any living thing, humans too. Ecology asks why they live where they do, and in what numbers."},
+   {"t":"sort","q":"Is this a question for ecology?","bins":["Ecology","Not ecology"],"items":[["Why do owls live in this forest but not in that one?",0],["How do parents pass eye colour to their children?",1],["Why are there so many hares this year?",0],["Which Latin name should this beetle get?",1],["How does shade from trees change the plants below?",0]],"why":"Ecology is about where organisms live, how many there are, and how they interact."},
+   {"t":"learn","h":"A house in the name","b":"The word comes from Greek. <b>oîkos</b> means house and <b>logía</b> means study. So ecology is the study of the house of living things."},
+   {"t":"fill","q":"Ecology comes from two Greek words. One means {house}, the other means {study}.","extra":["life","earth"]},
+   {"t":"learn","h":"Two ways to disappear","b":"A species is one kind of living thing.","pts":[["Extinction","no living population is left anywhere"],["Local extirpation","gone from one place, still alive elsewhere"]]},
+   {"t":"sort","q":"Extinction or local extirpation?","bins":["Extinction","Local extirpation"],"items":[["The last individuals of the species die",0],["A frog is gone from one lake but lives in others",1],["No population remains on Earth",0],["A bird is lost from one island and common on the mainland",1]],"why":"Extirpation is loss in one place. Extinction is loss everywhere."}
+  ]},
+  {"id":"l2","title":"How evolution works","src":"Lecture 2; glossary 1b, 1c", "items": [
+   {"t":"learn","h":"Three things selection needs","b":"<b>Natural selection</b> makes useful traits more common. A trait is a feature, such as colour.","pts":[["Variation","individuals differ in their traits"],["Differential reproduction","some leave more offspring than others"],["Heredity","traits pass from parents to offspring"]]},
+   {"t":"match","q":"Match each part of natural selection with the beetle story.","pairs":[["Variation","Some beetles are green, some are brown"],["Differential reproduction","Brown beetles have more young"],["Heredity","Young beetles get the colour of their parents"]]},
+   {"t":"order","q":"Now build natural selection step by step.","items":["Individuals differ in a trait","Some of them leave more offspring","The offspring inherit the trait","The trait becomes more common"],"why":"Variation, then differential reproduction, then heredity. The result is change."},
+   {"t":"learn","h":"What drives evolution","b":"<b>Evolution</b> is change in the heritable traits of a population across generations. Five things drive it: natural selection, mutation (changes in DNA), genetic drift (chance), migration, and recombination (mixing the genes of parents)."},
+   {"t":"sort","q":"Does it drive evolution?","bins":["Drives evolution","Does not"],"items":[["Mutation",0],["Photosynthesis",1],["Genetic drift",0],["Migration",0],["One animal growing bigger",1],["Recombination",0]],"why":"Populations evolve, a single animal does not."}
+  ]},
+  {"id":"l3","title":"Two thinkers, one niche","src":"Lecture 2; glossary 1f, 1g", "items": [
+   {"t":"learn","h":"Darwin and Wallace","b":"Both men found natural selection. They saw a different driving force.","pts":[["Darwin","competition between individuals"],["Wallace","the environment"]]},
+   {"t":"sort","q":"Whose idea is it?","bins":["Darwin","Wallace"],"items":[["Individuals compete with each other",0],["The environment is the driving force",1],["Rivalry between individuals shapes selection",0],["Conditions such as climate shape selection",1]]},
+   {"t":"learn","h":"1858 and 1859","b":"In June 1858 Darwin got an essay that Wallace had sent from Ternate. In July 1858 the work of both was read at the Linnean Society. In 1859 Darwin published On the Origin of Species."},
+   {"t":"order","q":"Put the story in order.","items":["Wallace sends his essay from Ternate","Both works are read at the Linnean Society","On the Origin of Species is published"],"why":"June 1858, July 1858, then 1859."},
+   {"t":"learn","h":"Habitat and niche","pts":[["Habitat","the place where an organism lives"],["Niche","its role, and everything it needs"]]},
+   {"t":"sort","q":"Habitat or niche?","bins":["Habitat","Niche"],"items":[["The pond where a frog lives",0],["The range of temperatures a frog can use",1],["The role of a bee as a pollinator",1],["The forest around a fern",0],["The food a species needs",1]],"why":"Habitat is the place. Niche is the role and the needs."},
+   {"t":"learn","h":"Could live, does live","pts":[["Fundamental niche","all that its body and the resources allow"],["Realized niche","what it really occupies when competitors and predators are there. Usually smaller."]]},
+   {"t":"label","q":"The whole mountain suits our plant. Tap the right part.","art":"mountain","spots":[["Realized niche",50,79],["Kept out by a competitor",50,47]],"why":"The whole mountain is the fundamental niche. The lower slopes are the realized niche."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Greek oîkos, the start of the word ecology, means…","a":"house","alt":["a house","home"],"hint":"You live in one."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Habitat","Where an organism lives"],["Niche","Role and needs of a species"],["Extinction","Gone everywhere"],["Local extirpation","Gone from one place"]]},
+   {"t":"type","q":"Natural selection needs variation, differential reproduction and…","a":"heredity","alt":["inheritance"],"hint":"Parents pass traits on."},
+   {"t":"type","q":"Who saw the environment as the driving force of selection?","a":"Wallace","alt":["Alfred Russel Wallace","Alfred Wallace"],"hint":"He wrote from Ternate."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Ecology asks why organisms are distributed as they are",0],["Extinction and local extirpation mean the same",1],["Genetic drift is a driver of evolution",0],["Natural selection needs heredity",0],["Habitat is the role of a species",1],["Darwin saw the environment as the driving force",1]],"why":"Extirpation is local. Habitat is the place. Wallace, not Darwin, stressed the environment."},
+   {"t":"type","q":"The niche a species really occupies next to its competitors is the … niche.","a":"realized","alt":["realised","realized niche","realised niche"]},
+   {"t":"lie","q":"Find the false statement about the niche.","true":["The fundamental niche is set by the body and by resources","Competitors and predators shape the realized niche"],"lie":"The realized niche is usually larger than the fundamental niche","why":"The realized niche is usually smaller, because competitors and predators take part of it away."}
+  ]}
+ ]
+}

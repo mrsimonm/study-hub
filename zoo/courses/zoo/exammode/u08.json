@@ -1,0 +1,690 @@
+{
+ "id": "u08",
+ "title": "Worms that live in others",
+ "big": "Flatworms and roundworms. Learn who lives where, and how it gets there.",
+ "words": {
+  "platyhelminthes": "The Latin name of a phylum.",
+  "annelida": "The Latin name of a phylum.",
+  "nematoda": "The Latin name of a phylum.",
+  "syndermata": "The Latin name of a phylum.",
+  "turbellaria": "A class of flatworms.",
+  "trematoda": "A class of flatworms.",
+  "monogenea": "A class of flatworms.",
+  "cestoda": "A class of flatworms.",
+  "neodermata": "A big group of flatworms.",
+  "enterobius": "A genus of roundworms.",
+  "ascaris": "A genus of roundworms.",
+  "trichinella": "A genus of roundworms.",
+  "wuchereria": "A genus of roundworms.",
+  "fasciola": "A genus of parasites.",
+  "schistosoma": "A genus of parasites.",
+  "dicrocoelium": "A genus of parasites.",
+  "taenia": "A tapeworm of humans.",
+  "taenia saginata": "A tapeworm of humans.",
+  "taenia solium": "A tapeworm of humans.",
+  "phylum": "One of the biggest groups of animals.",
+  "cuticle": "A tough outer layer made by the skin.",
+  "shed": "To throw off an old outer layer.",
+  "sheds": "To throw off an old outer layer.",
+  "rear": "The back end.",
+  "worm": "An animal with a long, soft body.",
+  "flatworms": "Worms with a flattened body.",
+  "flatworm": "Worms with a flattened body.",
+  "roundworm": "A worm with a round body and no rings.",
+  "snail": "A soft animal that creeps on one foot.",
+  "mosquito": "A thin insect that can suck blood.",
+  "cattle": "Cows and bulls.",
+  "sheep": "A farm animal kept for wool and meat.",
+  "pigs": "Farm animals kept for meat.",
+  "asexual": "Without male and female cells.",
+  "sexual": "With male and female cells.",
+  "bristles": "Short, stiff hairs.",
+  "suckers": "Round parts that hold on by suction.",
+  "sucker": "Round parts that hold on by suction.",
+  "hermaphrodites": "Animals that are male and female in one.",
+  "female": "The animal that lays the eggs.",
+  "eggs": "The first stage in the life of most animals.",
+  "gills": "Organs of many water animals.",
+  "parasite": "An animal that lives on or in another animal and harms it.",
+  "host": "An animal that a parasite lives on or in.",
+  "definitive host": "One of the two kinds of host of a parasite.",
+  "intermediate host": "One of the two kinds of host of a parasite.",
+  "geohelminth": "One of the two kinds of parasitic worms.",
+  "biohelminth": "One of the two kinds of parasitic worms.",
+  "larva": "A young animal that looks different from the adult.",
+  "larvae": "A young animal that looks different from the adult.",
+  "multiply": "To become more and more.",
+  "cilia": "Tiny moving hairs.",
+  "glide": "To move smoothly.",
+  "eyespots": "Very simple eyes.",
+  "tegument": "A kind of outer skin.",
+  "opisthaptor": "A holding organ of some parasites.",
+  "hooks": "Curved, pointed parts.",
+  "scolex": "A part of a tapeworm.",
+  "proglottid": "A part of a tapeworm.",
+  "tapeworm": "A long parasite of the gut.",
+  "fluke": "A small parasite with a flat body.",
+  "rotifers": "Microscopic animals that live in water.",
+  "cysticercosis": "A disease caused by a parasite.",
+  "undercooked": "Not cooked long enough.",
+  "beef": "Meat of cows.",
+  "pork": "Meat of pigs.",
+  "meat": "Muscle of animals, eaten as food.",
+  "swallowing": "Taking in through the mouth.",
+  "itching": "A feeling that makes you scratch.",
+  "lungs": "Organs for breathing air.",
+  "muscle": "The part of a body that pulls and moves it.",
+  "lengthwise": "From one end to the other.",
+  "pressed": "Pushed flat.",
+  "ribbon": "A long, thin band.",
+  "leaf": "A flat green part of a plant.",
+  "grass": "Low green plants that animals graze.",
+  "crown": "A ring on top of the head.",
+  "segmented": "Made of repeated pieces.",
+  "person": "A human.",
+  "story": "What happens, from start to end."
+ },
+ "art": {
+  "tape": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M90 84 L100 90 L100 110 L90 116 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='62' cy='100' rx='34' ry='42' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='64' cy='76' rx='11' ry='10' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='64' cy='124' rx='11' ry='10' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M37 80.8 L21 68.8 l5 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M34 90.4 L17 84.4 l5 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M31 100 L13 100 l5 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M34 109.6 L17 115.6 l5 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M37 119.2 L21 131.2 l5 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><rect x='100' y='88' width='14' height='24' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='114' y='83' width='16' height='34' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='130' y='78' width='18' height='44' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='148' y='73' width='22' height='54' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='170' y='68' width='26' height='64' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='196' y='63' width='30' height='74' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='226' y='58' width='36' height='84' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><rect x='262' y='53' width='40' height='94' rx='4' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Four kinds of flatworms",
+   "src": "Lecture 3, pages 6-19, 39 and 64",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The flatworm body",
+     "b": "A flatworm (phylum <b>Platyhelminthes</b>) is soft and pressed flat from top to bottom. It has no body cavity. If it has a gut, the gut has only one opening. Most flatworms are hermaphrodites."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Flatworms have no body cavity",
+      "Most flatworms are hermaphrodites"
+     ],
+     "lie": "The gut of a flatworm has two openings",
+     "why": "The gut has only one opening. Food goes in and waste goes out the same way."
+    },
+    {
+     "t": "learn",
+     "h": "Free or parasite?",
+     "pts": [
+      [
+       "Turbellaria",
+       "Live freely. Glide on tiny hairs (cilia). Eyespots on the head."
+      ],
+      [
+       "Neodermata",
+       "Parasites. Adults lose the cilia and get a new skin, the tegument."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Turbellaria or Neodermata?",
+     "bins": [
+      "Turbellaria",
+      "Neodermata"
+     ],
+     "items": [
+      [
+       "Adults glide on cilia",
+       0
+      ],
+      [
+       "Live on or in a host",
+       1
+      ],
+      [
+       "Skin called tegument",
+       1
+      ],
+      [
+       "Live freely",
+       0
+      ],
+      [
+       "Eyespots on the head",
+       0
+      ]
+     ],
+     "why": "Neodermata means new skin."
+    },
+    {
+     "t": "learn",
+     "h": "Three classes of parasites",
+     "pts": [
+      [
+       "Trematoda",
+       "Flukes. Leaf shape, 2 suckers. Inside the host."
+      ],
+      [
+       "Monogenea",
+       "Hooks and suckers at the rear end. On the skin and gills of fish."
+      ],
+      [
+       "Cestoda",
+       "Tapeworms. Long ribbon of segments, no gut. In the intestine."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which class of parasites?",
+     "bins": [
+      "Trematoda",
+      "Monogenea",
+      "Cestoda"
+     ],
+     "items": [
+      [
+       "Leaf shape with two suckers",
+       0
+      ],
+      [
+       "Long ribbon of segments",
+       2
+      ],
+      [
+       "Sits on fish gills",
+       1
+      ],
+      [
+       "Has no gut",
+       2
+      ],
+      [
+       "Hooks at the rear end",
+       1
+      ],
+      [
+       "Fluke",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Tapeworms",
+   "src": "Lecture 3, pages 14 and 20-31",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two kinds of hosts",
+     "b": "A parasite may need more than one animal.",
+     "pts": [
+      [
+       "Definitive host",
+       "The adult parasite reproduces sexually here."
+      ],
+      [
+       "Intermediate host",
+       "A young stage lives here. It may multiply, but only asexually."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which kind of host is it?",
+     "bins": [
+      "Definitive host",
+      "Intermediate host"
+     ],
+     "items": [
+      [
+       "The adult parasite lives here",
+       0
+      ],
+      [
+       "A young stage lives here",
+       1
+      ],
+      [
+       "Sexual reproduction",
+       0
+      ],
+      [
+       "Asexual reproduction",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The tapeworm body",
+     "b": "The head is the <b>scolex</b>. It holds on with <b>suckers</b> and often with <b>hooks</b> at the front. Behind it comes a chain of segments, the <b>proglottids</b>. The oldest ones are full of eggs. Food enters through the skin."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the tapeworm.",
+     "art": "tape",
+     "spots": [
+      [
+       "Hooks",
+       6.3,
+       50
+      ],
+      [
+       "Sucker",
+       20,
+       62
+      ],
+      [
+       "Proglottid",
+       76.3,
+       50
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Beef or pork?",
+     "b": "Humans are the definitive host of both.",
+     "pts": [
+      [
+       "Taenia saginata",
+       "Beef tapeworm. Young stage in cattle. Suckers, but no hooks."
+      ],
+      [
+       "Taenia solium",
+       "Pork tapeworm. Young stage in pigs. Suckers and two rows of hooks."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which tapeworm is it?",
+     "bins": [
+      "Taenia saginata",
+      "Taenia solium"
+     ],
+     "items": [
+      [
+       "Young stage in pigs",
+       1
+      ],
+      [
+       "No hooks",
+       0
+      ],
+      [
+       "Undercooked beef",
+       0
+      ],
+      [
+       "Two rows of hooks",
+       1
+      ],
+      [
+       "Young stage in cattle",
+       0
+      ],
+      [
+       "Undercooked pork",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The dangerous mistake",
+     "b": "If a person swallows the <b>eggs</b> of Taenia solium, larvae travel in the blood to muscles or the brain and form cysts there. This is <b>cysticercosis</b>. It comes from poor hygiene, not from eating pork."
+    },
+    {
+     "t": "pick",
+     "q": "How does a person get cysticercosis?",
+     "a": "By swallowing the eggs",
+     "w": [
+      "By eating undercooked pork",
+      "By eating undercooked beef",
+      "By a mosquito bite"
+     ],
+     "why": "Undercooked pork gives you the adult tapeworm. The eggs give you cysticercosis."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Flukes and their travels",
+   "src": "Lecture 3, pages 40-54 and 64; recordings of Lecture 2",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The liver fluke",
+     "b": "Adult <b>Fasciola hepatica</b> live in the liver of sheep and cattle. Their eggs leave the animal. A larva enters a <b>water snail</b> and multiplies. New larvae settle on grass, and the next sheep eats them."
+    },
+    {
+     "t": "order",
+     "q": "Build the life cycle. Start with the eggs.",
+     "items": [
+      "Eggs leave the sheep",
+      "A larva enters a water snail",
+      "Larvae multiply in the snail",
+      "New larvae settle on grass",
+      "Another sheep eats the grass"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The fluke that steers an ant",
+     "b": "<b>Dicrocoelium dendriticum</b> needs three animals: first a land snail, then an <b>ant</b>, then a sheep or cow. The infected ant climbs a blade of grass, where it is easily eaten."
+    },
+    {
+     "t": "fill",
+     "q": "Dicrocoelium starts in a land {snail}, moves on to the {ant} and becomes adult in the {sheep}.",
+     "extra": [
+      "fish",
+      "mosquito"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Schistosoma",
+     "b": "<b>Schistosoma</b> has separate sexes. The female lives in a groove of the male. Larvae leave a water snail and enter a person <b>through the skin</b>. The body's reaction to the eggs causes the disease."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Schistosoma has separate males and females",
+      "Its larvae enter through the skin"
+     ],
+     "lie": "People catch Schistosoma by eating raw fish",
+     "why": "The larvae come out of water snails and go through the skin."
+    },
+    {
+     "t": "learn",
+     "h": "One host is enough",
+     "b": "<b>Monogenea</b> are different. They have <b>no intermediate host</b>. They hold on to the outside of fish with a rear organ, the <b>opisthaptor</b>. Flukes (Trematoda) need a snail."
+    },
+    {
+     "t": "sort",
+     "q": "Trematoda or Monogenea?",
+     "bins": [
+      "Trematoda",
+      "Monogenea"
+     ],
+     "items": [
+      [
+       "Needs a snail",
+       0
+      ],
+      [
+       "Only one host",
+       1
+      ],
+      [
+       "Has an opisthaptor",
+       1
+      ],
+      [
+       "Lives inside the host",
+       0
+      ],
+      [
+       "Lives on the outside",
+       1
+      ],
+      [
+       "Schistosoma",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Roundworms",
+   "src": "Lecture 3, pages 67-79; recordings of Lecture 3; Field Eye notes (Syndermata)",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The roundworm body",
+     "b": "A roundworm (phylum <b>Nematoda</b>) is round when you cut it across, smooth and not segmented. It sheds its thick cuticle. It has only <b>lengthwise muscles</b>, so it bends from side to side but cannot stretch."
+    },
+    {
+     "t": "sort",
+     "q": "Which phylum of worms?",
+     "bins": [
+      "Nematoda",
+      "Annelida",
+      "Platyhelminthes"
+     ],
+     "items": [
+      [
+       "Round and not segmented",
+       0
+      ],
+      [
+       "Round with many segments",
+       1
+      ],
+      [
+       "Pressed flat",
+       2
+      ],
+      [
+       "Only lengthwise muscles",
+       0
+      ],
+      [
+       "Has bristles",
+       1
+      ],
+      [
+       "Sheds its cuticle",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three roundworms in humans",
+     "pts": [
+      [
+       "Enterobius",
+       "Pinworm in the colon. Lays eggs around the anus, which itches."
+      ],
+      [
+       "Ascaris",
+       "10 to 30 cm long, in the small intestine. Larvae pass through the lungs."
+      ],
+      [
+       "Trichinella",
+       "Larvae sit in muscle. Caught from undercooked meat."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the roundworm and its story.",
+     "pairs": [
+      [
+       "Enterobius",
+       "Itching around the anus"
+      ],
+      [
+       "Ascaris",
+       "Larvae pass through the lungs"
+      ],
+      [
+       "Trichinella",
+       "Larvae sit in muscle"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One host or two?",
+     "pts": [
+      [
+       "Geohelminth",
+       "Only one host. Enterobius, Ascaris."
+      ],
+      [
+       "Biohelminth",
+       "Larvae need another host. Trichinella. Also Wuchereria, which mosquitoes spread and which makes the legs swell."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Geohelminth or biohelminth?",
+     "bins": [
+      "Geohelminth",
+      "Biohelminth"
+     ],
+     "items": [
+      [
+       "Ascaris",
+       0
+      ],
+      [
+       "Wuchereria",
+       1
+      ],
+      [
+       "Enterobius",
+       0
+      ],
+      [
+       "Trichinella",
+       1
+      ],
+      [
+       "Spread by mosquitoes",
+       1
+      ],
+      [
+       "Only one host",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A small phylum on the test list",
+     "b": "<b>Syndermata</b> hold two very different animals. <b>Rotifers</b> are microscopic, with a crown of cilia on the head. <b>Thorny-headed worms</b> live in the gut and hold on with a hooked snout."
+    },
+    {
+     "t": "fill",
+     "q": "Rotifers belong to the phylum {Syndermata}. On the head they have a crown of {cilia}.",
+     "extra": [
+      "Nematoda",
+      "hooks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Type the class of tapeworms.",
+     "a": "Cestoda"
+    },
+    {
+     "t": "sort",
+     "q": "Which class of flatworms?",
+     "bins": [
+      "Turbellaria",
+      "Trematoda",
+      "Monogenea"
+     ],
+     "items": [
+      [
+       "Live freely",
+       0
+      ],
+      [
+       "Two suckers and a leaf shape",
+       1
+      ],
+      [
+       "On the gills of fish",
+       2
+      ],
+      [
+       "Fasciola",
+       1
+      ],
+      [
+       "Has an opisthaptor",
+       2
+      ],
+      [
+       "Adults glide on cilia",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the head of a tapeworm called?",
+     "a": "scolex"
+    },
+    {
+     "t": "match",
+     "q": "Match the parasite and how it gets in.",
+     "pairs": [
+      [
+       "Schistosoma",
+       "Through the skin, in water"
+      ],
+      [
+       "Trichinella",
+       "In undercooked meat"
+      ],
+      [
+       "Wuchereria",
+       "With a mosquito bite"
+      ],
+      [
+       "Dicrocoelium",
+       "With an ant on the grass"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the phylum of roundworms.",
+     "a": "Nematoda"
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Taenia solium has hooks",
+      "Sexual reproduction happens in the definitive host"
+     ],
+     "lie": "The young stage of Taenia saginata lives in pigs",
+     "why": "It lives in cattle. Pigs carry Taenia solium."
+    },
+    {
+     "t": "type",
+     "q": "Type the class of flukes.",
+     "a": "Trematoda"
+    },
+    {
+     "t": "pick",
+     "q": "In which animal do the larvae of Fasciola multiply?",
+     "a": "Water snail",
+     "w": [
+      "Ant",
+      "Fish",
+      "Mosquito"
+     ]
+    }
+   ]
+  }
+ ]
+}

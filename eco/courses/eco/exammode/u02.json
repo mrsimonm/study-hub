@@ -1,0 +1,38 @@
+{
+ "id": "u02",
+ "title": "Big, small, dark, pale",
+ "big": "Climate and islands shape how big animals are and how they look.",
+ "words": {
+  "compares": "Looks at how things are alike or different.",
+  "deer": "A plant-eating animal with long legs; males often have antlers.",
+  "hook": "Here: a trick that helps you remember.",
+  "paler": "Lighter in colour."
+ },
+ "art": {
+  "foxes": "<svg viewBox='0 0 320 200'><path d='M53 108 L30 20 L80 90 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><path d='M117 108 L140 20 L90 90 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><circle cx='85' cy='125' r='38' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><circle cx='70' cy='112' r='3.5' fill='var(--ink)'/><circle cx='100' cy='112' r='3.5' fill='var(--ink)'/><path d='M79 146 h12 l-6 8 Z' fill='var(--ink)'/><path d='M206 106 L202 80 L226 92 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><path d='M264 106 L268 80 L244 92 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><circle cx='235' cy='125' r='38' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><circle cx='220' cy='112' r='3.5' fill='var(--ink)'/><circle cx='250' cy='112' r='3.5' fill='var(--ink)'/><path d='M229 146 h12 l-6 8 Z' fill='var(--ink)'/><path d='M160 15 V185' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 5'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Three climate rules","src":"Lecture 2; glossary 6i", "items": [
+   {"t":"learn","h":"Body and climate","b":"Humid means damp air.","pts":[["Bergmann's rule","colder climate, larger body"],["Allen's rule","colder region, shorter ears and legs"],["Gloger's rule","warm and humid area, darker colour"]]},
+   {"t":"match","q":"What is each rule about?","pairs":[["Bergmann's rule","Body size"],["Allen's rule","Length of ears and legs"],["Gloger's rule","Colour"]],"why":"Hook: Bergmann is Big, Allen is Appendages (ears and legs), Gloger is Glow."},
+   {"t":"label","q":"Think of Allen's rule. Where does each fox most likely live?","art":"foxes","spots":[["In a hot region",26.5,91],["In a cold region",73.5,91]],"why":"Ears and legs are shorter in cold regions."},
+   {"t":"sort","q":"Is the rule stated correctly?","bins":["Correct","Wrong"],"items":[["Bergmann: larger bodies in colder climates",0],["Allen: larger bodies in colder climates",1],["Gloger: darker colour in warm, humid areas",0],["Allen: shorter ears and legs in cold regions",0],["Gloger: paler colour in warm, humid areas",1],["Bergmann: darker colour in cold climates",1]]}
+  ]},
+  {"id":"l2","title":"Giants and dwarfs on islands","src":"Lectures 2 and 3; glossary 6i to 6l", "items": [
+   {"t":"learn","h":"The island rule","b":"Compare island animals with their relatives on the mainland. This pattern is also called <b>Foster's rule</b>. Insular means on islands.","pts":[["Small species","get bigger: insular gigantism"],["Large species","get smaller: insular dwarfism"]]},
+   {"t":"sort","q":"What does the island rule predict on an island?","bins":["Gets bigger","Gets smaller"],"items":[["A species as small as a mouse",0],["A species as large as an elephant",1],["Insular dwarfism",1],["Insular gigantism",0],["A large deer",1]]},
+   {"t":"learn","h":"Why does it happen?","pts":[["Small animals","less predation (being hunted) and less competition, so there is room to grow"],["Large animals","resources such as food are limited and predation is relaxed, so a small body is enough"]]},
+   {"t":"fill","q":"Small animals may grow because there is less predation and less {competition}. Large animals shrink because {resources} are limited.","extra":["rainfall","relatives"]},
+   {"t":"learn","h":"Is the rule true?","b":"A <b>meta-analysis</b> uses statistics to combine many separate studies. For the island rule the answer is: it generally holds, but it depends on the context and on the group of species, and the methods matter."},
+   {"t":"lie","q":"Find the false statement.","true":["A meta-analysis combines many separate studies","The island rule generally holds","The result depends on the group of species"],"lie":"A meta-analysis is one very large experiment","why":"A meta-analysis does no new experiment. It combines the results of many studies."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Which rule says: shorter ears and legs in cold regions?","a":"Allen's rule","alt":["Allen","Allens rule","Allens"],"hint":"Think of appendages."},
+   {"t":"fill","q":"The island rule is also called {Foster's} rule. It compares island animals with relatives on the {mainland}.","extra":["Allen's","coast"]},
+   {"t":"type","q":"Large species evolve smaller bodies on islands. This is insular…","a":"dwarfism","alt":["insular dwarfism"],"hint":"The opposite of gigantism."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Small species tend to get bigger on islands",0],["All island species become dwarfs",1],["Relaxed predation is linked to insular dwarfism",0],["Bergmann: larger bodies in colder climates",0],["Gloger: paler colour in warm, humid areas",1],["The island rule holds in every single case",1]],"why":"The island rule generally holds, but it depends on context and group."},
+   {"t":"match","q":"Match the pattern with its name.","pairs":[["Larger body in the cold","Bergmann's rule"],["Darker in warm, humid areas","Gloger's rule"],["Small becomes big on islands","Insular gigantism"],["Big becomes small on islands","Insular dwarfism"]]},
+   {"t":"type","q":"A study that uses statistics to combine many separate studies is a…","a":"meta-analysis","alt":["meta analysis","metaanalysis","a meta-analysis"]}
+  ]}
+ ]
+}

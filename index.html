@@ -21,7 +21,7 @@
     if (!q.get("pick")) {
       var last = localStorage.getItem("studyHub.last");
       /* HUB:BEGIN */
-      var valid = ["bio", "eco", "geo"];
+      var valid = ["bio", "eco", "geo", "zoo"];
       /* HUB:END */
       if (valid.indexOf(last) !== -1) {
         location.replace("./" + last + "/");
@@ -37,7 +37,7 @@
 :root{
   --bg:#F2F4F5; --card:#FFFFFF; --soft:#E7ECEE; --ink:#16212A; --mute:#566673; --line:#D6DEE2;
   --acc:#2F5D73; --acc-ink:#FFFFFF; --acc-soft:#E0ECF2;
-  --ok:#1A7F4B; --c1:#3550A0; --c4:#86650F;
+  --ok:#1A7F4B; --c1:#3550A0; --c2:#8E3B8A; --c4:#86650F;
   --font-d:"Fraunces", Georgia, serif; --font-b:"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; --font-m:"JetBrains Mono", ui-monospace, Menlo, monospace;
   color-scheme:light;
   --k-wall1:#FBEBD6;--k-wall2:#F2D9BC;--k-floor:#D9A876;--k-floor2:#C6935F;--k-base:#B57E4F;--k-sky1:#9ED8F5;--k-sky2:#DDF3FF;--k-sun:#FFCF5C;--k-cloud:#FFFFFF;--k-frame:#FFF8EE;
@@ -49,7 +49,7 @@
 @media (prefers-color-scheme: dark){:root{
   --bg:#10161A; --card:#192228; --soft:#222D34; --ink:#E7EEF2; --mute:#A0B1BC; --line:#2E3C45;
   --acc:#8CC4DC; --acc-ink:#0D161B; --acc-soft:#1A3240;
-  --ok:#5FD39A; --c1:#8FA8E8; --c4:#E2C062;
+  --ok:#5FD39A; --c1:#8FA8E8; --c2:#E39BDD; --c4:#E2C062;
   color-scheme:dark;
   --k-wall1:#2F3350;--k-wall2:#262941;--k-floor:#5E4838;--k-floor2:#4E3B2E;--k-base:#3F3026;--k-sky1:#1B2650;--k-sky2:#3A4C86;--k-sun:#F6EBB8;--k-cloud:#7D8BB5;--k-frame:#B9B5C9;
   --k-wall3:#1F2236;--k-curtain:#3B7C73;--k-curtain2:#2C6159;--k-hill:#2E5443;--k-hill2:#223F33;--k-star:#FFF4C2;--k-dust:transparent;
@@ -258,6 +258,12 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
       <span class="ts">Step-by-step lessons, rock &amp; mineral drills, lecture slides panel, weekly mock tests and final exam practice.</span>
       <span class="st"><span class="meta">Weekly tests · Lecture slides panel</span></span>
     </a>
+    <a class="tile" data-hub-card="zoo" href="./zoo/" style="--tc:var(--c2)">
+      <span class="tn">ZEX109E · Zoology</span>
+      <span class="tt">Zoology Hub</span>
+      <span class="ts">Exam mode from zero: 12 big ideas in tiny steps with an activity after every fact. Vertebrates first, then invertebrates.</span>
+      <span class="st"><span class="meta">12 big ideas · Exam mode</span></span>
+    </a>
     <a class="tile" data-tool="memo" href="./memo/" style="--tc:var(--acc)">
       <span class="tn">Learn lists by heart</span>
       <span class="tt">Memorisation</span>
@@ -267,7 +273,7 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
     <a class="tile" data-tool="rocks" href="./rocks/" style="--tc:var(--acc)">
       <span class="tn">Name rocks from photos</span>
       <span class="tt">Rock ID</span>
-      <span class="ts">The 33 rocks from lectures 3–5: learn what to look for, quiz yourself on photos, or walk the identification key.</span>
+      <span class="ts">The 32 rocks from lectures 3–5: learn what to look for, quiz yourself on photos, or walk the identification key.</span>
       <span class="st"><span class="meta">Geology: igneous, metamorphic and sedimentary rocks</span></span>
     </a>
     <!-- HUB:END -->

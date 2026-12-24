@@ -1,0 +1,39 @@
+{
+ "id": "u09",
+ "title": "A sixth mass extinction?",
+ "big": "Species vanish much faster than normal. Whether it is a mass extinction depends on how you define it.",
+ "words": {
+  "contemporary": "Belonging to the present time.",
+  "destroyed": "Broken so badly that it is gone.",
+  "play": "Here: only a word in the memory line.",
+  "till": "Until.",
+  "vanish": "To disappear."
+ },
+ "lessons": [
+  {"id":"l1","title":"The Big Five","src":"Symposium group 7; glossary 7a, 7c", "items": [
+   {"t":"learn","h":"Mass extinction","b":"In a <b>mass extinction</b> at least <b>75 %</b> of all species are lost in a time that is short for the history of the Earth."},
+   {"t":"fill","q":"In a mass extinction at least {75} % of species are lost in a geologically {short} time.","extra":["25","long"]},
+   {"t":"learn","h":"Five times so far","b":"The <b>Big Five</b>, from old to young:<br>1. End-Ordovician<br>2. Late Devonian<br>3. End-Permian<br>4. End-Triassic<br>5. End-Cretaceous<br>Memory line: Old Dogs Play Till Christmas."},
+   {"t":"order","q":"Put the Big Five in order, the oldest first.","items":["End-Ordovician","Late Devonian","End-Permian","End-Triassic","End-Cretaceous"],"why":"Old Dogs Play Till Christmas."},
+   {"t":"sort","q":"Is it one of the Big Five?","bins":["Belongs","Does not belong"],"items":[["End-Permian",0],["End-Jurassic",1],["Late Devonian",0],["End-Cretaceous",0],["End-Cambrian",1],["End-Triassic",0]]},
+   {"t":"learn","h":"Normal pace and pace today","b":"E/MSY means extinctions per million species-years.","pts":[["Background rate","the natural pace, read from fossils. Ceballos et al. used 2 E/MSY."],["Contemporary rate","the pace today, driven by humans"]]},
+   {"t":"sort","q":"Background or contemporary extinction rate?","bins":["Background","Contemporary"],"items":[["Read from the fossil record",0],["Driven by human activity",1],["About 2 E/MSY",0],["Often much higher",1],["The pace in geologically normal times",0]]}
+  ]},
+  {"id":"l2","title":"The debate","src":"Symposium group 7 (Ceballos et al. 2015, Wiens and Saban 2025); glossary 7b", "items": [
+   {"t":"learn","h":"Two papers, two answers","pts":[["Ceballos et al. 2015","look at the <b>rate</b>: how fast species vanish. Yes, we are entering a mass extinction."],["Wiens and Saban 2025","look at the <b>total loss</b>: it must reach 75 %. We are not there."]]},
+   {"t":"fill","q":"Ceballos et al. look at the {rate} of extinction. Wiens and Saban look at the {total loss}.","extra":["cause","climate"],"why":"Two definitions, so two different answers."},
+   {"t":"learn","h":"For and against","pts":[["For","losses of the last 100 years would normally take 800 years or more"],["Against","total loss is still low, many known extinctions were on islands, and invertebrates (animals without a backbone) are left out"]]},
+   {"t":"sort","q":"For or against a sixth mass extinction?","bins":["For","Against"],"items":[["Species vanish far faster than normal",0],["Many known extinctions were on islands",1],["Total loss is still low",1],["Losses of 100 years would normally take 800 or more",0],["Invertebrates are left out of the data",1]]},
+   {"t":"learn","h":"Extinction debt","b":"<b>Extinction debt</b> means future extinctions that past damage has already caused. There is a time lag of years, decades or even centuries. In that time conservation can still help."},
+   {"t":"order","q":"Build an extinction debt.","items":["Habitat is destroyed","The species lives on for decades, but declines","The last individuals die"],"why":"The gap between damage and extinction is the time lag."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"How many percent of species, at least, are lost in a mass extinction?","a":"75","alt":["75 %","75%","75 percent","seventy-five"],"hint":"Three quarters."},
+   {"t":"order","q":"The Big Five again, the oldest first.","items":["End-Ordovician","Late Devonian","End-Permian","End-Triassic","End-Cretaceous"]},
+   {"t":"type","q":"Future extinctions already caused by past damage are called extinction …","a":"debt","alt":["extinction debt","debts"],"hint":"Like money that must be paid back later."},
+   {"t":"type","q":"Ceballos et al. compare the extinction … of today with the background.","a":"rate","alt":["rates","extinction rate","speed"],"hint":"It says how fast something happens."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Ceballos et al. define a mass extinction by its rate",0],["Wiens and Saban define it by total loss",0],["More than 75 % of species are already lost today",1],["Extinction debt has no time lag",1],["Background rates are read from fossils",0],["The End-Permian is one of the Big Five",0]],"why":"Total loss so far is still very low. The debt can last for centuries."},
+   {"t":"lie","q":"Find the false statement.","true":["The contemporary rate is driven by humans","Conservation can still help during an extinction debt"],"lie":"The background rate is the pace of extinction today","why":"The background rate is the natural pace in normal times, read from fossils."}
+  ]}
+ ]
+}

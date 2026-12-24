@@ -1,0 +1,765 @@
+{
+ "id": "u03",
+ "title": "Leaving the water",
+ "big": "Amphibians moved onto land but still need water for their eggs. Reptiles solved it with dry skin and an egg with a shell.",
+ "words": {
+  "alligator": "A large armoured reptile of rivers and swamps.",
+  "alligators": "Large armoured reptiles of rivers and swamps.",
+  "amnion": "One of the thin skins inside some eggs.",
+  "amniote": "An animal whose embryo grows inside an amnion.",
+  "amphibian": "A member of the class with frogs and salamanders.",
+  "amphibians": "The class with frogs and salamanders.",
+  "amplexus": "A word for how some amphibians mate.",
+  "anura": "One of the three orders of living amphibians.",
+  "caudata": "One of the three orders of living amphibians.",
+  "gymnophiona": "One of the three orders of living amphibians.",
+  "autotomy": "A way of escaping used by some animals.",
+  "beak": "A mouth part that sticks out, as in birds and some insects.",
+  "blink": "To close and open the eyes quickly.",
+  "bony": "With a skeleton of bone.",
+  "breathes": "Takes in air or oxygen.",
+  "caecilian": "An animal of warm countries that mostly lives underground.",
+  "caecilians": "Amphibians of warm countries that mostly live underground.",
+  "carapace": "One of the two shells of a turtle.",
+  "plastron": "One of the two shells of a turtle.",
+  "cartilaginous": "With a skeleton of cartilage, like sharks and rays.",
+  "chicken": "A common farm bird.",
+  "clumps": "Small heaps that stick together.",
+  "crocodilia": "One of the four orders of living reptiles.",
+  "rhynchocephalia": "One of the four orders of living reptiles.",
+  "squamata": "One of the four orders of living reptiles.",
+  "testudines": "One of the four orders of living reptiles.",
+  "devonian": "A period of Earth's history, before the dinosaurs.",
+  "jurassic": "A period of Earth's history, in the age of dinosaurs.",
+  "earthworm": "A soft worm that lives in soil.",
+  "ecdysis": "Something reptiles, insects and some other animals do from time to time.",
+  "ectothermic": "A word for one way of keeping the body warm.",
+  "endothermic": "A word for one way of keeping the body warm.",
+  "endothermy": "One way of keeping the body warm.",
+  "eggs": "Round bodies from which young animals hatch.",
+  "embryo": "A living thing at the very start of its development.",
+  "eyelids": "Skin that can cover the eyes.",
+  "female": "The sex that lays eggs or bears young.",
+  "fertilization": "The joining of egg and sperm.",
+  "fertilize": "To join sperm with an egg.",
+  "fertilized": "Joined with sperm, so that a young animal can grow.",
+  "finned": "Having fins of a certain kind.",
+  "fins": "Flat body parts for swimming.",
+  "fossil": "The remains of a very old living thing in rock.",
+  "frog": "A small jumping animal that lives near water.",
+  "frogs": "Small jumping animals that live near water.",
+  "gharials": "Large river reptiles with a very thin snout.",
+  "gills": "Organs for breathing in water.",
+  "glands": "Body parts that make and release a substance.",
+  "horny": "Made of hard material like fingernails.",
+  "jacobson's organ": "A sense organ in the head of some animals.",
+  "jacobson": "The scientist this organ is named after.",
+  "jawless": "Without jaws, like hagfish and lampreys.",
+  "jumping": "Moving through the air with a push of the legs.",
+  "keratin": "A tough material, also found in hair and fingernails.",
+  "larva": "A young form that looks different from the adult.",
+  "larval": "Belonging to the young form.",
+  "lift": "To move something up.",
+  "lobe": "A rounded, fleshy part.",
+  "lobe-finned": "Having fleshy, rounded fins.",
+  "lung": "An organ for breathing air.",
+  "lungs": "Organs for breathing air.",
+  "metamorphosis": "A word for a change during life.",
+  "moist": "A little wet.",
+  "movable": "Able to move.",
+  "oxygen": "The gas that animals need to breathe.",
+  "paedomorphosis": "A special kind of development in some amphibians.",
+  "poison": "A substance that can make you ill or kill you.",
+  "reptile": "A member of the class with snakes, lizards and turtles.",
+  "reptiles": "The class with snakes, lizards and turtles.",
+  "shedding": "Losing something, such as skin or hair.",
+  "shut": "Closed.",
+  "snakes": "Long animals with a very bendy body.",
+  "snout": "The front part of an animal's head with nose and mouth.",
+  "strings": "Long, thin lines, like threads.",
+  "surrounds": "Is all around something.",
+  "swallows": "Moves food from the mouth down into the body.",
+  "tadpole": "The young form of a frog.",
+  "teeth": "Hard parts used for biting.",
+  "tetrapods": "A large group of vertebrates. It includes amphibians, reptiles, birds and mammals.",
+  "tiktaalik": "An animal known from very old rocks.",
+  "toad": "An animal closely related to frogs, or a type of frog.",
+  "tortoise": "A slow land animal with a hard shell.",
+  "tortoises": "Slow land animals with a hard shell.",
+  "trout": "A fish of cold rivers.",
+  "tuatara": "A rare animal that looks a bit like a lizard.",
+  "turtle": "An animal with a hard shell, often living in water.",
+  "upper": "The one that is higher.",
+  "warty": "Covered with small bumps.",
+  "yolk": "The yellow part of an egg.",
+  "yolk sac": "A bag inside an egg."
+ },
+ "art": {
+  "egg": "<svg viewBox='0 0 320 210'><ellipse cx='160' cy='105' rx='136' ry='94' fill='var(--card)' stroke='var(--ink)' stroke-width='7'/><path d='M96 128 Q160 108 226 128 Q220 182 160 184 Q102 182 96 128 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='3'/><ellipse cx='160' cy='74' rx='70' ry='44' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='4'/><path d='M160 118 L160 100' stroke='var(--trap)' stroke-width='4'/><path d='M132 70 Q134 52 152 54 Q162 58 160 68 Q182 62 196 78 Q200 96 184 98 Q188 86 176 84 Q164 100 148 90 Q134 88 132 70 Z' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='2.5' stroke-linejoin='round'/><circle cx='145' cy='66' r='3.5' fill='var(--ink)'/></svg>",
+  "turtle": "<svg viewBox='0 0 320 180'><path d='M232 118 Q250 84 284 82 Q304 84 306 100 L296 108 Q278 114 262 128 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M291 86 Q312 88 312 106 Q302 108 293 106 Z' fill='var(--ana)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round'/><circle cx='281' cy='93' r='3.5' fill='var(--ink)'/><path d='M82 128 L70 164 L98 164 L108 132 Z M206 130 L212 164 L240 164 L232 126 Z M48 126 L20 138 L52 136 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M44 122 Q60 30 146 28 Q232 30 248 120 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='3' stroke-linejoin='round'/><path d='M96 118 L108 64 L142 48 L180 62 L194 118 M108 64 L78 58 M142 48 L142 30 M180 62 L212 58' fill='none' stroke='var(--mute)' stroke-width='2'/><path d='M46 122 L246 121 Q238 144 212 145 L82 145 Q54 144 46 122 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='3' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "From fins to legs",
+   "src": "Lecture 10, slides 3-8, 11 and 32; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Four legs from four fins",
+     "b": "Land vertebrates are called <b>tetrapods</b>, which means four feet. They came from lobe-finned fish (<b>Sarcopterygii</b>) in the <b>Devonian</b>, almost 400 million years ago."
+    },
+    {
+     "t": "fill",
+     "q": "Tetrapods came from {lobe-finned} fish in the {Devonian}.",
+     "extra": [
+      "ray-finned",
+      "Jurassic"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Tiktaalik, the link",
+     "b": "<b>Tiktaalik</b> is a fossil between fish and tetrapods. Its body still looked like a fish, but it could lift its head. The change from fins to legs happened in the water."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Tiktaalik could lift its head",
+      "Tiktaalik links fish and tetrapods"
+     ],
+     "lie": "Legs first appeared on dry land",
+     "why": "The change from fins to legs happened in shallow water."
+    },
+    {
+     "t": "learn",
+     "h": "Who came first?",
+     "b": "Vertebrate groups split off one after the other: jawless fish, cartilaginous fish, bony fish, amphibians, reptiles, and much later birds."
+    },
+    {
+     "t": "order",
+     "q": "Put the groups in order, oldest first.",
+     "items": [
+      "Jawless fish",
+      "Cartilaginous fish",
+      "Bony fish",
+      "Amphibians",
+      "Reptiles",
+      "Birds"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Heat from outside",
+     "b": "Amphibians and reptiles are <b>ectothermic</b>: their body heat comes from outside, for example from the sun. Birds and mammals are <b>endothermic</b>: they make their own heat."
+    },
+    {
+     "t": "sort",
+     "q": "Where does the body heat come from?",
+     "bins": [
+      "Ectothermic",
+      "Endothermic"
+     ],
+     "items": [
+      [
+       "Frog",
+       0
+      ],
+      [
+       "Horse",
+       1
+      ],
+      [
+       "Snake",
+       0
+      ],
+      [
+       "Owl",
+       1
+      ],
+      [
+       "Turtle",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "A skin that breathes",
+   "src": "Lecture 10, slides 11-12; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Amphibian skin",
+     "b": "Amphibian skin is thin and moist and full of glands. It takes in oxygen, so amphibians <b>breathe through the skin</b>. Many also have poison glands."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Amphibians take in oxygen through the skin",
+      "Many amphibians have poison glands"
+     ],
+     "lie": "Amphibians have dry skin without glands",
+     "why": "The skin is moist and full of glands. Dry skin is typical for reptiles."
+    },
+    {
+     "t": "learn",
+     "h": "Two lives",
+     "b": "The soft eggs have no shell and need water or a moist place. A <b>larva</b> with gills hatches. Its body is rebuilt (<b>metamorphosis</b>). Most adults breathe with lungs and skin."
+    },
+    {
+     "t": "order",
+     "q": "Put the life of a frog in order.",
+     "items": [
+      "Soft egg in the water",
+      "Tadpole breathes with gills",
+      "Legs grow and the tail shrinks",
+      "Adult breathes with lungs and skin"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Forever young",
+     "b": "Some salamanders stay in the water and keep larval features such as outer gills, but they can still breed. This is <b>paedomorphosis</b>. A Mexican salamander called Ambystoma does it."
+    },
+    {
+     "t": "pick",
+     "q": "A salamander breeds in the water but still has its larval gills. What is this called?",
+     "a": "Paedomorphosis",
+     "w": [
+      "Metamorphosis",
+      "Fertilization",
+      "Endothermy"
+     ],
+     "why": "In metamorphosis the larval gills disappear."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Frogs, salamanders, caecilians",
+   "src": "Lecture 10, slides 10-28; Seminar Amphibians and reptiles, slide 4",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three orders of amphibians",
+     "pts": [
+      [
+       "Frogs (Anura)",
+       "no tail, long back legs for jumping"
+      ],
+      [
+       "Salamanders (Caudata)",
+       "keep the tail; can grow back lost body parts"
+      ],
+      [
+       "Caecilians (Gymnophiona)",
+       "no legs, tiny eyes, look like earthworms"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which order is it?",
+     "bins": [
+      "Anura",
+      "Caudata",
+      "Gymnophiona"
+     ],
+     "items": [
+      [
+       "Adults have no tail",
+       0
+      ],
+      [
+       "No legs at all",
+       2
+      ],
+      [
+       "Adults keep the tail",
+       1
+      ],
+      [
+       "Long back legs for jumping",
+       0
+      ],
+      [
+       "Looks like an earthworm",
+       2
+      ],
+      [
+       "Grows back a piece of leg",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Inside or outside?",
+     "b": "In most frogs the eggs are fertilized <b>outside</b> the body. The male holds the female from behind: <b>amplexus</b>. In most salamanders and in caecilians it happens <b>inside</b>."
+    },
+    {
+     "t": "fill",
+     "q": "Frogs mate in {amplexus} and their eggs are fertilized {outside} the body. In most salamanders it happens {inside}.",
+     "extra": [
+      "metamorphosis",
+      "under the skin"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Frog or toad?",
+     "b": "All toads are frogs, but not all frogs are toads.",
+     "pts": [
+      [
+       "Typical frog",
+       "smooth skin, long legs, eggs in clumps"
+      ],
+      [
+       "Typical toad",
+       "dry warty skin, short legs, eggs in long strings"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Typical frog or typical toad?",
+     "bins": [
+      "Frog",
+      "Toad"
+     ],
+     "items": [
+      [
+       "Smooth, wet skin",
+       0
+      ],
+      [
+       "Dry, warty skin",
+       1
+      ],
+      [
+       "Eggs in long strings",
+       1
+      ],
+      [
+       "Eggs in clumps",
+       0
+      ],
+      [
+       "Long legs for big jumps",
+       0
+      ],
+      [
+       "Short legs, walks more",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "The egg that changed everything",
+   "src": "Lecture 10, slides 5 and 30-48; Mammals, slide 31",
+   "items": [
+    {
+     "t": "learn",
+     "h": "A private pond",
+     "b": "The <b>amniotic egg</b> can be laid on land. A shell protects it. Inside, the <b>amnion</b> is a bag of fluid around the embryo, and the <b>yolk sac</b> is its food store."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the egg.",
+     "art": "egg",
+     "spots": [
+      [
+       "Shell",
+       8.1,
+       56.2
+      ],
+      [
+       "Amnion",
+       30.6,
+       28.6
+      ],
+      [
+       "Embryo",
+       52.5,
+       37.1
+      ],
+      [
+       "Yolk sac",
+       50,
+       72.4
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Who has it?",
+     "b": "Reptiles, birds and mammals are <b>amniotes</b>: their embryos grow inside an amnion. Fish and amphibians do not have it."
+    },
+    {
+     "t": "sort",
+     "q": "Amniote or not?",
+     "bins": [
+      "Amniote",
+      "Not an amniote"
+     ],
+     "items": [
+      [
+       "Snake",
+       0
+      ],
+      [
+       "Frog",
+       1
+      ],
+      [
+       "Chicken",
+       0
+      ],
+      [
+       "Trout",
+       1
+      ],
+      [
+       "Mouse",
+       0
+      ],
+      [
+       "Salamander",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Reptile skin",
+     "b": "Reptile skin is dry and has no glands. Scales made of <b>keratin</b> keep the water in. All reptiles breathe with lungs."
+    },
+    {
+     "t": "sort",
+     "q": "Amphibian or reptile?",
+     "bins": [
+      "Amphibian",
+      "Reptile"
+     ],
+     "items": [
+      [
+       "Moist skin with glands",
+       0
+      ],
+      [
+       "Keratin scales",
+       1
+      ],
+      [
+       "Larva with gills",
+       0
+      ],
+      [
+       "Egg with a shell",
+       1
+      ],
+      [
+       "Dry skin",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Four orders of reptiles",
+     "b": "The fourth order is <b>Crocodilia</b>.",
+     "pts": [
+      [
+       "Rhynchocephalia",
+       "the tuatara, only in New Zealand"
+      ],
+      [
+       "Squamata",
+       "lizards, snakes and worm lizards"
+      ],
+      [
+       "Testudines",
+       "turtles and tortoises"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the order with its animals.",
+     "pairs": [
+      [
+       "Rhynchocephalia",
+       "Tuatara"
+      ],
+      [
+       "Squamata",
+       "Lizards and snakes"
+      ],
+      [
+       "Testudines",
+       "Turtles and tortoises"
+      ],
+      [
+       "Crocodilia",
+       "Alligators and gharials"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Snakes, lizards, shells and snouts",
+   "src": "Lecture 10, slides 36-58; Seminar Amphibians and reptiles, slides 13-21; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Snake or lizard?",
+     "pts": [
+      [
+       "Snakes",
+       "no movable eyelids, left lung tiny or missing, swallow prey whole"
+      ],
+      [
+       "Most lizards",
+       "movable eyelids; many can drop the tail to escape (<b>autotomy</b>)"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Snake or typical lizard?",
+     "bins": [
+      "Snake",
+      "Lizard"
+     ],
+     "items": [
+      [
+       "Movable eyelids",
+       1
+      ],
+      [
+       "Swallows prey whole",
+       0
+      ],
+      [
+       "Drops the tail to escape",
+       1
+      ],
+      [
+       "Left lung tiny or missing",
+       0
+      ],
+      [
+       "Cannot blink",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Tasting the air",
+     "b": "Snakes and lizards flick the tongue in and out. It carries smells to <b>Jacobson's organ</b> in the roof of the mouth. They also shed their old skin: this is <b>ecdysis</b>."
+    },
+    {
+     "t": "fill",
+     "q": "The tongue of a snake brings smells to {Jacobson's organ}. Shedding the old skin is called {ecdysis}.",
+     "extra": [
+      "autotomy",
+      "the left lung"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The turtle box",
+     "b": "The upper shell is the <b>carapace</b>, the lower shell is the <b>plastron</b>. Turtles have a horny beak and no teeth. All of them lay their eggs on land."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the turtle.",
+     "art": "turtle",
+     "spots": [
+      [
+       "Carapace",
+       45.3,
+       45.6
+      ],
+      [
+       "Plastron",
+       45.6,
+       74.4
+      ],
+      [
+       "Horny beak",
+       94.7,
+       54.4
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two snouts",
+     "pts": [
+      [
+       "Crocodile",
+       "V-shaped snout; teeth show when the mouth is shut"
+      ],
+      [
+       "Alligator",
+       "U-shaped snout; lower teeth are hidden when the mouth is shut"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Crocodile or alligator?",
+     "bins": [
+      "Crocodile",
+      "Alligator"
+     ],
+     "items": [
+      [
+       "V-shaped snout",
+       0
+      ],
+      [
+       "U-shaped snout",
+       1
+      ],
+      [
+       "Teeth show when the mouth is shut",
+       0
+      ],
+      [
+       "Lower teeth are hidden",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Which fossil links fish and tetrapods?",
+     "a": "Tiktaalik",
+     "alt": [
+      "tictaalik",
+      "tiktalik"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Sort the animals.",
+     "bins": [
+      "Amphibians",
+      "Squamata",
+      "Other reptiles"
+     ],
+     "items": [
+      [
+       "Caecilian",
+       0
+      ],
+      [
+       "Snake",
+       1
+      ],
+      [
+       "Tuatara",
+       2
+      ],
+      [
+       "Toad",
+       0
+      ],
+      [
+       "Lizard",
+       1
+      ],
+      [
+       "Tortoise",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What is the big change from larva to adult called?",
+     "a": "metamorphosis"
+    },
+    {
+     "t": "fill",
+     "q": "The upper shell of a turtle is the {carapace}, the lower shell is the {plastron}.",
+     "extra": [
+      "amnion",
+      "keratin"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which bag of fluid surrounds the embryo of reptiles, birds and mammals?",
+     "a": "amnion",
+     "alt": [
+      "the amnion"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Most frogs fertilize their eggs outside the body",
+      "Caecilians have no legs"
+     ],
+     "lie": "Reptiles take in oxygen through moist skin",
+     "why": "That is amphibians. Reptiles have dry skin and breathe with lungs."
+    },
+    {
+     "t": "match",
+     "q": "Match the word with its meaning.",
+     "pairs": [
+      [
+       "Ecdysis",
+       "Shedding the old skin"
+      ],
+      [
+       "Autotomy",
+       "Dropping the tail"
+      ],
+      [
+       "Amplexus",
+       "Male frog holds the female"
+      ],
+      [
+       "Ectothermic",
+       "Body heat from outside"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Snakes smell with the help of their tongue and which organ?",
+     "a": "Jacobson's organ",
+     "alt": [
+      "jacobsons organ",
+      "jacobson organ",
+      "jacobson",
+      "vomeronasal organ"
+     ]
+    }
+   ]
+  }
+ ]
+}
