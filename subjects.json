@@ -10,7 +10,22 @@
     "color": "var(--c1)",
     "key": "bioHub.v1",
     "src": "../bio-hub",
-    "course": "courses/bio"
+    "course": "courses/bio",
+    "extraShell": [
+      "courses/bio/exammode/index.json",
+      "courses/bio/exammode/u01.json",
+      "courses/bio/exammode/u02.json",
+      "courses/bio/exammode/u03.json",
+      "courses/bio/exammode/u04.json",
+      "courses/bio/exammode/u05.json",
+      "courses/bio/exammode/u06.json",
+      "courses/bio/exammode/u07.json",
+      "courses/bio/exammode/u08.json",
+      "courses/bio/exammode/u09.json",
+      "courses/bio/exammode/u10.json",
+      "courses/bio/exammode/u11.json",
+      "courses/bio/exammode/u12.json"
+    ]
   },
   {
     "id": "eco",
@@ -24,7 +39,22 @@
     "key": "ecoHub.v1",
     "examKey": "examfull",
     "src": "../eco-hub",
-    "course": "courses/eco"
+    "course": "courses/eco",
+    "extraShell": [
+      "courses/eco/exammode/index.json",
+      "courses/eco/exammode/u01.json",
+      "courses/eco/exammode/u02.json",
+      "courses/eco/exammode/u03.json",
+      "courses/eco/exammode/u04.json",
+      "courses/eco/exammode/u05.json",
+      "courses/eco/exammode/u06.json",
+      "courses/eco/exammode/u07.json",
+      "courses/eco/exammode/u08.json",
+      "courses/eco/exammode/u09.json",
+      "courses/eco/exammode/u10.json",
+      "courses/eco/exammode/u11.json",
+      "courses/eco/exammode/u12.json"
+    ]
   },
   {
     "id": "geo",
@@ -40,13 +70,108 @@
     "src": "../geo-hub",
     "course": "courses/geology",
     "catalogStatic": [
-      { "id": "t1", "num": 1, "short": "Intro & rules", "steps": 4, "q": 20, "voc": 21, "mas": true },
-      { "id": "t2", "num": 2, "short": "Minerals", "steps": 9, "q": 74, "voc": 97, "mas": true },
-      { "id": "t3", "num": 3, "short": "Igneous rocks", "steps": 9, "q": 70, "voc": 78, "mas": true },
-      { "id": "t4", "num": 4, "short": "Sedimentary rocks", "steps": 9, "q": 70, "voc": 80, "mas": true },
-      { "id": "t5", "num": 5, "short": "Metamorphic rocks", "steps": 9, "q": 58, "voc": 85, "mas": true },
-      { "id": "t6", "num": 6, "short": "Earth structure", "steps": 9, "q": 90, "voc": 107, "mas": true }
+      {
+        "id": "t1",
+        "num": 1,
+        "short": "Intro & rules",
+        "steps": 4,
+        "q": 20,
+        "voc": 21,
+        "mas": true
+      },
+      {
+        "id": "t2",
+        "num": 2,
+        "short": "Minerals",
+        "steps": 9,
+        "q": 74,
+        "voc": 97,
+        "mas": true
+      },
+      {
+        "id": "t3",
+        "num": 3,
+        "short": "Igneous rocks",
+        "steps": 9,
+        "q": 70,
+        "voc": 78,
+        "mas": true
+      },
+      {
+        "id": "t4",
+        "num": 4,
+        "short": "Sedimentary rocks",
+        "steps": 9,
+        "q": 70,
+        "voc": 80,
+        "mas": true
+      },
+      {
+        "id": "t5",
+        "num": 5,
+        "short": "Metamorphic rocks",
+        "steps": 9,
+        "q": 58,
+        "voc": 85,
+        "mas": true
+      },
+      {
+        "id": "t6",
+        "num": 6,
+        "short": "Earth structure",
+        "steps": 9,
+        "q": 90,
+        "voc": 107,
+        "mas": true
+      }
     ],
-    "extraShell": ["topics/t1.js", "topics/t2.js", "topics/t3.js", "topics/t4.js", "topics/t5.js", "topics/t6.js"]
+    "extraShell": [
+      "topics/t1.js",
+      "topics/t2.js",
+      "topics/t3.js",
+      "topics/t4.js",
+      "topics/t5.js",
+      "topics/t6.js",
+      "courses/geology/exammode/index.json",
+      "courses/geology/exammode/u01.json",
+      "courses/geology/exammode/u02.json",
+      "courses/geology/exammode/u03.json",
+      "courses/geology/exammode/u04.json",
+      "courses/geology/exammode/u05.json",
+      "courses/geology/exammode/u06.json",
+      "courses/geology/exammode/u07.json",
+      "courses/geology/exammode/u08.json",
+      "courses/geology/exammode/u09.json",
+      "courses/geology/exammode/u10.json",
+      "courses/geology/exammode/u11.json"
+    ]
+  },
+  {
+    "id": "zoo",
+    "name": "Zoology Hub",
+    "short": "Zoo",
+    "code": "ZEX109E",
+    "sub": "ČZU · ZEX109E Zoology",
+    "desc": "Exam mode from zero: 12 big ideas in tiny steps with an activity after every fact. Vertebrates first, then invertebrates.",
+    "note": "12 big ideas · Exam mode",
+    "color": "var(--c2)",
+    "key": "zooHub.v1",
+    "src": "../zoo-hub",
+    "course": "courses/zoo",
+    "extraShell": [
+      "courses/zoo/exammode/index.json",
+      "courses/zoo/exammode/u01.json",
+      "courses/zoo/exammode/u02.json",
+      "courses/zoo/exammode/u03.json",
+      "courses/zoo/exammode/u04.json",
+      "courses/zoo/exammode/u05.json",
+      "courses/zoo/exammode/u06.json",
+      "courses/zoo/exammode/u07.json",
+      "courses/zoo/exammode/u08.json",
+      "courses/zoo/exammode/u09.json",
+      "courses/zoo/exammode/u10.json",
+      "courses/zoo/exammode/u11.json",
+      "courses/zoo/exammode/u12.json"
+    ]
   }
 ]

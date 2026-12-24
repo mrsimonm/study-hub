@@ -1,0 +1,821 @@
+{
+ "id": "u04",
+ "title": "Built to fly",
+ "big": "Birds are living dinosaurs. Almost everything in their body is light, strong and made for flight.",
+ "words": {
+  "jaws": "The two parts of the mouth that open and close.",
+  "altricial": "A word for one of the two kinds of chicks.",
+  "precocial": "A word for one of the two kinds of chicks.",
+  "alula": "A small part of a bird's wing.",
+  "primaries": "One of the two sets of long wing feathers.",
+  "secondaries": "One of the two sets of long wing feathers.",
+  "anseriformes": "One of the orders of birds.",
+  "galliformes": "One of the orders of birds.",
+  "passeriformes": "One of the orders of birds.",
+  "galloanserae": "A big branch in the family tree of birds.",
+  "neoaves": "A big branch in the family tree of birds.",
+  "neognathae": "A big branch in the family tree of birds.",
+  "palaeognathae": "A big branch in the family tree of birds.",
+  "archaeopteryx": "A famous feathered animal known from fossils.",
+  "bare": "With nothing on it.",
+  "beak": "The hard mouth part of a bird.",
+  "bone": "A hard part of the skeleton.",
+  "bony": "Made of bone.",
+  "bristle": "Something like a short, strong hair.",
+  "buzzard": "A large bird of prey, common over fields.",
+  "calamus": "One part of a feather.",
+  "rachis": "One part of a feather.",
+  "vane": "One part of a feather.",
+  "carotenoids": "A group of natural colours.",
+  "melanins": "A group of natural colours.",
+  "chick": "A young bird.",
+  "chicks": "Young birds.",
+  "collar": "Collar bones are the bones between neck and shoulders.",
+  "collar bones": "The bones between neck and shoulders.",
+  "crocodiles": "Large armoured reptiles of rivers.",
+  "duck": "A swimming bird with a flat beak.",
+  "duckling": "A young duck.",
+  "eagle": "A very large bird of prey.",
+  "eagles": "Very large birds of prey.",
+  "eyelid": "Skin that can cover the eye.",
+  "falcon": "A fast bird of prey with pointed wings.",
+  "firm": "Quite hard, not soft.",
+  "flight": "Moving through the air.",
+  "fluffy": "Soft and light, like cotton.",
+  "flying": "Moving through the air with wings.",
+  "furcula": "A bone in the chest of birds.",
+  "pygostyle": "A bone found in birds.",
+  "sternum": "A bone in the chest.",
+  "keel": "A ridge on a bone, shaped like the bottom of a boat.",
+  "gland": "A body part that makes and releases a substance.",
+  "glides": "Moves through the air without flapping.",
+  "soars": "Stays high in the air without flapping.",
+  "hovers": "Stays in one place in the air.",
+  "goose": "A large bird that swims and eats grass.",
+  "hatching": "Coming out of the egg.",
+  "hummingbird": "A tiny bird that drinks from flowers.",
+  "kakapo": "A large green parrot from New Zealand.",
+  "keeping": "Making something stay as it is.",
+  "kestrel": "A small bird of prey, common in Europe.",
+  "kiwi": "A small bird from New Zealand with a long beak.",
+  "lungs": "Organs for breathing air.",
+  "membrane": "A thin skin.",
+  "muscles": "Body parts that pull to make movement.",
+  "narrower": "Less wide.",
+  "nictitating": "A word used in the name of one part of the eye.",
+  "oculi": "Latin for \"of the eye\".",
+  "pecten": "Latin for comb. Part of the name of an eye structure.",
+  "sclerotic": "A word used in the name of one part of the eye.",
+  "ostrich": "The largest living bird, from Africa.",
+  "parrot": "A colourful bird with a strong curved beak.",
+  "penguin": "A black and white bird of southern seas.",
+  "penguins": "Black and white birds of southern seas.",
+  "pigeon": "A grey bird common in cities.",
+  "protects": "Keeps safe from harm.",
+  "quail": "A small round ground bird.",
+  "reptile": "A member of the class with snakes and lizards.",
+  "reptiles": "The class with snakes and lizards.",
+  "retina": "The layer at the back of the eye that senses light.",
+  "saves": "Uses less of something.",
+  "species": "One kind of living thing.",
+  "spring": "Here: a part that bends and jumps back.",
+  "stalling": "Suddenly losing the lift that holds a wing in the air.",
+  "story": "What happened, step by step.",
+  "swan": "A large white bird with a long neck.",
+  "sweat": "Salty water that comes out of the skin.",
+  "teeth": "Hard parts used for biting.",
+  "theropod": "A member of one group of dinosaurs. They walked on two legs.",
+  "theropods": "One group of dinosaurs. They walked on two legs.",
+  "tuft": "A small bunch.",
+  "turkey": "A large farm bird.",
+  "uropygial": "A word for something near the base of the tail.",
+  "wets": "Makes something wet.",
+  "wing": "The body part used for flight.",
+  "yolk": "The yellow part of an egg."
+ },
+ "art": {
+  "feather": "<svg viewBox='0 0 330 150'><path d='M100 75 Q110 34 190 32 Q276 36 318 74 Q276 124 190 124 Q108 122 100 75 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5'/><g stroke='var(--mute)' stroke-width='1.5'><line x1='114' y1='75' x2='128' y2='48.7'/><line x1='114' y1='75' x2='128' y2='101.3'/><line x1='125' y1='75' x2='139' y2='44.9'/><line x1='125' y1='75' x2='139' y2='105.1'/><line x1='136' y1='75' x2='150' y2='42.1'/><line x1='136' y1='75' x2='150' y2='107.9'/><line x1='147' y1='75' x2='161' y2='40.1'/><line x1='147' y1='75' x2='161' y2='109.9'/><line x1='158' y1='75' x2='172' y2='38.8'/><line x1='158' y1='75' x2='172' y2='111.2'/><line x1='169' y1='75' x2='183' y2='38.1'/><line x1='169' y1='75' x2='183' y2='111.9'/><line x1='180' y1='75' x2='194' y2='38.0'/><line x1='180' y1='75' x2='194' y2='112.0'/><line x1='191' y1='75' x2='205' y2='38.5'/><line x1='191' y1='75' x2='205' y2='111.5'/><line x1='202' y1='75' x2='216' y2='39.6'/><line x1='202' y1='75' x2='216' y2='110.4'/><line x1='213' y1='75' x2='227' y2='41.3'/><line x1='213' y1='75' x2='227' y2='108.7'/><line x1='224' y1='75' x2='238' y2='43.6'/><line x1='224' y1='75' x2='238' y2='106.4'/><line x1='235' y1='75' x2='249' y2='46.4'/><line x1='235' y1='75' x2='249' y2='103.6'/><line x1='246' y1='75' x2='260' y2='49.9'/><line x1='246' y1='75' x2='260' y2='100.1'/><line x1='257' y1='75' x2='271' y2='53.9'/><line x1='257' y1='75' x2='271' y2='96.1'/><line x1='268' y1='75' x2='282' y2='58.5'/><line x1='268' y1='75' x2='282' y2='91.5'/><line x1='279' y1='75' x2='293' y2='63.7'/><line x1='279' y1='75' x2='293' y2='86.3'/><line x1='290' y1='75' x2='304' y2='69.5'/><line x1='290' y1='75' x2='304' y2='80.5'/></g><path d='M96 71 L318 74 L96 80 Z' fill='var(--ink)'/><path d='M12 73 Q14 70 98 70 L98 81 Q14 80 12 77 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5'/></svg>",
+  "wing": "<svg viewBox='0 0 330 190'><g fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round'><path d='M40 78 L58 76 L62 150 Q53 162 44 152 Z'/><path d='M57 75.4 L75 73.4 L79 147.4 Q70 159.4 61 149.4 Z'/><path d='M74 72.8 L92 70.8 L96 144.8 Q87 156.8 78 146.8 Z'/><path d='M91 70.2 L109 68.2 L113 142.2 Q104 154.2 95 144.2 Z'/><path d='M108 67.6 L126 65.6 L130 139.6 Q121 151.6 112 141.6 Z'/><path d='M125 65 L143 63 L147 137 Q138 149 129 139 Z'/><path d='M142 62.4 L160 60.4 L164 134.4 Q155 146.4 146 136.4 Z'/><path d='M159 59.8 L177 57.8 L181 131.8 Q172 143.8 163 133.8 Z'/></g><g fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round'><path d='M190.4 60.8 L200.7 134.1 Q194.0 147.2 183.9 136.5 L173.6 63.2 Z'/><path d='M193.1 58.8 L218.0 133.2 Q213.7 147.3 201.8 138.6 L176.9 64.2 Z'/><path d='M195.4 56.9 L235.7 129.5 Q234.1 144.1 220.8 137.7 L180.6 65.1 Z'/><path d='M197.6 55.1 L253.2 122.6 Q254.3 137.3 240.1 133.4 L184.4 65.9 Z'/><path d='M199.5 53.5 L269.9 112.6 Q273.7 126.8 259.0 125.6 L188.5 66.5 Z'/><path d='M201.2 52.1 L285.2 99.6 Q291.4 112.9 276.8 114.4 L192.8 66.9 Z'/><path d='M202.8 51.0 L298.3 83.8 Q306.8 95.8 292.7 99.9 L197.2 67.0 Z'/><path d='M204.3 50.1 L308.6 65.7 Q319.2 75.9 306.1 82.5 L201.7 66.9 Z'/></g><path d='M14 104 Q22 62 60 60 L176 40 Q206 40 236 58 Q206 72 178 70 L62 92 Q36 98 14 104 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M178 42 Q196 14 232 14 Q222 34 204 46 Z' fill='var(--ana-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Dinosaurs with feathers",
+   "src": "Lecture 11 Birds, slides 8-10; Seminar Birds fly, slides 23-27",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Where birds come from",
+     "b": "Birds came from <b>theropod dinosaurs</b> in the <b>Mesozoic</b>, the age of dinosaurs. Among living animals, their closest relatives are the crocodiles."
+    },
+    {
+     "t": "fill",
+     "q": "Birds came from {theropod} dinosaurs. Their closest living relatives are {crocodiles}.",
+     "extra": [
+      "lizards",
+      "turtles"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Archaeopteryx",
+     "b": "This feathered dinosaur had feathers like modern birds, but also teeth, three fingers with claws and a long bony tail. It is <b>not</b> the ancestor of modern birds. It is an extinct side branch."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Archaeopteryx had teeth",
+      "Archaeopteryx had a long bony tail"
+     ],
+     "lie": "Archaeopteryx is the ancestor of modern birds",
+     "why": "It is a side branch that died out."
+    },
+    {
+     "t": "learn",
+     "h": "First warm, then flying",
+     "b": "Feathers developed from reptile scales. Their first job was to keep the body warm. Only later were they used for flight."
+    },
+    {
+     "t": "order",
+     "q": "Put the story of the feather in order.",
+     "items": [
+      "Reptile scale",
+      "Feather that keeps the body warm",
+      "Feather used for flight"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "What was the first job of feathers?",
+     "a": "Keeping warm",
+     "w": [
+      "Flying",
+      "Swimming",
+      "Catching food"
+     ],
+     "why": "Flight came later."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Feather and wing",
+   "src": "Seminar Birds fly, slides 4 and 9-14; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Parts of a feather",
+     "pts": [
+      [
+       "Calamus",
+       "the bare lower end that sits in the skin"
+      ],
+      [
+       "Rachis",
+       "the middle shaft inside the flat part"
+      ],
+      [
+       "Vane",
+       "the flat part, made of barbs hooked together"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the feather.",
+     "art": "feather",
+     "spots": [
+      [
+       "Calamus",
+       15.2,
+       50.7
+      ],
+      [
+       "Rachis",
+       65.2,
+       50
+      ],
+      [
+       "Vane",
+       53,
+       30.7
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Kinds of feathers",
+     "pts": [
+      [
+       "Down feather",
+       "fluffy, lies next to the skin, keeps warm"
+      ],
+      [
+       "Wing feather",
+       "firm, one side of the vane is narrower"
+      ],
+      [
+       "Bristle",
+       "stiff, around the eyes and beak, probably for feeling"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the feather with its description.",
+     "pairs": [
+      [
+       "Down feather",
+       "Fluffy layer next to the skin"
+      ],
+      [
+       "Wing feather",
+       "Firm, one side narrower"
+      ],
+      [
+       "Bristle",
+       "Stiff, near the eyes and beak"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Parts of a wing",
+     "b": "<b>Primaries</b> are the long feathers at the wing tip. <b>Secondaries</b> sit closer to the body. The <b>alula</b> is a small tuft on the first finger. It stops the bird from stalling."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the wing. The body is on the left.",
+     "art": "wing",
+     "spots": [
+      [
+       "Alula",
+       62.4,
+       15.8
+      ],
+      [
+       "Primaries",
+       75.2,
+       55.3
+      ],
+      [
+       "Secondaries",
+       29.1,
+       64.2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Where colour comes from",
+     "pts": [
+      [
+       "Melanins",
+       "black and brown; the bird makes them itself"
+      ],
+      [
+       "Carotenoids",
+       "yellow, orange, red; come from food"
+      ],
+      [
+       "Structure",
+       "shiny colours made by reflected light"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "What makes the colour?",
+     "bins": [
+      "Melanins",
+      "Carotenoids",
+      "Structure"
+     ],
+     "items": [
+      [
+       "Black and brown",
+       0
+      ],
+      [
+       "Yellow and red",
+       1
+      ],
+      [
+       "Shiny hummingbird colours",
+       2
+      ],
+      [
+       "Dark colour the bird makes itself",
+       0
+      ],
+      [
+       "Come only from food",
+       1
+      ],
+      [
+       "Reflected light",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "A light machine",
+   "src": "Seminar Birds fly, slides 15-22; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "How to lose weight",
+     "b": "Bird bones are hollow. The jaws have no teeth. Many bones are joined into one (<b>fused</b>)."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Many bird bones are hollow",
+      "Many bird bones are fused"
+     ],
+     "lie": "Bird jaws are full of heavy teeth",
+     "why": "Bird jaws have no teeth. That saves weight."
+    },
+    {
+     "t": "learn",
+     "h": "Three special bones",
+     "pts": [
+      [
+       "Sternum with keel",
+       "the big breastbone; flight muscles are fixed here"
+      ],
+      [
+       "Furcula",
+       "two fused collar bones; works like a spring"
+      ],
+      [
+       "Pygostyle",
+       "the last tail bones fused into one"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the bone with its job.",
+     "pairs": [
+      [
+       "Sternum with keel",
+       "Holds the flight muscles"
+      ],
+      [
+       "Furcula",
+       "Spring made of two collar bones"
+      ],
+      [
+       "Pygostyle",
+       "Fused end of the tail"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Lungs with air bags",
+     "b": "Bird lungs are small and stiff. <b>Air sacs</b> in the body push air through them, so the bird gets enough oxygen. The skin has almost no glands, only the oily <b>uropygial gland</b> near the tail."
+    },
+    {
+     "t": "fill",
+     "q": "Bird {lungs} are small and stiff. {Air sacs} move the air through them. The {uropygial gland} gives oil for the feathers.",
+     "extra": [
+      "sweat gland",
+      "furcula"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Super eyes",
+     "b": "Birds see more colours than we do, even ultraviolet.",
+     "pts": [
+      [
+       "Nictitating membrane",
+       "third eyelid that protects and wets the eye"
+      ],
+      [
+       "Pecten oculi",
+       "feeds the retina"
+      ],
+      [
+       "Sclerotic ring",
+       "ring of bone that makes the eye strong"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the part of the eye with its job.",
+     "pairs": [
+      [
+       "Nictitating membrane",
+       "Protects and wets the eye"
+      ],
+      [
+       "Pecten oculi",
+       "Feeds the retina"
+      ],
+      [
+       "Sclerotic ring",
+       "Makes the eye strong"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Flyers, walkers and chicks",
+   "src": "Lecture 11 Birds, slides 2-4; Seminar Birds fly, slides 3-7 and 24-26; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three styles of flight",
+     "pts": [
+      [
+       "Buzzard",
+       "glides and soars on rising air"
+      ],
+      [
+       "Kestrel",
+       "hovers: stays over one spot while it looks for prey"
+      ],
+      [
+       "Hummingbird",
+       "hovers and can even fly backwards"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the bird with its flight.",
+     "pairs": [
+      [
+       "Buzzard",
+       "Glides and soars"
+      ],
+      [
+       "Kestrel",
+       "Hovers over fields to find prey"
+      ],
+      [
+       "Hummingbird",
+       "Can fly backwards"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Why stop flying?",
+     "b": "Flying costs a lot of energy. On islands without land predators some birds gave it up, such as the <b>kakapo</b> and the <b>dodo</b>. Penguins became swimmers and ostriches became runners."
+    },
+    {
+     "t": "sort",
+     "q": "Can it fly?",
+     "bins": [
+      "Can fly",
+      "Cannot fly"
+     ],
+     "items": [
+      [
+       "Ostrich",
+       1
+      ],
+      [
+       "Buzzard",
+       0
+      ],
+      [
+       "Penguin",
+       1
+      ],
+      [
+       "Kestrel",
+       0
+      ],
+      [
+       "Kakapo",
+       1
+      ],
+      [
+       "Hummingbird",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two kinds of chicks",
+     "pts": [
+      [
+       "Altricial",
+       "hatch helpless and need care: songbirds, parrots, pelicans"
+      ],
+      [
+       "Precocial",
+       "can soon walk and look after themselves: chickens, ducks. Their eggs have more yolk."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Altricial or precocial?",
+     "bins": [
+      "Altricial",
+      "Precocial"
+     ],
+     "items": [
+      [
+       "Songbird chick",
+       0
+      ],
+      [
+       "Duckling",
+       1
+      ],
+      [
+       "Hatches helpless",
+       0
+      ],
+      [
+       "Egg with a lot of yolk",
+       1
+      ],
+      [
+       "Parrot chick",
+       0
+      ],
+      [
+       "Walks soon after hatching",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "The bird family tree",
+   "src": "Lecture 11 Birds, slides 12-38; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The first split",
+     "pts": [
+      [
+       "Palaeognathae",
+       "ostrich, emu, rhea, kiwi, cassowary, tinamou; most cannot fly"
+      ],
+      [
+       "Neognathae",
+       "all other living birds"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which branch?",
+     "bins": [
+      "Palaeognathae",
+      "Neognathae"
+     ],
+     "items": [
+      [
+       "Ostrich",
+       0
+      ],
+      [
+       "Duck",
+       1
+      ],
+      [
+       "Kiwi",
+       0
+      ],
+      [
+       "Owl",
+       1
+      ],
+      [
+       "Emu",
+       0
+      ],
+      [
+       "Penguin",
+       1
+      ]
+     ],
+     "why": "Penguins cannot fly, but they still belong to Neognathae."
+    },
+    {
+     "t": "learn",
+     "h": "Chickens, ducks and the rest",
+     "b": "Neognathae split again. <b>Galloanserae</b> are the poultry: <b>Galliformes</b> (chickens, turkeys, quails) and <b>Anseriformes</b> (ducks, geese, swans). All others are <b>Neoaves</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Sort the birds.",
+     "bins": [
+      "Galliformes",
+      "Anseriformes",
+      "Neoaves"
+     ],
+     "items": [
+      [
+       "Turkey",
+       0
+      ],
+      [
+       "Goose",
+       1
+      ],
+      [
+       "Pigeon",
+       2
+      ],
+      [
+       "Quail",
+       0
+      ],
+      [
+       "Swan",
+       1
+      ],
+      [
+       "Owl",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A surprise",
+     "b": "Falcons look like eagles, but they are not close relatives. Falcons are closer to parrots and songbirds."
+    },
+    {
+     "t": "pick",
+     "q": "Which bird is the closest relative of a falcon?",
+     "a": "Parrot",
+     "w": [
+      "Eagle",
+      "Owl",
+      "Goose"
+     ],
+     "why": "Falcons, parrots and songbirds sit on the same branch."
+    },
+    {
+     "t": "learn",
+     "h": "The biggest order",
+     "b": "<b>Passeriformes</b> (songbirds and relatives, such as the sparrow) have almost 6,000 species. That is more than half of all birds."
+    },
+    {
+     "t": "fill",
+     "q": "More than {half} of all bird species belong to {Passeriformes}.",
+     "extra": [
+      "a tenth",
+      "Galliformes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "From which group of dinosaurs did birds come?",
+     "a": "theropods",
+     "alt": [
+      "theropod",
+      "theropoda",
+      "theropod dinosaurs"
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the wing. The body is on the left.",
+     "art": "wing",
+     "spots": [
+      [
+       "Alula",
+       62.4,
+       15.8
+      ],
+      [
+       "Primaries",
+       75.2,
+       55.3
+      ],
+      [
+       "Secondaries",
+       29.1,
+       64.2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which small tuft of feathers on the first finger stops stalling?",
+     "a": "alula",
+     "alt": [
+      "the alula"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Sort the birds.",
+     "bins": [
+      "Palaeognathae",
+      "Galloanserae",
+      "Neoaves"
+     ],
+     "items": [
+      [
+       "Emu",
+       0
+      ],
+      [
+       "Duck",
+       1
+      ],
+      [
+       "Falcon",
+       2
+      ],
+      [
+       "Kiwi",
+       0
+      ],
+      [
+       "Turkey",
+       1
+      ],
+      [
+       "Pigeon",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which bone is made of two fused collar bones?",
+     "a": "furcula",
+     "alt": [
+      "wishbone",
+      "the furcula"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Carotenoids come from food",
+      "Air sacs help birds to breathe"
+     ],
+     "lie": "Precocial chicks hatch helpless",
+     "why": "Helpless chicks are altricial. Precocial chicks can soon walk."
+    },
+    {
+     "t": "match",
+     "q": "Match the word with its meaning.",
+     "pairs": [
+      [
+       "Calamus",
+       "Bare lower end of a feather"
+      ],
+      [
+       "Pygostyle",
+       "Fused tail bones"
+      ],
+      [
+       "Keel",
+       "Holds the flight muscles"
+      ],
+      [
+       "Nictitating membrane",
+       "Third eyelid"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which order has more than half of all bird species?",
+     "a": "Passeriformes",
+     "alt": [
+      "passerines",
+      "passerine",
+      "passeriforms"
+     ]
+    }
+   ]
+  }
+ ]
+}

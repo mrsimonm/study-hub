@@ -50,6 +50,15 @@
       tint: "var(--c4)",
       key: "geoHub.v1",
       hubDoc: ""
+    },
+    {
+      id: "zoo",
+      name: "Zoology Hub",
+      sub: "ČZU · ZEX109E Zoology",
+      note: "12 big ideas · Exam mode",
+      tint: "var(--c2)",
+      key: "zooHub.v1",
+      hubDoc: "zoo"
     }
   ];
   var TOOLS = [{"id":"memo","name":"Memorisation","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"},{"id":"rocks","name":"Rock ID","href":"rocks/","tint":"var(--acc)","sub":"Name rocks from photos"}];

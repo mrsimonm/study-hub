@@ -1,0 +1,580 @@
+{
+ "id": "u10",
+ "title": "Many legs, then six",
+ "big": "Centipedes, millipedes and the first six-legged animals. Plus the insect body, part by part.",
+ "words": {
+  "arthropoda": "The Latin name of a group.",
+  "myriapoda": "The Latin name of a subphylum of arthropods.",
+  "hexapoda": "The Latin name of a group.",
+  "isopoda": "An order of crustaceans.",
+  "acari": "An order of chelicerates.",
+  "chilopoda": "A class of animals with many legs.",
+  "diplopoda": "A class of animals with many legs.",
+  "collembola": "A class of small animals with six legs.",
+  "insecta": "The Latin name of a group.",
+  "archaeognatha": "A subclass of insects.",
+  "dicondylia": "The Latin name of a group.",
+  "zygentoma": "The Latin name of a group.",
+  "double": "Two times.",
+  "diplo": "A Greek word part. It means double.",
+  "di": "A Greek word part. It means double.",
+  "nerve": "Something that carries signals through the body.",
+  "nerve cord": "Something that carries signals through the body.",
+  "upper": "On the top side.",
+  "crayfish": "A freshwater animal with big claws.",
+  "woodlouse": "A small grey animal found under stones and wood.",
+  "crustacean": "An animal such as a crab or crayfish.",
+  "spider": "A small hunter with eight legs.",
+  "scorpion": "A hunter of warm, dry places.",
+  "centipede": "A long animal with many legs.",
+  "millipede": "A long animal with many legs.",
+  "pill bug": "A small animal that can roll into a ball.",
+  "pill millipede": "A small animal that can roll into a ball.",
+  "silverfish": "A small animal with scales that lives in houses.",
+  "bristletail": "A small animal with scales that lives on rocks.",
+  "springtail": "A tiny animal that lives in soil.",
+  "beetle": "A common insect, such as the ladybird.",
+  "breathes": "Takes in air or oxygen.",
+  "lungs": "Organs for breathing air.",
+  "antenna": "A feeler on the head.",
+  "antennae": "A feeler on the head.",
+  "claw": "A sharp or gripping end of a limb.",
+  "claws": "A sharp or gripping end of a limb.",
+  "book lungs": "Organs made of thin layers, like the pages of a book.",
+  "abdomen": "One of the main body parts of an insect.",
+  "thorax": "One of the main body parts of an insect.",
+  "venom": "Poison that is injected.",
+  "coxa": "A part of an insect leg.",
+  "trochanter": "A part of an insect leg.",
+  "femur": "A part of an insect leg.",
+  "tibia": "A part of an insect leg.",
+  "tarsus": "A part of an insect leg.",
+  "labrum": "A part of the mouth of an insect.",
+  "mandible": "A part of the mouth of an insect.",
+  "mandibles": "A part of the mouth of an insect.",
+  "maxillae": "A part of the mouth of an insect.",
+  "labium": "A part of the mouth of an insect.",
+  "mouthpart": "A part of the mouth of an insect.",
+  "mouthparts": "A part of the mouth of an insect.",
+  "maxillipeds": "A pair of limbs of a centipede.",
+  "tracheae": "Tubes inside an insect.",
+  "malpighian tubules": "Tubes inside an insect.",
+  "furca": "A part of a springtail.",
+  "trunk": "The long body behind the head.",
+  "wing": "A body part used for flying.",
+  "wings": "A body part of many insects.",
+  "jaws": "Hard parts that grip or cut food.",
+  "biting": "Cutting with teeth or jaws.",
+  "belly": "The underside of the body.",
+  "hunter": "An animal that catches other animals.",
+  "hunters": "An animal that catches other animals.",
+  "jumper": "Moving by leaps.",
+  "jumping": "Moving by leaps.",
+  "rolls": "Turns over and over, or curls up.",
+  "dead": "No longer alive.",
+  "threads": "Long, thin parts.",
+  "thread": "Long, thin parts.",
+  "sideways": "To the left or the right.",
+  "address": "Here: the full place in the ladder of groups."
+ },
+ "art": {
+  "insect": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M124 90 C150 40 220 6 268 16 C268 44 200 82 142 90 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M124 110 C150 160 220 194 268 184 C268 156 200 118 142 110 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M144 90 C200 66 246 62 256 74 C250 90 196 94 158 92 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M144 110 C200 134 246 138 256 126 C250 110 196 106 158 108 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M112 88 L95 60 L74.6 38' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M112 112 L95 140 L74.6 162' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M130 88 L131 60 L132.2 38' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M130 112 L131 140 L132.2 162' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M146 88 L163 60 L183.4 38' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M146 112 L163 140 L183.4 162' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M62 90 C44 66 24 62 8 66 M62 110 C44 134 24 138 8 134' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='74' cy='100' rx='20' ry='18' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='126' cy='100' rx='34' ry='18' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M160 88 C210 82 262 84 292 100 C262 116 210 118 160 112 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M184 86 V114 M208 85 V115 M232 86 V114 M256 89 V111' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='66' cy='88' r='5' fill='var(--ink)'/><circle cx='66' cy='112' r='5' fill='var(--ink)'/></svg>",
+  "leg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M6 40 C40 30 56 60 40 92 L6 100 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='56' cy='74' rx='22' ry='15' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 56 74)'/><ellipse cx='86' cy='88' rx='13' ry='11' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M94 82 C120 40 160 26 186 34 C194 42 186 54 174 58 C146 70 122 88 102 98 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M180 40 L194 46 L236 140 L224 146 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M204 90 l12 -4 M212 110 l12 -4 M220 128 l12 -4' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='232' cy='150' rx='10' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 232 150)'/><ellipse cx='250' cy='158' rx='10' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 250 158)'/><ellipse cx='268' cy='164' rx='10' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 268 164)'/><ellipse cx='286' cy='168' rx='10' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(20 286 168)'/><path d='M295 170 l12 -4 M295 172 l10 8' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+  "tails": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M44 6 L116 6 C116 50 102 84 90 96 L70 96 C58 84 44 50 44 6 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M45 24 H115 M48 42 H112 M54 60 H106 M60 78 H100' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M80 96 V192 M73 95 C70 120 64 140 60 164 M87 95 C90 120 96 140 100 164' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M204 6 L276 6 C276 50 262 84 250 96 L230 96 C218 84 204 50 204 6 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M205 24 H275 M208 42 H272 M214 60 H266 M220 78 H260' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M240 96 V182 M232 94 C216 104 194 110 172 108 M248 94 C264 104 286 110 308 108' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Centipede or millipede?",
+   "src": "Lecture 5, slides 2-13; Seminar 5, slides 3-11",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Count the antennae",
+     "b": "Antennae tell you the subphylum of an arthropod.",
+     "pts": [
+      [
+       "None",
+       "Chelicerata, such as spiders"
+      ],
+      [
+       "1 pair",
+       "Myriapoda (many legs) and Hexapoda (six legs)"
+      ],
+      [
+       "2 pairs",
+       "Crustacea, such as crayfish"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "How many antennae?",
+     "bins": [
+      "None",
+      "1 pair",
+      "2 pairs"
+     ],
+     "items": [
+      [
+       "Beetle",
+       1
+      ],
+      [
+       "Scorpion",
+       0
+      ],
+      [
+       "Crayfish",
+       2
+      ],
+      [
+       "Centipede",
+       1
+      ],
+      [
+       "Spider",
+       0
+      ],
+      [
+       "Woodlouse",
+       2
+      ]
+     ],
+     "why": "A woodlouse is a crustacean. One of its two pairs is very small."
+    },
+    {
+     "t": "learn",
+     "h": "Two classes with many legs",
+     "pts": [
+      [
+       "Chilopoda",
+       "Centipedes. 1 pair of legs per segment. Long antennae. Fast hunters."
+      ],
+      [
+       "Diplopoda",
+       "Millipedes. 2 pairs of legs on most segments. Short antennae. Slow, eat dead plants."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Centipede or millipede?",
+     "bins": [
+      "Chilopoda",
+      "Diplopoda"
+     ],
+     "items": [
+      [
+       "Two pairs of legs on most segments",
+       1
+      ],
+      [
+       "Fast hunter",
+       0
+      ],
+      [
+       "Long antennae",
+       0
+      ],
+      [
+       "Eats dead plants",
+       1
+      ],
+      [
+       "One pair of legs per segment",
+       0
+      ],
+      [
+       "Short antennae",
+       1
+      ]
+     ],
+     "why": "Diplo means double."
+    },
+    {
+     "t": "learn",
+     "h": "Legs that bite",
+     "b": "The first trunk segment of a centipede carries no walking legs. Its limbs became <b>maxillipeds</b>, claws with <b>venom</b> glands. The last pair of legs is extra long."
+    },
+    {
+     "t": "fill",
+     "q": "The maxillipeds of a centipede sit on the {first} trunk segment. They are changed {legs} and carry {venom}.",
+     "extra": [
+      "last",
+      "antennae"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two animals that roll up",
+     "b": "A pill millipede and a pill bug both roll into a ball. Turn them over and count. Pill millipede (<b>Diplopoda</b>): 2 pairs of legs per segment. Pill bug (<b>Isopoda</b>, a crustacean): 1 pair."
+    },
+    {
+     "t": "pick",
+     "q": "It rolls into a ball and has 1 pair of legs per segment. What is it?",
+     "a": "Isopoda",
+     "w": [
+      "Diplopoda",
+      "Chilopoda",
+      "Acari"
+     ],
+     "why": "Two pairs per segment would be a pill millipede, Diplopoda."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "The insect body",
+   "src": "Lecture 5, slides 15 and 27; Seminar 3 (cockroach), slides 2-17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three parts",
+     "b": "An insect has a <b>head</b>, a <b>thorax</b> and an <b>abdomen</b>. The thorax has 3 segments. Each carries one pair of legs, so 6 legs in all. The <b>wings</b> also sit on the thorax. The head carries one pair of <b>antennae</b>."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the insect.",
+     "art": "insect",
+     "spots": [
+      [
+       "Head",
+       24.4,
+       50
+      ],
+      [
+       "Thorax",
+       39.4,
+       50
+      ],
+      [
+       "Abdomen",
+       68.8,
+       50
+      ],
+      [
+       "Antenna",
+       7.5,
+       32
+      ],
+      [
+       "Wing",
+       69.4,
+       18
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One leg, five parts",
+     "b": "From the body outwards: <b>coxa</b> (hip), <b>trochanter</b> (small ring), <b>femur</b> (thigh), <b>tibia</b> (shin) and <b>tarsus</b> (foot). The claws sit at the end of the tarsus."
+    },
+    {
+     "t": "order",
+     "q": "Build an insect leg. Start at the body.",
+     "items": [
+      "Coxa",
+      "Trochanter",
+      "Femur",
+      "Tibia",
+      "Tarsus"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Mouthparts for chewing",
+     "b": "From front to back: the upper lip (<b>labrum</b>), the biting jaws (<b>mandibles</b>), the helper jaws (<b>maxillae</b>) and the lower lip (<b>labium</b>). Sucking and piercing mouthparts come from the same parts."
+    },
+    {
+     "t": "match",
+     "q": "Match the mouthpart and its everyday name.",
+     "pairs": [
+      [
+       "Labrum",
+       "Upper lip"
+      ],
+      [
+       "Mandibles",
+       "Biting jaws"
+      ],
+      [
+       "Maxillae",
+       "Helper jaws"
+      ],
+      [
+       "Labium",
+       "Lower lip"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Inside an insect",
+     "b": "Air flows through tubes, the <b>tracheae</b>. The heart lies along the back, the nerve cord along the belly. <b>Malpighian tubules</b> remove waste, like our kidneys."
+    },
+    {
+     "t": "match",
+     "q": "Match the part and its place or job.",
+     "pairs": [
+      [
+       "Tracheae",
+       "Bring air to the body"
+      ],
+      [
+       "Malpighian tubules",
+       "Remove waste"
+      ],
+      [
+       "Heart",
+       "Lies along the back"
+      ],
+      [
+       "Nerve cord",
+       "Lies along the belly"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Six legs, no wings",
+   "src": "Lecture 5, slides 18-29; Seminar 5, slides 13-23",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Springtails are not insects",
+     "b": "<b>Collembola</b> (springtails) have six legs, but their mouthparts are hidden <b>inside</b> the head. In insects they are outside. Springtails jump with a fork under the abdomen, the <b>furca</b>."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Springtails jump with a fork called the furca",
+      "Springtails hide their mouthparts inside the head"
+     ],
+     "lie": "Springtails belong to the class Insecta",
+     "why": "They have their own class, Collembola. Insects have mouthparts outside the head."
+    },
+    {
+     "t": "learn",
+     "h": "One joint or two?",
+     "b": "Look at how the mandible hangs on the head. In <b>Archaeognatha</b> it has one joint. In all other insects, the <b>Dicondylia</b>, it has two joints."
+    },
+    {
+     "t": "fill",
+     "q": "The mandible of Archaeognatha has {one} joint. The mandible of Dicondylia has {two}.",
+     "extra": [
+      "no",
+      "three"
+     ],
+     "why": "Di means two."
+    },
+    {
+     "t": "learn",
+     "h": "Bristletail or silverfish?",
+     "b": "Both have scales, three tail threads and never had wings.",
+     "pts": [
+      [
+       "Archaeognatha",
+       "Big eyes that touch. Tail threads all point back. Jumps."
+      ],
+      [
+       "Zygentoma",
+       "Silverfish. Small eyes far apart. Side threads point sideways. Never jumps."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Bristletail or silverfish?",
+     "bins": [
+      "Archaeognatha",
+      "Zygentoma"
+     ],
+     "items": [
+      [
+       "Big eyes that touch",
+       0
+      ],
+      [
+       "Never jumps",
+       1
+      ],
+      [
+       "Side threads point sideways",
+       1
+      ],
+      [
+       "Good jumper",
+       0
+      ],
+      [
+       "Small eyes far apart",
+       1
+      ],
+      [
+       "All threads point back",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the tail threads. Tap the right animal.",
+     "art": "tails",
+     "spots": [
+      [
+       "Archaeognatha",
+       25,
+       30
+      ],
+      [
+       "Zygentoma",
+       75,
+       30
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Where the silverfish belongs",
+     "b": "From big to small: phylum <b>Arthropoda</b>, subphylum <b>Hexapoda</b>, class <b>Insecta</b>, subclass <b>Dicondylia</b>, order <b>Zygentoma</b>."
+    },
+    {
+     "t": "order",
+     "q": "Build the address of the silverfish, biggest group first.",
+     "items": [
+      "Arthropoda",
+      "Hexapoda",
+      "Insecta",
+      "Dicondylia",
+      "Zygentoma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Type the class of centipedes.",
+     "a": "Chilopoda"
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of the leg. The body is on the left.",
+     "art": "leg",
+     "spots": [
+      [
+       "Coxa",
+       15.6,
+       35.5
+      ],
+      [
+       "Trochanter",
+       27.5,
+       45
+      ],
+      [
+       "Femur",
+       45.6,
+       28
+      ],
+      [
+       "Tibia",
+       65,
+       47
+      ],
+      [
+       "Tarsus",
+       80.9,
+       80.5
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the class of springtails.",
+     "a": "Collembola"
+    },
+    {
+     "t": "sort",
+     "q": "Myriapoda or Hexapoda?",
+     "bins": [
+      "Myriapoda",
+      "Hexapoda"
+     ],
+     "items": [
+      [
+       "Six legs",
+       1
+      ],
+      [
+       "Long trunk with many legs",
+       0
+      ],
+      [
+       "Millipede",
+       0
+      ],
+      [
+       "Silverfish",
+       1
+      ],
+      [
+       "Springtail",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the class of millipedes.",
+     "a": "Diplopoda"
+    },
+    {
+     "t": "match",
+     "q": "Match the animal and its special part.",
+     "pairs": [
+      [
+       "Centipede",
+       "Claws with venom"
+      ],
+      [
+       "Springtail",
+       "Jumping fork"
+      ],
+      [
+       "Pill bug",
+       "Two pairs of antennae"
+      ],
+      [
+       "Silverfish",
+       "Tail threads to the side"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "The wings of an insect sit on the thorax",
+      "The heart of an insect lies along the back"
+     ],
+     "lie": "An insect breathes with book lungs",
+     "why": "Insects breathe with tracheae. Book lungs belong to spiders."
+    },
+    {
+     "t": "type",
+     "q": "Type the order of silverfish.",
+     "a": "Zygentoma"
+    }
+   ]
+  }
+ ]
+}

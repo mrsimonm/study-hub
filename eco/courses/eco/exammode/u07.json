@@ -1,0 +1,41 @@
+{
+ "id": "u07",
+ "title": "Why the tropics are so rich",
+ "big": "The closer to the equator, the more species. Climate and energy are the main reason.",
+ "words": {
+  "pond": "A small area of still water.",
+  "ponds": "Small areas of still water.",
+  "returned": "Went back."
+ },
+ "art": {
+  "globe": "<svg viewBox='0 0 320 200'><path d='M15 180 A145 145 0 0 1 305 180 Z' fill='var(--ana-soft)'/><path d='M59 76 A145 145 0 0 1 261 76 Z' fill='var(--soft)'/><path d='M15 180 A145 145 0 0 1 23.900000000000006 130 H296.1 A145 145 0 0 1 305 180 Z' fill='var(--teach-soft)'/><path d='M23.900000000000006 130 H296.1 M59 76 H261' stroke='var(--mute)' stroke-width='2' stroke-dasharray='6 5'/><path d='M15 180 A145 145 0 0 1 305 180 Z' fill='none' stroke='var(--ink)' stroke-width='2'/><text x='160' y='26' font-size='13' text-anchor='middle' fill='var(--ink)'>North Pole</text><text x='160' y='196' font-size='13' text-anchor='middle' fill='var(--ink)'>equator</text></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"The big pattern","src":"Symposium group 5 (Willig et al. 2003); glossary 6a, 6c to 6e", "items": [
+   {"t":"learn","h":"The latitudinal diversity gradient","b":"Latitude tells how far a place is from the equator. The number of species is called <b>species richness</b>. In most groups it rises from the poles to the equator."},
+   {"t":"fill","q":"Species {richness} rises from the {poles} to the {equator}.","extra":["mountains","weight"]},
+   {"t":"learn","h":"Three exceptions","b":"Temperate zones lie between the tropics and the poles.","pts":[["Parasites","do not seem to follow the pattern"],["Water plants","most species in temperate zones"],["Secondary marine mammals and birds","they returned to the sea, and have more species toward the poles"]]},
+   {"t":"label","q":"The northern half of the Earth. Tap the right zone.","art":"globe","spots":[["Highest species richness",50,77],["Lowest species richness",50,28],["Most water plant species",50,52]]},
+   {"t":"sort","q":"Does the group follow the pattern?","bins":["Follows it","Exception"],"items":[["Most vertebrates",0],["Parasites",1],["Most invertebrates",0],["Water plants",1],["Marine mammals that returned to the sea",1],["Most land plants",0]]},
+   {"t":"learn","h":"Three ways to see diversity","pts":[["Taxonomic","count the species, and how evenly individuals are spread"],["Functional","look at traits and jobs, such as diet or body size"],["Phylogenetic","measure how much evolutionary history is there"]]},
+   {"t":"sort","q":"Which dimension of diversity is it?","bins":["Taxonomic","Functional","Phylogenetic"],"items":[["How many species live here",0],["What the species eat",1],["How long the branches of the family tree are",2],["How big the species are",1],["How evenly individuals are spread among species",0],["How much evolutionary history is included",2]]}
+  ]},
+  {"id":"l2","title":"Scales and reasons","src":"Symposium group 5 (Brodie and Mannion 2023); glossary 6b", "items": [
+   {"t":"learn","h":"Alpha, beta, gamma","b":"A community is all the species living together in one place.","pts":[["Alpha","diversity within one community"],["Beta","difference between communities"],["Gamma","diversity of many communities together"]]},
+   {"t":"match","q":"Match the scale with the example.","pairs":[["Alpha","All species in one pond"],["Beta","How much two ponds differ"],["Gamma","All ponds of a whole region together"]]},
+   {"t":"learn","h":"Four reasons, in order","b":"1. <b>Climate and energy</b>, the main driver.<br>2. Habitat area: more space, more niches.<br>3. Evolutionary history.<br>4. Biotic factors, such as competition and predation."},
+   {"t":"order","q":"Put the reasons in order, the most important first.","items":["Climate and energy","Habitat area","Evolutionary history","Biotic factors"],"why":"This is the order of priority that group 5 gave."},
+   {"t":"learn","h":"The role of history","b":"<b>Diversification</b> is speciation (new species arise) minus extinction. Most groups evolved in the tropics and stayed adapted to them. This is called tropical conservatism."},
+   {"t":"fill","q":"Diversification is {speciation} minus {extinction}. Most groups evolved in the {tropics}.","extra":["migration","cold"]}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Diversity within one community is … diversity.","a":"alpha","alt":["alpha diversity"],"hint":"The first Greek letter."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Beta","Difference between communities"],["Taxonomic","Counting species"],["Functional","Counting jobs"],["Phylogenetic","Measuring shared history"]]},
+   {"t":"type","q":"Speciation minus extinction is called …","a":"diversification","hint":"How the number of species in a group grows over time."},
+   {"t":"lie","q":"Find the false statement.","true":["Water plants have most species in temperate zones","Most groups evolved in the tropics"],"lie":"Parasites follow the gradient very closely","why":"Parasites are an exception."},
+   {"t":"type","q":"What is the main driver of the gradient? … and energy.","a":"climate","alt":["the climate"],"hint":"Sunlight, temperature and rain."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Species richness rises from the poles to the equator",0],["Biotic factors are the main driver of the gradient",1],["Every group of organisms follows the gradient",1],["Diversification is speciation minus extinction",0],["Functional diversity is about traits and roles",0],["Gamma is the diversity at one sample point",1]],"why":"Climate and energy come first. Parasites are one exception. Gamma covers many communities."},
+   {"t":"order","q":"Again: the reasons, the most important first.","items":["Climate and energy","Habitat area","Evolutionary history","Biotic factors"]}
+  ]}
+ ]
+}

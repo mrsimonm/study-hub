@@ -1,0 +1,44 @@
+{
+ "id": "u06",
+ "title": "Food webs as networks",
+ "big": "Who eats whom is a network. Some species matter far more than others, and the links keep changing.",
+ "words": {
+  "cables": "Thick wires.",
+  "dashed": "Drawn as many short lines with gaps.",
+  "guarantee": "A promise that something will surely happen.",
+  "pelican": "A large water bird with a big pouch under its beak.",
+  "stone": "A piece of rock.",
+  "working": "Here: doing its job."
+ },
+ "art": {
+  "net": "<svg viewBox='0 0 320 200'><ellipse cx='84' cy='82' rx='66' ry='66' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2' stroke-dasharray='6 5'/><path d='M50 50 L115 45' stroke='var(--mute)' stroke-width='2'/><path d='M50 50 L55 120' stroke='var(--mute)' stroke-width='2'/><path d='M50 50 L118 112' stroke='var(--mute)' stroke-width='2'/><path d='M115 45 L55 120' stroke='var(--mute)' stroke-width='2'/><path d='M115 45 L118 112' stroke='var(--mute)' stroke-width='2'/><path d='M55 120 L118 112' stroke='var(--mute)' stroke-width='2'/><path d='M55 120 L30 182' stroke='var(--mute)' stroke-width='2'/><path d='M118 112 L228 98' stroke='var(--mute)' stroke-width='2'/><path d='M228 98 L228 28' stroke='var(--mute)' stroke-width='2'/><path d='M228 98 L292 60' stroke='var(--mute)' stroke-width='2'/><path d='M228 98 L290 135' stroke='var(--mute)' stroke-width='2'/><path d='M228 98 L240 172' stroke='var(--mute)' stroke-width='2'/><path d='M228 98 L178 160' stroke='var(--mute)' stroke-width='2'/><path d='M228 28 L292 60' stroke='var(--mute)' stroke-width='2'/><path d='M292 60 L290 135' stroke='var(--mute)' stroke-width='2'/><path d='M240 172 L178 160' stroke='var(--mute)' stroke-width='2'/><circle cx='50' cy='50' r='9' fill='var(--acc)'/><circle cx='115' cy='45' r='9' fill='var(--acc)'/><circle cx='55' cy='120' r='9' fill='var(--acc)'/><circle cx='118' cy='112' r='9' fill='var(--acc)'/><circle cx='30' cy='182' r='9' fill='var(--acc)'/><circle cx='228' cy='98' r='9' fill='var(--acc)'/><circle cx='228' cy='28' r='9' fill='var(--acc)'/><circle cx='292' cy='60' r='9' fill='var(--acc)'/><circle cx='290' cy='135' r='9' fill='var(--acc)'/><circle cx='240' cy='172' r='9' fill='var(--acc)'/><circle cx='178' cy='160' r='9' fill='var(--acc)'/></svg>",
+  "nakuru": "<svg viewBox='0 0 320 200'><path d='M146 157 L93 105' stroke='var(--ink)' stroke-width='2.5'/><path d='M93 105 L96.4 114.4 L102.5 108.2 Z' fill='var(--ink)'/><path d='M177 157 L204 120' stroke='var(--ink)' stroke-width='2.5'/><path d='M204 120 L195.2 124.7 L202.2 129.8 Z' fill='var(--ink)'/><path d='M222 82 L240 49' stroke='var(--ink)' stroke-width='2.5'/><path d='M240 49 L231.9 54.8 L239.5 59 Z' fill='var(--ink)'/><circle cx='160' cy='172' r='20' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><circle cx='78' cy='90' r='20' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><circle cx='213' cy='102' r='20' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/><circle cx='250' cy='28' r='20' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Keys, links and hubs","src":"Symposium group 4 (Paine 1966); glossary 5a to 5c", "items": [
+   {"t":"learn","h":"Keystone species","b":"A <b>keystone species</b> has a much bigger effect on its community than its biomass suggests. Biomass is the total mass of living things. If it is removed, the whole community can shift."},
+   {"t":"lie","q":"Find the false statement about keystone species.","true":["Its effect is large compared with its biomass","Removing it can change the whole community"],"lie":"It is always the most abundant species","why":"What counts is a large effect for its biomass, not how many individuals there are."},
+   {"t":"learn","h":"The shape of a network","b":"Species are points, interactions are links.","pts":[["Degree","number of links of one species. A <b>hub</b> has many."],["Module","a cluster with more links inside than to the outside"],["Motif","a small link pattern that repeats more often than by chance"]]},
+   {"t":"label","q":"Each point is a species, each line is a link. Tap the right place.","art":"net","spots":[["Hub",71.3,49],["Module",26.3,41],["Only one link",9.4,91]],"why":"The hub has the highest degree. The module is the cluster in the dashed line."},
+   {"t":"learn","h":"Interaction strength","b":"<b>Interaction strength</b> tells how strongly one species affects the survival, numbers or behaviour of another one."},
+   {"t":"match","q":"Match the word with its meaning.","pairs":[["Interaction strength","How strongly one species affects another"],["Degree","How many links a species has"],["Modularity","Clusters linked more inside than outside"],["Motif","Small pattern that keeps repeating"]]}
+  ]},
+  {"id":"l2","title":"Webs that change","src":"Symposium group 4 (Bartley et al. 2019); glossary 5d", "items": [
+   {"t":"learn","h":"Network rewiring","b":"<b>Rewiring</b> means that who interacts with whom changes over time. Links weaken, disappear or form.","pts":[["Natural causes","seasons, evolution, natural range shifts"],["Human causes","land use, introduced species, climate change"]]},
+   {"t":"sort","q":"What causes the rewiring?","bins":["Natural","Human"],"items":[["Seasons",0],["Species introductions",1],["Land-use change",1],["Evolution",0],["Climate change",1],["Natural shifts of a species range",0]]},
+   {"t":"learn","h":"Is complex always stable?","b":"Many links and other prey to switch to support <b>resilience</b>: the web keeps working when some species decline. But complex webs are <b>not automatically stable</b>."},
+   {"t":"fill","q":"Many links and other prey support {resilience}, but complex webs are not automatically {stable}.","extra":["rewiring","natural"]},
+   {"t":"learn","h":"Example: Lake Nakuru in Kenya","b":"Tiny cyanobacteria, mainly Spirulina, make the food. The lesser flamingo and a fish, the soda tilapia, feed on them. The great white pelican eats the tilapia."},
+   {"t":"label","q":"Arrows go from the food to the eater. Who sits where?","art":"nakuru","spots":[["Cyanobacteria",50,86],["Lesser flamingo",24.4,45],["Soda tilapia",66.6,51],["Great white pelican",78.1,14]],"why":"Only the tilapia is eaten by the next one, the pelican."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"A species with a much bigger effect than its biomass suggests is a … species.","a":"keystone","alt":["keystone species","key stone"],"hint":"Named after the top stone of an arch."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Hub","Species with many links"],["Interaction strength","How strongly one species affects another"],["Resilience","The web keeps working after losses"],["Module","Cluster with many links inside"]]},
+   {"t":"type","q":"The number of links of a species is its …","a":"degree","hint":"The same word is used for temperature."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Degree is the number of links of a species",0],["Keystone species are always the most abundant",1],["Modules have more links inside than to the outside",0],["Introduced species can rewire a food web",0],["Complex webs are always stable",1],["Motifs are small patterns that repeat",0]],"why":"Complexity supports resilience, but it is no guarantee."},
+   {"t":"type","q":"Who interacts with whom changes over time. This is called network …","a":"rewiring","alt":["re-wiring","network rewiring"],"hint":"Think of cables that get new connections."},
+   {"t":"sort","q":"What causes the change in the web?","bins":["Natural","Human"],"items":[["Seasons",0],["Land-use change",1],["Evolution",0],["Species introductions",1]]},
+   {"t":"order","q":"Build a food chain of Lake Nakuru, from the bottom up.","items":["Cyanobacteria","Soda tilapia","Great white pelican"]}
+  ]}
+ ]
+}

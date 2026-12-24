@@ -1,0 +1,45 @@
+{
+ "id": "u04",
+ "title": "When small is dangerous",
+ "big": "In a small population each individual can do worse, and that can push the population to extinction.",
+ "words": {
+  "compete": "To try to get the same thing that others also want.",
+  "hurt": "To do harm.",
+  "limit": "A line or number that marks a border.",
+  "newcomers": "Those who have just arrived.",
+  "save": "To keep from being lost.",
+  "saved": "Kept from being lost.",
+  "someone": "A person.",
+  "worse": "Less good."
+ },
+ "art": {
+  "growth": "<svg viewBox='0 0 320 200'><path d='M40 110 H130 C105 135 80 158 48 168 L40 170 Z' fill='var(--trap-soft)'/><path d='M130 110 C165 70 200 45 240 45 C270 45 290 52 305 60 V110 Z' fill='var(--ok-soft)'/><path d='M40 15 V180' stroke='var(--ink)' stroke-width='2'/><path d='M40 110 H308' stroke='var(--ink)' stroke-width='2'/><path d='M45 169 C80 158 105 135 130 110 C165 70 200 45 240 45 C270 45 290 52 305 60' fill='none' stroke='var(--acc)' stroke-width='4'/><text x='26' y='115' font-size='13' fill='var(--ink)'>0</text><text x='48' y='24' font-size='12' fill='var(--mute)'>growth per individual</text><text x='205' y='128' font-size='12' fill='var(--mute)'>population size</text></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Too few neighbours","src":"Symposium group 2; glossary 3a", "items": [
+   {"t":"learn","h":"The Allee effect","b":"Neighbours are competitors, but also partners. In an <b>Allee effect</b>, the smaller the population, the lower the chance of each individual to survive or reproduce."},
+   {"t":"fill","q":"In an Allee effect, when a population gets small, each individual has a {lower} chance to survive or {reproduce}.","extra":["higher","compete"]},
+   {"t":"learn","h":"What neighbours are good for","pts":[["Mates","sea urchins need others close by to breed"],["Safety","marmots are safer together"],["Teamwork","African wild dogs hunt and raise pups together"]]},
+   {"t":"match","q":"Match the animal with what it loses when neighbours are few.","pairs":[["Sea urchins","Mates"],["Marmots","Safety"],["African wild dogs","Teamwork"]]},
+   {"t":"learn","h":"Component or demographic","b":"Fitness is how well an individual survives and reproduces.","pts":[["Component","<b>one</b> part of fitness drops, such as pup survival"],["Demographic","growth per individual of the <b>whole</b> population drops"]]},
+   {"t":"sort","q":"Which Allee effect is it?","bins":["Component","Demographic"],"items":[["Fewer wild dog pups survive in small packs",0],["The whole marmot population grows more slowly when small",1],["Only the chance to find a mate drops",0],["Overall fitness in the population drops",1],["One measured part of fitness drops",0]],"why":"Component means one part. Demographic means the whole population."}
+  ]},
+  {"id":"l2","title":"Strong, weak and rescued","src":"Symposium group 2 (Stephens et al. 1999, Muir et al. 2024); glossary 3b, 3c", "items": [
+   {"t":"learn","h":"Strong or weak","b":"A threshold is a critical limit.","pts":[["Strong","has a threshold. Below it more die than are born, so extinction is likely."],["Weak","growth is slower at low numbers, but there is no hard threshold."]]},
+   {"t":"label","q":"This curve shows a strong Allee effect. Tap the right place.","art":"growth","spots":[["Threshold",40.6,55],["More die than are born",19,66],["More are born than die",70,38]],"why":"Left of the threshold growth is below zero, so the population shrinks."},
+   {"t":"sort","q":"Strong or weak Allee effect?","bins":["Strong","Weak"],"items":[["There is a critical limit",0],["It can still recover from very low numbers",1],["Below about 107 males, gypsy moth colonies shrink",0],["Growth is slower, but there is no hard limit",1],["Below the limit extinction is likely",0]]},
+   {"t":"learn","h":"The rescue effect","b":"Immigrants are individuals that arrive from other populations. In the <b>rescue effect</b> they prevent or delay local extinction. It needs connected habitat patches."},
+   {"t":"pick","q":"Which small population can be saved by the rescue effect?","a":"One that is linked to other populations","w":["One that lives alone on a far island","One that has lost all its neighbours"],"why":"Without connected patches no immigrants arrive."},
+   {"t":"learn","h":"The answer of group 2","b":"Allee effects are not a curiosity but a <b>fundamental driver</b> for small, declining and harvested populations. Stephens et al. 1999 defined the terms. Muir et al. 2024 combined 62 experimental studies in a meta-analysis."},
+   {"t":"lie","q":"Find the false statement.","true":["Stephens et al. 1999 defined the terms","Muir et al. 2024 is a meta-analysis","Allee effects matter for harvested populations"],"lie":"Allee effects are only a curiosity","why":"Group 2 calls them a fundamental driver of small, declining and harvested populations."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Immigrants prevent local extinction. This is the … effect.","a":"rescue","alt":["rescue effect"],"hint":"Someone comes to help."},
+   {"t":"type","q":"The smaller the population, the worse each individual does. Whose name does this effect have?","a":"Allee","alt":["Allee effect","W. C. Allee"],"hint":"It starts with A."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Component Allee effect","One part of fitness drops"],["Demographic Allee effect","Growth of the whole population drops"],["Weak Allee effect","Slower growth, no hard limit"],["Rescue effect","Newcomers save a population"]]},
+   {"t":"type","q":"Which limit does a strong Allee effect have, but a weak one does not?","a":"threshold","alt":["a threshold","threshold density","critical threshold"],"hint":"Below it, the population shrinks."},
+   {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["A strong Allee effect has a threshold",0],["A weak Allee effect always ends in extinction",1],["A component Allee effect is about one part of fitness",0],["Allee effects mean that crowding always hurts",1],["Below the threshold growth is negative",0],["Immigrants can delay local extinction",0]],"why":"With a weak effect recovery is possible. Allee effects show that too few neighbours can hurt."},
+   {"t":"sort","q":"Which Allee effect?","bins":["Component","Demographic"],"items":[["Pup survival rises with pack size",0],["Growth per individual of the whole population drops",1],["Finding a mate gets harder",0],["Overall fitness rises with population density",1]]}
+  ]}
+ ]
+}

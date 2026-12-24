@@ -1,0 +1,44 @@
+{
+ "id": "u10",
+ "title": "What drives the crisis",
+ "big": "Human pressures push wild species back. Even the weight of life on Earth shows it.",
+ "words": {
+  "crisis": "A very bad situation.",
+  "emissions": "Gases or other things that are let out into the air.",
+  "given": "Here: shown, written.",
+  "influence": "An effect on something.",
+  "reallocation": "Sharing something out in a new way.",
+  "society": "All people living together, with their rules.",
+  "square": "A shape with four equal sides.",
+  "themselves": "Here: directly, on their own."
+ },
+ "art": {
+  "squares": "<svg viewBox='0 0 320 200'><path d='M5 182 H315' stroke='var(--line)' stroke-width='2'/><rect x='12' y='40' width='141' height='141' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='2'/><rect x='185' y='125' width='56' height='56' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='2'/><rect x='280' y='171.5' width='9.5' height='9.5' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='2'/><path d='M285 166 V128' stroke='var(--mute)' stroke-width='1.5' stroke-dasharray='4 3'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Direct and indirect","src":"Symposium group 8 (Jaureguiberry et al.); glossary 8a, 8b", "items": [
+   {"t":"learn","h":"The biodiversity crisis","b":"Species, populations and whole ecosystems decline all over the world, and humans drive it. Five causes: habitat change, exploitation (such as hunting and fishing), climate change, pollution and invasions of introduced species."},
+   {"t":"lie","q":"Find the false statement about the biodiversity crisis.","true":["Habitat change is one of its causes","Invasions of introduced species are one of its causes"],"lie":"It is a natural cycle without human influence","why":"Humans drive the crisis."},
+   {"t":"learn","h":"Direct or indirect?","b":"A driver is a cause.","pts":[["Direct drivers","pressures that change ecosystems at once: habitat conversion, harvesting, pollution, introductions, greenhouse gases"],["Indirect drivers","what stands behind them: society, economy, population, technology, institutions"]]},
+   {"t":"sort","q":"Direct or indirect driver?","bins":["Direct","Indirect"],"items":[["Habitat conversion",0],["Economic policy",1],["Harvesting",0],["Population growth",1],["Pollution",0],["New technology",1],["Greenhouse-gas emissions",0],["Species introductions",0]],"why":"Direct drivers touch nature itself. Indirect drivers work through people and society."},
+   {"t":"learn","h":"A big comparison","b":"Jaureguiberry et al. compared the direct drivers in three realms: land, fresh water and sea. They screened <b>45,162</b> studies and kept <b>154</b>."},
+   {"t":"fill","q":"The authors kept {154} studies. The three realms are land, {fresh water} and sea.","extra":["1,540","the air"]}
+  ]},
+  {"id":"l2","title":"Weighing all life","src":"Symposium group 8 (Bar-On et al. 2018); glossary 8c", "items": [
+   {"t":"learn","h":"Who weighs the most?","b":"Bar-On et al. 2018 estimated the <b>biomass</b> (total mass) of all life. The unit is the gigaton of carbon, Gt C. Plants have about 450, bacteria about 70, animals only about 2."},
+   {"t":"label","q":"Each square shows the biomass of one group. Tap the right one.","art":"squares","spots":[["Plants",25.8,55],["Bacteria",66.6,76.5],["Animals",89,58]]},
+   {"t":"learn","h":"Biomass has moved","b":"<b>Biomass reallocation</b>: the mass of vertebrates has shifted from wild species to people and their animals. Livestock 0.1 Gt C, humans 0.06, wild mammals 0.007, wild birds 0.002."},
+   {"t":"order","q":"Order by total biomass, the heaviest first.","items":["Livestock","Humans","Wild mammals","Wild birds"],"why":"0.1, then 0.06, then 0.007, then 0.002 Gt C."},
+   {"t":"learn","h":"What was lost","b":"Humans changed the numbers a lot. The biomass of wild mammals fell by about <b>82.5 %</b>. The biomass of plants fell by about <b>50 %</b>."},
+   {"t":"fill","q":"Wild mammals lost about {82.5} % of their biomass, plants about {50} %.","extra":["8.5","5"]}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"type","q":"Which group has most of the biomass on Earth?","a":"plants","alt":["plant","the plants"],"hint":"About 450 Gt C."},
+   {"t":"sort","q":"True or false?","bins":["True","False"],"items":[["Livestock weigh more than all wild mammals",0],["Animals make up about half of all biomass",1],["Biomass is given in gigatons of carbon",0],["Wild birds weigh more than humans",1],["The biomass of wild mammals has grown",1]],"why":"Animals have only about 2 Gt C. Wild mammals lost about 82.5 %."},
+   {"t":"type","q":"Social and economic processes behind the pressures are … drivers.","a":"indirect","alt":["indirect drivers","in-direct"],"hint":"They do not touch nature themselves."},
+   {"t":"sort","q":"Sort like in the exam. Which ones are DIRECT drivers?","bins":["Belongs","Does not belong"],"items":[["Habitat conversion",0],["Population growth",1],["Harvesting",0],["Pollution",0],["Economic policy",1],["Species introductions",0]],"why":"Population growth and economic policy are indirect drivers."},
+   {"t":"type","q":"The mass of vertebrates moved from wild species to humans and livestock. This is biomass …","a":"reallocation","alt":["re-allocation","biomass reallocation"],"hint":"Re, then a word for giving out shares."},
+   {"t":"match","q":"Match the number with its meaning.","pairs":[["450 Gt C","Plants"],["70 Gt C","Bacteria"],["2 Gt C","Animals"],["154","Studies kept by Jaureguiberry et al."]]}
+  ]}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Zoology Hub",
+ "code": "ZEX109E",
+ "subtitle": "ČZU Prague · Zoology",
+ "intro": "Zoology (ZEX109E) at ČZU Prague. Everything for the tests and the exam is in Exam mode: small steps from zero, vertebrates first, then invertebrates.",
+ "footer": "Built from the ZEX109E course material (ČZU Prague). If anything here disagrees with the slides, the slides win.",
+ "testsCard": false,
+ "exam": {
+  "n": 20,
+  "min": 20
+ },
+ "grades": [
+  [
+   90,
+   "Excellent (18 to 20)"
+  ],
+  [
+   75,
+   "Very good (15 to 17)"
+  ],
+  [
+   60,
+   "Good (12 to 14)"
+  ],
+  [
+   0,
+   "Failed (11 or less)"
+  ]
+ ],
+ "lectures": []
+}

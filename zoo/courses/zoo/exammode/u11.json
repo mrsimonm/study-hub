@@ -1,0 +1,723 @@
+{
+ "id": "u11",
+ "title": "Insects that grow step by step",
+ "big": "No pupa here. The young look more like the adults with every moult.",
+ "words": {
+  "ephemeroptera": "An order of insects.",
+  "plecoptera": "An order of insects.",
+  "blattodea": "An order of insects.",
+  "mantodea": "An order of insects.",
+  "dermaptera": "An order of insects.",
+  "orthoptera": "An order of insects.",
+  "hemiptera": "An order of insects.",
+  "paleoptera": "One of the two big groups of winged insects.",
+  "neoptera": "One of the two big groups of winged insects.",
+  "zygoptera": "A suborder of insects.",
+  "anisoptera": "A suborder of insects.",
+  "ensifera": "A suborder of insects.",
+  "caelifera": "A suborder of insects.",
+  "anoplura": "A suborder of insects.",
+  "sternorrhyncha": "A suborder of insects.",
+  "auchenorrhyncha": "A suborder of insects.",
+  "heteroptera": "A suborder of insects.",
+  "aphidoidea": "A superfamily of insects.",
+  "coccoidea": "A superfamily of insects.",
+  "suborder": "A group just below an order.",
+  "moult": "To throw off the old outer layer and grow a new one.",
+  "front": "The side that points forward.",
+  "rear": "The back end.",
+  "beetle": "A common insect, such as the ladybird.",
+  "mayfly": "An insect that lives near water.",
+  "mayflies": "An insect that lives near water.",
+  "stonefly": "An insect that lives near water.",
+  "dragonfly": "An insect that lives near water.",
+  "dragonflies": "An insect that lives near water.",
+  "damselfly": "An insect that lives near water.",
+  "damselflies": "An insect that lives near water.",
+  "cockroach": "A flat brown insect, sometimes found in houses.",
+  "mantis": "A large insect that waits for prey.",
+  "earwigs": "Small brown insects, common in gardens.",
+  "cricket": "An insect that sings at night.",
+  "grasshopper": "An insect of meadows that jumps well.",
+  "locust": "A large insect that can form huge swarms.",
+  "aphid": "A tiny insect found on plants.",
+  "cicada": "An insect known for its loud song.",
+  "true bug": "A kind of insect, such as the firebug.",
+  "true bugs": "A kind of insect, such as the firebug.",
+  "louse": "A tiny insect that lives in hair.",
+  "lice": "A tiny insect that lives in hair.",
+  "tips": "The far ends.",
+  "cocoon": "A case that protects eggs or young.",
+  "female": "The animal that lays the eggs.",
+  "eggs": "The first stage in the life of most animals.",
+  "gills": "Organs of many water animals.",
+  "host": "An animal that a parasite lives on or in.",
+  "antennae": "A feeler on the head.",
+  "claw": "A sharp or gripping end of a limb.",
+  "claws": "A sharp or gripping end of a limb.",
+  "abdomen": "The rear part of the body.",
+  "thorax": "The body part just behind the head.",
+  "shield": "A wide, hard cover.",
+  "pincers": "Two parts that close to grab something.",
+  "iso": "A Greek word part. It means equal.",
+  "furca": "A part of a springtail.",
+  "wing": "A body part used for flying.",
+  "wings": "A body part used for flying.",
+  "jumping": "Moving by leaps.",
+  "threads": "Long, thin parts.",
+  "thread": "Long, thin parts.",
+  "nymph": "A stage in the life of some insects.",
+  "imago": "A stage in the life of some insects.",
+  "subimago": "A stage in the life of some insects.",
+  "buds": "Small beginnings of a new part.",
+  "tegmina": "A kind of insect front wing.",
+  "ootheca": "A thing that some insects make.",
+  "ovipositor": "The tube that a female insect lays eggs with.",
+  "pronotum": "A plate on the back of an insect.",
+  "scutellum": "A plate on the back of an insect.",
+  "beak": "A long, thin mouthpart.",
+  "chew": "Cuts and grinds food.",
+  "chews": "Cuts and grinds food.",
+  "pierce": "Makes a small hole.",
+  "pierces": "Makes a small hole.",
+  "suck": "Pulls in liquid.",
+  "sucks": "Pulls in liquid.",
+  "grasping": "Made for grabbing and holding.",
+  "grip": "To hold tight.",
+  "hair": "Thin threads that grow on skin.",
+  "leathery": "Tough, like leather.",
+  "hind": "At the back.",
+  "wider": "More broad.",
+  "bulging": "Sticking out.",
+  "clothes": "Things that people wear.",
+  "honeydew": "A sweet liquid.",
+  "lays": "Puts down eggs.",
+  "sword": "A long, sharp blade.",
+  "chest": "The front of the body, below the neck.",
+  "nose": "The part of the face used to smell.",
+  "paleo": "A Greek word part. It means old.",
+  "neo": "A Greek word part. It means new.",
+  "ensis": "A Latin word. It means sword.",
+  "sternum": "The Latin word for chest.",
+  "rhynchos": "A Greek word. It means nose."
+ },
+ "art": {
+  "odonata": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M70 62 C52 90 40 140 48 176 C58 170 68 110 76 66 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M82 62 C100 90 112 140 104 176 C94 170 84 110 76 66 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M73 70 L79 70 L80 188 L72 188 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='76' cy='54' rx='11' ry='17' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M58 28 H94' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='54' cy='28' rx='9' ry='10' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='98' cy='28' rx='9' ry='10' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='76' cy='28' rx='9' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M236 62 C206 44 176 44 166 54 C170 68 206 74 236 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 62 C270 44 300 44 310 54 C306 68 270 74 240 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M236 74 C210 72 178 82 172 98 C184 116 222 112 236 86 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 74 C266 72 298 82 304 98 C292 116 254 112 240 86 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M228 80 L248 80 L246 186 L230 186 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='238' cy='66' rx='14' ry='20' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='227' cy='34' rx='13' ry='13' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='249' cy='34' rx='13' ry='13' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M138 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>",
+  "bug": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M150 26 C128 18 112 14 96 22 L84 36 M170 26 C192 18 208 14 224 22 L236 36' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M112 70 L88 64.4 L72 56' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M208 70 L232 64.4 L248 56' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M108 100 L81.6 103.2 L64 108' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M212 100 L238.4 103.2 L256 108' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M116 130 L92 143.6 L76 164' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M204 130 L228 143.6 L244 164' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M106 74 C96 130 118 190 160 194 C202 190 224 130 214 74 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M108 74 C102 104 110 130 122 146 L160 128 L160 74 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M212 74 C218 104 210 130 198 146 L160 128 L160 74 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M122 146 C130 172 146 186 160 188 C174 186 190 172 198 146 L160 128 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M160 130 V186 M144 142 L148 176 M176 142 L172 176' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M128 74 L192 74 L160 132 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M96 66 L132 38 L188 38 L224 66 L212 76 L108 76 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M138 38 C138 18 182 18 182 38 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='141' cy='30' r='3' fill='var(--ink)'/><circle cx='179' cy='30' r='3' fill='var(--ink)'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Mayflies, dragonflies, stoneflies",
+   "src": "Lecture 6, pages 7-22; Seminar 6, slides 2-11",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Growing in steps",
+     "b": "The young insect is a <b>nymph</b>. With each moult it looks more like the adult. Wings grow a little each time. The adult is called the <b>imago</b>. There is <b>no pupa</b>."
+    },
+    {
+     "t": "order",
+     "q": "Put the life of a grasshopper in order.",
+     "items": [
+      "Egg",
+      "Nymph without wings",
+      "Nymph with small wing buds",
+      "Imago with full wings"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Can it fold its wings?",
+     "pts": [
+      [
+       "Paleoptera",
+       "Cannot fold the wings flat on the abdomen. Mayflies and dragonflies."
+      ],
+      [
+       "Neoptera",
+       "Can fold them on the abdomen. All other winged insects."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Paleoptera or Neoptera?",
+     "bins": [
+      "Paleoptera",
+      "Neoptera"
+     ],
+     "items": [
+      [
+       "Mayfly",
+       0
+      ],
+      [
+       "Cockroach",
+       1
+      ],
+      [
+       "Dragonfly",
+       0
+      ],
+      [
+       "Beetle",
+       1
+      ],
+      [
+       "Folds its wings on the abdomen",
+       1
+      ]
+     ],
+     "why": "Paleo means old. Neo means new."
+    },
+    {
+     "t": "learn",
+     "h": "Mayfly or stonefly?",
+     "pts": [
+      [
+       "Ephemeroptera",
+       "Mayflies. Nymph: 3 tail threads, gills on the abdomen. Winged <b>subimago</b> stage before the adult."
+      ],
+      [
+       "Plecoptera",
+       "Stoneflies. Nymph: 2 tail threads, gills near the legs. Adult wings lie flat."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Mayfly or stonefly?",
+     "bins": [
+      "Ephemeroptera",
+      "Plecoptera"
+     ],
+     "items": [
+      [
+       "Nymph with three tail threads",
+       0
+      ],
+      [
+       "Wings lie flat on the back",
+       1
+      ],
+      [
+       "Gills near the legs",
+       1
+      ],
+      [
+       "Has a subimago",
+       0
+      ],
+      [
+       "Nymph with two tail threads",
+       1
+      ],
+      [
+       "Gills on the abdomen",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two suborders of Odonata",
+     "b": "Their nymphs live in water and grab prey with a folding lip, the <b>mask</b>.",
+     "pts": [
+      [
+       "Zygoptera",
+       "Damselflies. Eyes far apart. Wings held along the slim body."
+      ],
+      [
+       "Anisoptera",
+       "Dragonflies. Eyes close or touching. Wings held out, hind wings wider."
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the eyes and wings. Tap the right insect.",
+     "art": "odonata",
+     "spots": [
+      [
+       "Zygoptera",
+       23.8,
+       50
+      ],
+      [
+       "Anisoptera",
+       74.4,
+       50
+      ]
+     ],
+     "why": "An iso means not equal: the hind wings are wider."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Chewers: cockroaches to grasshoppers",
+   "src": "Lecture 6, pages 23-37; Seminar 6, slides 10-16",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three easy orders",
+     "pts": [
+      [
+       "Blattodea",
+       "Cockroaches. Flat body, head hidden under a big shield (pronotum)."
+      ],
+      [
+       "Mantodea",
+       "Mantises. Grasping front legs, long first thorax segment."
+      ],
+      [
+       "Dermaptera",
+       "Earwigs. Very short front wings, pincers at the rear."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which order is it?",
+     "bins": [
+      "Blattodea",
+      "Mantodea",
+      "Dermaptera"
+     ],
+     "items": [
+      [
+       "Pincers at the rear",
+       2
+      ],
+      [
+       "Grasping front legs",
+       1
+      ],
+      [
+       "Head hidden under a shield",
+       0
+      ],
+      [
+       "Long first thorax segment",
+       1
+      ],
+      [
+       "Very short front wings",
+       2
+      ],
+      [
+       "Flat body with a big pronotum",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Leather wings and egg cases",
+     "b": "Mayflies and dragonflies have thin, clear wings. Cockroaches and mantises have leathery front wings, the <b>tegmina</b>, which protect the hind wings. They lay their eggs in a case, the <b>ootheca</b>."
+    },
+    {
+     "t": "fill",
+     "q": "The leathery front wings are called {tegmina}. A cockroach lays its eggs in a case, the {ootheca}.",
+     "extra": [
+      "furca",
+      "cocoon"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two suborders of jumpers",
+     "b": "Orthoptera have jumping hind legs.",
+     "pts": [
+      [
+       "Ensifera",
+       "Crickets. Long antennae, sword-like ovipositor (egg-laying tube). Ears on the front legs."
+      ],
+      [
+       "Caelifera",
+       "Grasshoppers, locusts. Short antennae, short ovipositor. Ears on the abdomen."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Ensifera or Caelifera?",
+     "bins": [
+      "Ensifera",
+      "Caelifera"
+     ],
+     "items": [
+      [
+       "Short antennae",
+       1
+      ],
+      [
+       "Sword-like ovipositor",
+       0
+      ],
+      [
+       "Ears on the front legs",
+       0
+      ],
+      [
+       "Locust",
+       1
+      ],
+      [
+       "Cricket",
+       0
+      ],
+      [
+       "Ears on the abdomen",
+       1
+      ],
+      [
+       "Long antennae",
+       0
+      ]
+     ],
+     "why": "Ensis means sword."
+    },
+    {
+     "t": "pick",
+     "q": "It has jumping hind legs and antennae longer than its body. What do you write?",
+     "a": "Ensifera",
+     "w": [
+      "Caelifera",
+      "Orthoptera",
+      "Mantodea"
+     ],
+     "why": "Orthoptera is true but not the lowest name on the test list."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Suckers: lice and bugs",
+   "src": "Lecture 6, pages 38-59; Seminar 6, slides 17-24",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Chew or pierce?",
+     "pts": [
+      [
+       "Polyneoptera",
+       "Chewing mouthparts. Stoneflies, cockroaches, mantises, grasshoppers, earwigs."
+      ],
+      [
+       "Paraneoptera",
+       "Mostly piercing and sucking mouthparts. Lice, aphids, cicadas, true bugs."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Does it chew, or pierce and suck?",
+     "bins": [
+      "Chews",
+      "Pierces and sucks"
+     ],
+     "items": [
+      [
+       "Cockroach",
+       0
+      ],
+      [
+       "Aphid",
+       1
+      ],
+      [
+       "Mantis",
+       0
+      ],
+      [
+       "True bug",
+       1
+      ],
+      [
+       "Stonefly",
+       0
+      ],
+      [
+       "Head louse",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Sucking lice",
+     "b": "<b>Anoplura</b> are lice that suck the blood of <b>mammals only</b>. They have no wings. Strong claws on the legs grip the hair. They can spread diseases such as typhus."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Anoplura live only on mammals",
+      "Anoplura grip hair with strong claws"
+     ],
+     "lie": "Anoplura fly from host to host",
+     "why": "Lice have no wings. They stay in the hair or clothes."
+    },
+    {
+     "t": "learn",
+     "h": "Where does the beak start?",
+     "b": "The three suborders of Hemiptera have a sucking beak.",
+     "pts": [
+      [
+       "Sternorrhyncha",
+       "Between the front legs. Aphids."
+      ],
+      [
+       "Auchenorrhyncha",
+       "At the neck. Wings like a roof. Cicadas."
+      ],
+      [
+       "Heteroptera",
+       "At the front of the head. True bugs."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which suborder of Hemiptera?",
+     "bins": [
+      "Sternorrhyncha",
+      "Auchenorrhyncha",
+      "Heteroptera"
+     ],
+     "items": [
+      [
+       "Cicada",
+       1
+      ],
+      [
+       "Beak from the front of the head",
+       2
+      ],
+      [
+       "Beak between the front legs",
+       0
+      ],
+      [
+       "Aphid",
+       0
+      ],
+      [
+       "Beak from the neck",
+       1
+      ],
+      [
+       "True bug",
+       2
+      ]
+     ],
+     "why": "Sternum is the chest. Rhynchos means nose."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Aphids, cicadas and true bugs",
+   "src": "Lecture 6, pages 54-64; Seminar 6, slides 18-25",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Aphid or scale insect?",
+     "pts": [
+      [
+       "Aphidoidea",
+       "Aphids. Two little tubes (siphunculi) on the abdomen. Long antennae. Make honeydew."
+      ],
+      [
+       "Coccoidea",
+       "Scale insects. Female wingless, sits under a wax shield. Tiny male with 1 pair of wings."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Aphid or scale insect?",
+     "bins": [
+      "Aphidoidea",
+      "Coccoidea"
+     ],
+     "items": [
+      [
+       "Two little tubes on the abdomen",
+       0
+      ],
+      [
+       "Female under a wax shield",
+       1
+      ],
+      [
+       "Makes honeydew",
+       0
+      ],
+      [
+       "Male with one pair of wings",
+       1
+      ],
+      [
+       "Long antennae",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The cicada look",
+     "b": "<b>Auchenorrhyncha</b> (cicadas, leafhoppers) have very <b>short antennae</b> that end in a hair. The eyes bulge. The wings are held like a <b>roof</b>. Many jump, and male cicadas sing."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Cicadas hold their wings like a roof",
+      "Cicadas have bulging eyes"
+     ],
+     "lie": "Cicadas have very long antennae",
+     "why": "Their antennae are very short and end in a hair."
+    },
+    {
+     "t": "learn",
+     "h": "Half and half wings",
+     "b": "The front wing of a true bug (Heteroptera) is a <b>hemelytron</b>: the base is <b>leathery</b>, the tip is <b>thin and clear</b>. Between the wings lies a big triangle, the <b>scutellum</b>. In front of it is the <b>pronotum</b>."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right part of this true bug.",
+     "art": "bug",
+     "spots": [
+      [
+       "Pronotum",
+       50,
+       28
+      ],
+      [
+       "Scutellum",
+       50,
+       47
+      ],
+      [
+       "Leathery part of the wing",
+       36.9,
+       58
+      ],
+      [
+       "Thin tip of the wing",
+       50,
+       83
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Type the order of mayflies.",
+     "a": "Ephemeroptera"
+    },
+    {
+     "t": "sort",
+     "q": "What is the front wing like?",
+     "bins": [
+      "Leathery",
+      "Half leathery, half thin",
+      "Thin and clear"
+     ],
+     "items": [
+      [
+       "Cockroach",
+       0
+      ],
+      [
+       "True bug",
+       1
+      ],
+      [
+       "Dragonfly",
+       2
+      ],
+      [
+       "Mantis",
+       0
+      ],
+      [
+       "Mayfly",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the order of earwigs.",
+     "a": "Dermaptera"
+    },
+    {
+     "t": "match",
+     "q": "Match the group and its feature.",
+     "pairs": [
+      [
+       "Mantodea",
+       "Grasping front legs"
+      ],
+      [
+       "Ensifera",
+       "Sword-like ovipositor"
+      ],
+      [
+       "Aphidoidea",
+       "Two tubes on the abdomen"
+      ],
+      [
+       "Anoplura",
+       "Claws that grip hair"
+      ],
+      [
+       "Coccoidea",
+       "Wax shield"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the suborder of true bugs.",
+     "a": "Heteroptera"
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Stonefly nymphs have two tail threads",
+      "A nymph looks more like the adult after each moult"
+     ],
+     "lie": "Damselflies have eyes that touch",
+     "why": "Damselflies (Zygoptera) have eyes far apart. Dragonflies have eyes close together."
+    },
+    {
+     "t": "type",
+     "q": "Type the suborder of locusts and other grasshoppers with short antennae.",
+     "a": "Caelifera"
+    },
+    {
+     "t": "pick",
+     "q": "The nymph has three tail threads and gills on the abdomen. What is it?",
+     "a": "Mayfly",
+     "w": [
+      "Stonefly",
+      "Dragonfly",
+      "Cockroach"
+     ]
+    }
+   ]
+  }
+ ]
+}

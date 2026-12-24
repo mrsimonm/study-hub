@@ -26,7 +26,7 @@ Older methods (each with limitations):
 1. **Limited DNA data**: metabarcoding and sequencing reveal far more diversity.
 2. **Cryptic diversity**: e.g. *Loxodonta africana* vs *L. cyclotis* (two elephant species).
 3. **Prokaryotes underestimated**: currently 2.2–4.3 million OTUs; they may be a major driver of total richness.
-4. **Assumption of stagnation** is wrong: >700 new genera are described each year.
+4. **Assumption of stagnation** is wrong: >700 new genera are described each year (from another Wiens paper, *Global biodiversity and the expanding Tree of Life*).
 
 Why count at all? To locate small-ranged, threatened species, to calculate extinction rates, to track climate change, and for education.
 

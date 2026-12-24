@@ -1,0 +1,760 @@
+{
+ "id": "u12",
+ "title": "Insects that rebuild themselves",
+ "big": "Egg, larva, pupa, adult. Beetles, flies, butterflies, wasps and their relatives.",
+ "words": {
+  "plecoptera": "An order of insects.",
+  "neuroptera": "An order of insects.",
+  "megaloptera": "An order of insects.",
+  "raphidioptera": "An order of insects.",
+  "coleoptera": "An order of insects.",
+  "mecoptera": "An order of insects.",
+  "diptera": "An order of insects.",
+  "siphonaptera": "An order of insects.",
+  "trichoptera": "An order of insects.",
+  "lepidoptera": "An order of insects.",
+  "hymenopteran": "An insect of the order Hymenoptera.",
+  "anoplura": "A suborder of insects.",
+  "adephaga": "A suborder of insects.",
+  "polyphaga": "A suborder of insects.",
+  "nematocera": "A suborder of insects.",
+  "brachycera": "A suborder of insects.",
+  "symphyta": "A suborder of insects.",
+  "apocrita": "A suborder of insects.",
+  "suborder": "A group just below an order.",
+  "di": "A Greek word part. It means double.",
+  "front": "The side that points forward.",
+  "scorpion": "A hunter of warm, dry places.",
+  "beetle": "A common insect, such as the ladybird.",
+  "caddisfly": "An insect that lives near water.",
+  "caddisflies": "An insect that lives near water.",
+  "cockroach": "A flat brown insect, sometimes found in houses.",
+  "grasshopper": "An insect of meadows that jumps well.",
+  "true bug": "A kind of insect, such as the firebug.",
+  "true bugs": "A kind of insect, such as the firebug.",
+  "louse": "A tiny insect that lives in hair.",
+  "lice": "A tiny insect that lives in hair.",
+  "flea": "A tiny insect that lives in fur.",
+  "mosquito": "A thin insect that can suck blood.",
+  "crane fly": "A thin insect with very long legs.",
+  "flies": "Common insects such as the house fly.",
+  "hoverfly": "An insect that can hover at flowers.",
+  "scorpionfly": "A harmless insect with a scary tail.",
+  "butterfly": "A colourful insect that visits flowers.",
+  "caterpillar": "The worm-like young stage of a moth or butterfly.",
+  "wasp": "An insect related to bees.",
+  "sawfly": "An insect related to bees.",
+  "sawflies": "An insect related to bees.",
+  "antlion": "An insect whose young stage digs pits in sand.",
+  "ladybird": "A small round beetle, often red with black spots.",
+  "weevil": "A beetle with a long snout.",
+  "scarab": "A stout, heavy beetle.",
+  "tiger beetle": "A fast beetle of open ground.",
+  "stings": "Hurts with a poison.",
+  "needle": "Thin, pointed pieces.",
+  "coiled": "Wound round in a spiral.",
+  "female": "The animal that lays the eggs.",
+  "eggs": "The first stage in the life of most animals.",
+  "poly": "A Greek word part. It means many.",
+  "gills": "Organs of many water animals.",
+  "larva": "A stage in the life of some insects.",
+  "larvae": "Young insects of some orders.",
+  "hooks": "Curved, pointed parts.",
+  "antennae": "A feeler on the head.",
+  "claw": "A sharp or gripping end of a limb.",
+  "claws": "A sharp or gripping end of a limb.",
+  "abdomen": "The rear part of the body.",
+  "sting": "A sharp point that can inject poison.",
+  "waist": "The narrow middle of a body.",
+  "mouthpart": "A part of the mouth of an insect.",
+  "mouthparts": "A part of the mouth of an insect.",
+  "wing": "A body part used for flying.",
+  "wings": "A body part used for flying.",
+  "hunter": "An animal that catches other animals.",
+  "hunters": "An animal that catches other animals.",
+  "threads": "Long, thin parts.",
+  "thread": "Long, thin parts.",
+  "nymph": "A stage in the life of some insects.",
+  "imago": "A stage in the life of some insects.",
+  "pupa": "A stage in the life of some insects.",
+  "tegmina": "A kind of insect front wing.",
+  "hemelytra": "A kind of insect front wing.",
+  "elytra": "A kind of insect front wing.",
+  "ovipositor": "The tube that a female insect lays eggs with.",
+  "beak": "A long, thin mouthpart.",
+  "chew": "Cuts and grinds food.",
+  "chews": "Cuts and grinds food.",
+  "sucking": "Pulls in liquid.",
+  "grip": "To hold tight.",
+  "hair": "Thin threads that grow on skin.",
+  "hairy": "Thin threads that grow on skin.",
+  "leathery": "Tough, like leather.",
+  "hind": "At the back.",
+  "halteres": "A small part that some insects have.",
+  "arista": "A small part that some insects have.",
+  "coxae": "The hips of an insect.",
+  "proboscis": "A long, thin mouth tube.",
+  "haustellum": "A sucking or licking mouthpart.",
+  "clubbed": "Thick at the end.",
+  "combs": "Rows of small teeth.",
+  "spines": "Stiff, sharp points.",
+  "veins": "Thin lines that support a wing.",
+  "smoky": "Greyish, not fully clear.",
+  "knobs": "Small round ends.",
+  "balance": "Staying steady without falling.",
+  "became": "Turned into.",
+  "upright": "Standing straight up.",
+  "stung": "Hurt by an animal with a poison point.",
+  "trichos": "A Greek word. It means hair.",
+  "lepidos": "A Greek word. It means scale.",
+  "nema": "A Greek word. It means thread.",
+  "brachys": "A Greek word. It means short.",
+  "pteron": "A Greek word. It means wing."
+ },
+ "art": {
+  "under": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M80 8 C118 8 136 50 136 100 C136 160 110 192 80 192 C50 192 24 160 24 100 C24 50 42 8 80 8 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M30 56 H130' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M25 118 H135 M29 138 H131 M38 158 H122 M52 176 H108' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M25 92 H135' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M44 80 L80 74 L80 122 C68 122 56 104 44 96 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M116 80 L80 74 L80 122 C92 122 104 104 116 96 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 8 C278 8 296 50 296 100 C296 160 270 192 240 192 C210 192 184 160 184 100 C184 50 202 8 240 8 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M190 56 H290' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M185 118 H295 M189 138 H291 M198 158 H282 M212 176 H268' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M185 92 H295' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='222' cy='80' rx='15' ry='8' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(-8 222 80)'/><ellipse cx='258' cy='80' rx='15' ry='8' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(8 258 80)'/><path d='M160 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>",
+  "waist": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M66 46 C44 60 20 96 16 124 C34 122 58 96 70 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M94 46 C116 60 140 96 144 124 C126 122 102 96 90 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='80' cy='24' rx='17' ry='12' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M58 38 C66 32 94 32 102 38 L104 82 C108 120 104 164 80 188 C56 164 52 120 56 82 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M56 82 H104 M54 104 H106 M56 126 H104 M61 148 H99 M70 168 H90' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M72 14 L58 2 M88 14 L102 2' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M226 46 C204 60 180 90 176 114 C194 114 218 90 230 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M254 46 C276 60 300 90 304 114 C286 114 262 90 250 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='240' cy='24' rx='17' ry='12' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='240' cy='58' rx='22' ry='24' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M237 81 H243 L244 104 H236 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M236 104 C206 118 210 160 240 190 C270 160 274 118 244 104 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M219 122 H261 M216 138 H264 M221 156 H259' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M232 14 L218 2 M248 14 L262 2' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "The pupa and the net wings",
+   "src": "Lecture 7, slides 1-9; Seminar 7, slides 2-12",
+   "items": [
+    {
+     "t": "learn",
+     "h": "A complete change",
+     "b": "In <b>Holometabola</b> the young stage is a <b>larva</b>. It looks nothing like the adult. Then comes the <b>pupa</b>, a resting stage that does not eat. Inside it the body is rebuilt into the <b>imago</b>, the adult."
+    },
+    {
+     "t": "order",
+     "q": "Put the life of a butterfly in order.",
+     "items": [
+      "Egg",
+      "Larva",
+      "Pupa",
+      "Imago"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Is there a pupa or not?",
+     "bins": [
+      "With a pupa",
+      "Without a pupa"
+     ],
+     "items": [
+      [
+       "Beetle",
+       0
+      ],
+      [
+       "Grasshopper",
+       1
+      ],
+      [
+       "Butterfly",
+       0
+      ],
+      [
+       "Cockroach",
+       1
+      ],
+      [
+       "Young stage is a nymph",
+       1
+      ],
+      [
+       "Young stage is a larva",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three orders with roof-like wings",
+     "pts": [
+      [
+       "Neuroptera",
+       "Lacewings, antlions. Dense net of veins. Larva has long sucking jaws."
+      ],
+      [
+       "Megaloptera",
+       "Alderflies. Smoky wings, few rough veins. Larva in water, gills on the abdomen."
+      ],
+      [
+       "Raphidioptera",
+       "Snakeflies. Long neck (first thorax segment). Female with a needle-like ovipositor."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which order is it?",
+     "bins": [
+      "Neuroptera",
+      "Megaloptera",
+      "Raphidioptera"
+     ],
+     "items": [
+      [
+       "Long neck",
+       2
+      ],
+      [
+       "Dense net of veins",
+       0
+      ],
+      [
+       "Smoky wings",
+       1
+      ],
+      [
+       "Antlion",
+       0
+      ],
+      [
+       "Larva in water with gills",
+       1
+      ],
+      [
+       "Needle-like ovipositor",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two that look alike",
+     "b": "Alderflies (<b>Megaloptera</b>) and stoneflies (<b>Plecoptera</b>) both sit near water. Look at the resting wings. Megaloptera hold them like a <b>roof</b>. Plecoptera lay them <b>flat</b>."
+    },
+    {
+     "t": "fill",
+     "q": "At rest, the wings of Megaloptera form a {roof}. The wings of Plecoptera lie {flat}.",
+     "extra": [
+      "fan",
+      "upright"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Beetles",
+   "src": "Lecture 7, slides 10-25; Seminar 7, slides 13-18",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Wings turned into armour",
+     "b": "In beetles (order <b>Coleoptera</b>) the front wings are hard cases, the <b>elytra</b>. They cover the thin hind wings. Beetles chew. They are the largest order of insects, about 400,000 species."
+    },
+    {
+     "t": "match",
+     "q": "Match the front wing and its owner.",
+     "pairs": [
+      [
+       "Elytra",
+       "Beetle"
+      ],
+      [
+       "Hemelytra",
+       "True bug"
+      ],
+      [
+       "Tegmina",
+       "Cockroach"
+      ]
+     ],
+     "why": "Elytra are fully hard. Hemelytra are half leathery. Tegmina are leathery."
+    },
+    {
+     "t": "learn",
+     "h": "Two suborders of beetles",
+     "b": "The coxa is the hip. Check the hind ones from below.",
+     "pts": [
+      [
+       "Adephaga",
+       "Hind coxae cut the first abdomen segment in two. Simple antennae. Mostly hunters."
+      ],
+      [
+       "Polyphaga",
+       "First segment stays whole. Antennae often clubbed or fan-like. All kinds of food."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Adephaga or Polyphaga?",
+     "bins": [
+      "Adephaga",
+      "Polyphaga"
+     ],
+     "items": [
+      [
+       "Eats all kinds of food",
+       1
+      ],
+      [
+       "Mostly hunters",
+       0
+      ],
+      [
+       "First segment cut in two",
+       0
+      ],
+      [
+       "First segment stays whole",
+       1
+      ],
+      [
+       "Often clubbed antennae",
+       1
+      ]
+     ],
+     "why": "Poly means many: many kinds of food."
+    },
+    {
+     "t": "label",
+     "q": "Two beetles from below. Tap the right one.",
+     "art": "under",
+     "spots": [
+      [
+       "Adephaga",
+       25,
+       50
+      ],
+      [
+       "Polyphaga",
+       75,
+       53
+      ]
+     ],
+     "why": "On the left the hind coxae cut through the first segment of the abdomen."
+    },
+    {
+     "t": "learn",
+     "h": "Beetles to know",
+     "pts": [
+      [
+       "Adephaga",
+       "Ground beetles, tiger beetles, diving beetles"
+      ],
+      [
+       "Polyphaga",
+       "Ladybirds, scarabs, weevils, rove beetles, carrion beetles and most others"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which suborder of beetles?",
+     "bins": [
+      "Adephaga",
+      "Polyphaga"
+     ],
+     "items": [
+      [
+       "Ladybird",
+       1
+      ],
+      [
+       "Ground beetle",
+       0
+      ],
+      [
+       "Diving beetle",
+       0
+      ],
+      [
+       "Weevil",
+       1
+      ],
+      [
+       "Tiger beetle",
+       0
+      ],
+      [
+       "Scarab",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Flies, fleas and scorpionflies",
+   "src": "Lecture 7, slides 30-43; Seminar 7, slides 19-24",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Flies have two wings",
+     "b": "Flies (order <b>Diptera</b>) have only <b>one pair</b> of wings. The hind pair became <b>halteres</b>, small knobs that keep the balance in flight. Fly larvae have <b>no legs</b>."
+    },
+    {
+     "t": "fill",
+     "q": "Diptera fly with {one} pair of wings. The hind wings became {halteres}. The larvae have no {legs}.",
+     "extra": [
+      "elytra",
+      "two"
+     ],
+     "why": "Di means two and pteron means wing: two wings, one pair."
+    },
+    {
+     "t": "learn",
+     "h": "Long horns, short horns",
+     "pts": [
+      [
+       "Nematocera",
+       "Mosquitoes, crane flies, midges. Long antennae with many segments."
+      ],
+      [
+       "Brachycera",
+       "House flies, horse flies, hoverflies. Short antennae with 3 or 4 segments, often with a bristle (arista)."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Nematocera or Brachycera?",
+     "bins": [
+      "Nematocera",
+      "Brachycera"
+     ],
+     "items": [
+      [
+       "House fly",
+       1
+      ],
+      [
+       "Mosquito",
+       0
+      ],
+      [
+       "Antennae with an arista",
+       1
+      ],
+      [
+       "Long antennae with many segments",
+       0
+      ],
+      [
+       "Crane fly",
+       0
+      ],
+      [
+       "Hoverfly",
+       1
+      ]
+     ],
+     "why": "Nema means thread. Brachys means short."
+    },
+    {
+     "t": "learn",
+     "h": "Fleas and scorpionflies",
+     "pts": [
+      [
+       "Siphonaptera",
+       "Fleas. No wings, flat from the sides, combs of spines, jumping legs."
+      ],
+      [
+       "Mecoptera",
+       "Scorpionflies. Head ends in a long beak that chews. Male has a tail end like a scorpion."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Flea, louse or scorpionfly?",
+     "bins": [
+      "Siphonaptera",
+      "Anoplura",
+      "Mecoptera"
+     ],
+     "items": [
+      [
+       "Jumps with its hind legs",
+       0
+      ],
+      [
+       "Long beak that chews",
+       2
+      ],
+      [
+       "Claws that grip hair",
+       1
+      ],
+      [
+       "Flat from the sides",
+       0
+      ],
+      [
+       "Male tail like a scorpion",
+       2
+      ],
+      [
+       "Combs of spines",
+       0
+      ]
+     ],
+     "why": "Anoplura are the sucking lice. They hold on and do not jump."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Caddisflies, butterflies and wasps",
+   "src": "Lecture 7, slides 44-58; Seminar 7, slides 25-31",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Hairs or scales?",
+     "b": "Both have two pairs of wings.",
+     "pts": [
+      [
+       "Trichoptera",
+       "Caddisflies. Hairy wings, held like a roof. Mouthpart called haustellum. Larva in water, often in a case it builds."
+      ],
+      [
+       "Lepidoptera",
+       "Butterflies, moths. Wings with scales. Coiled proboscis. Larva is a caterpillar."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Caddisfly or butterfly?",
+     "bins": [
+      "Trichoptera",
+      "Lepidoptera"
+     ],
+     "items": [
+      [
+       "Wings with scales",
+       1
+      ],
+      [
+       "Hairy wings",
+       0
+      ],
+      [
+       "Coiled proboscis",
+       1
+      ],
+      [
+       "Larva builds a case in water",
+       0
+      ],
+      [
+       "Larva is a caterpillar",
+       1
+      ],
+      [
+       "Mouthpart called haustellum",
+       0
+      ]
+     ],
+     "why": "Trichos means hair. Lepidos means scale."
+    },
+    {
+     "t": "learn",
+     "h": "Wings that hold hands",
+     "b": "<b>Hymenoptera</b> (wasps, bees, ants, sawflies) have <b>two pairs</b> of clear wings. Tiny hooks join them, so they can look like one pair. They chew or lick their food."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Tiny hooks join the wings of a wasp",
+      "A bee has two pairs of wings"
+     ],
+     "lie": "A wasp has halteres for balance",
+     "why": "Halteres belong to flies. Wasps have two pairs of true wings."
+    },
+    {
+     "t": "learn",
+     "h": "Waist or no waist?",
+     "pts": [
+      [
+       "Symphyta",
+       "Sawflies. No waist, no sting. Larva looks like a caterpillar."
+      ],
+      [
+       "Apocrita",
+       "Wasps, bees, ants. Narrow waist (petiole). Ovipositor often a sting. Larva has no legs."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Symphyta or Apocrita?",
+     "bins": [
+      "Symphyta",
+      "Apocrita"
+     ],
+     "items": [
+      [
+       "Bee",
+       1
+      ],
+      [
+       "No waist",
+       0
+      ],
+      [
+       "Larva like a caterpillar",
+       0
+      ],
+      [
+       "Sting",
+       1
+      ],
+      [
+       "Ant",
+       1
+      ],
+      [
+       "Sawfly",
+       0
+      ],
+      [
+       "Larva without legs",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Look at the waist. Tap the right insect.",
+     "art": "waist",
+     "spots": [
+      [
+       "Symphyta",
+       25,
+       47
+      ],
+      [
+       "Apocrita",
+       75,
+       46
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Type the order of fleas.",
+     "a": "Siphonaptera"
+    },
+    {
+     "t": "sort",
+     "q": "How many pairs of wings?",
+     "bins": [
+      "None",
+      "One pair",
+      "Two pairs"
+     ],
+     "items": [
+      [
+       "Flea",
+       0
+      ],
+      [
+       "Mosquito",
+       1
+      ],
+      [
+       "Bee",
+       2
+      ],
+      [
+       "Butterfly",
+       2
+      ],
+      [
+       "House fly",
+       1
+      ],
+      [
+       "Caddisfly",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the order of caddisflies.",
+     "a": "Trichoptera"
+    },
+    {
+     "t": "match",
+     "q": "Match the order and its feature.",
+     "pairs": [
+      [
+       "Neuroptera",
+       "Dense net of veins"
+      ],
+      [
+       "Raphidioptera",
+       "Long neck"
+      ],
+      [
+       "Mecoptera",
+       "Long beak that chews"
+      ],
+      [
+       "Lepidoptera",
+       "Wings with scales"
+      ],
+      [
+       "Coleoptera",
+       "Hard front wings"
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What are the small knobs of flies called?",
+     "a": "halteres",
+     "alt": [
+      "haltere",
+      "halters"
+     ],
+     "hint": "They replace the hind wings."
+    },
+    {
+     "t": "pick",
+     "q": "A female hymenopteran has just stung you. Which suborder is it?",
+     "a": "Apocrita",
+     "w": [
+      "Symphyta",
+      "Brachycera",
+      "Nematocera"
+     ],
+     "why": "Sawflies (Symphyta) have no sting."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "In Adephaga the hind coxae cut the first abdomen segment",
+      "The pupa does not eat"
+     ],
+     "lie": "Brachycera have long antennae with many segments",
+     "why": "Brachycera have short antennae. Long ones belong to Nematocera."
+    },
+    {
+     "t": "type",
+     "q": "Type the suborder of ground beetles and diving beetles.",
+     "a": "Adephaga"
+    }
+   ]
+  }
+ ]
+}

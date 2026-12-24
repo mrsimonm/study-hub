@@ -1,0 +1,46 @@
+{
+ "id": "u11",
+ "title": "What is nature worth?",
+ "big": "Nature gives us many things, and we can value it in different ways, not only with money.",
+ "words": {
+  "alive": "Living.",
+  "beauty": "Being nice to look at.",
+  "bond": "A close link.",
+  "cared": "Looked after.",
+  "caring": "Looking after something.",
+  "cleaning": "Taking the dirt out.",
+  "concrete": "A hard building material made with cement.",
+  "drinking": "Here: water that people can drink.",
+  "explained": "Made clear.",
+  "label": "A name put on something.",
+  "pollinate": "To carry pollen between flowers so that seeds can form.",
+  "steward": "A person who looks after something for others.",
+  "village": "A small place in the countryside where people live.",
+  "wetland": "Land that is wet for much of the year, such as a marsh."
+ },
+ "lessons": [
+  {"id":"l1","title":"Gifts and values","src":"Symposium group 9; glossary 9a to 9d", "items": [
+   {"t":"learn","h":"Ecosystem services","b":"<b>Ecosystem services</b> are the benefits that nature gives to people.","pts":[["Regulating","climate regulation, flood protection, clean water"],["Material","crops, fish, timber, medicinal plants"],["Non-material","recreation, beauty, cultural identity"]]},
+   {"t":"sort","q":"Which kind of service is it?","bins":["Regulating","Material","Non-material"],"items":[["Flood protection",0],["Timber",1],["Outdoor recreation",2],["Water purification",0],["Fish",1],["Cultural identity",2],["Climate regulation",0],["Medicinal plants",1]]},
+   {"t":"learn","h":"Three kinds of value","pts":[["Intrinsic","nature has worth in itself, even if nobody uses it"],["Instrumental","nature is useful for human needs"],["Relational","value from our relationship with nature, such as home or tradition"]]},
+   {"t":"sort","q":"Which value is it?","bins":["Intrinsic","Instrumental","Relational"],"items":[["A flower matters simply because it is alive",0],["A forest is useful because it gives timber",1],["A landscape feels like home",2],["A species has worth even if nobody uses it",0],["Insects are useful because they pollinate crops",1],["A family has cared for this forest for generations",2]],"why":"In itself, useful, or meaningful to us."},
+   {"t":"lie","q":"Which label is wrong?","true":["Instrumental: a river is useful for drinking water","Relational: a tree is part of a village tradition"],"lie":"Intrinsic: a forest has a high market price","why":"A market price is about use for people. Intrinsic value does not depend on people."}
+  ]},
+  {"id":"l2","title":"Dollars or relationships","src":"Symposium group 9 (Costanza et al. 1997, Díaz et al. 2018); glossary 9e", "items": [
+   {"t":"learn","h":"Costanza et al. 1997","b":"They put a price on what nature does for us: about <b>33 trillion US dollars a year</b>. That was about <b>1.8 times</b> the global economy."},
+   {"t":"fill","q":"Nature was valued at about {33} trillion dollars a year, about {1.8} times the global economy.","extra":["3.3","18"]},
+   {"t":"learn","h":"Díaz et al. 2018","b":"They speak of <b>nature's contributions to people</b> and describe value in many ways, not only in money. The two papers are not really opposites: both want nature to count in decisions."},
+   {"t":"sort","q":"Which paper is it?","bins":["Costanza 1997","Díaz 2018","Both"],"items":[["Uses dollar values",0],["Nature's contributions to people",1],["Nature should count in decisions",2],["33 trillion a year",0],["Many ways to describe value",1]]},
+   {"t":"learn","h":"Nature-based solutions","b":"<b>Nature-based solutions</b> conserve, restore or manage ecosystems to solve a problem of society, for example floods. They help people and biodiversity at the same time."},
+   {"t":"pick","q":"Which one is a nature-based solution?","a":"Restoring a wetland to reduce floods","w":["Building a concrete wall against floods","Cleaning river water with chemicals"],"why":"It works through an ecosystem and helps biodiversity too."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"sort","q":"Sort like in the exam. Which are REGULATING services?","bins":["Belongs","Does not belong"],"items":[["Climate regulation",0],["Crops",1],["Flood protection",0],["Outdoor recreation",1],["Water purification",0],["Timber",1]],"why":"Crops and timber are material. Recreation is non-material."},
+   {"t":"type","q":"Nature has worth in itself, even if nobody uses it. This is … value.","a":"intrinsic","alt":["intrinsic value"],"hint":"It comes from the inside."},
+   {"t":"match","q":"Match the pairs.","pairs":[["Costanza et al. 1997","33 trillion dollars a year"],["Díaz et al. 2018","Many ways to describe value"],["Nature-based solution","Restoring a wetland against floods"],["Non-material benefit","Beauty of a landscape"]]},
+   {"t":"type","q":"Nature is a useful means for human needs. This is … value.","a":"instrumental","alt":["instrumental value"],"hint":"Think of a tool."},
+   {"t":"type","q":"Value that comes from our bond with nature, such as home or tradition, is … value.","a":"relational","alt":["relational value"],"hint":"Not worth in itself, and not use. The third kind."},
+   {"t":"sort","q":"Is the value explained correctly?","bins":["Correct","Wrong"],"items":[["Intrinsic: worth in itself",0],["Relational: the dollar value of pollination",1],["Instrumental: useful for people",0],["Instrumental: matters even without people",1],["Relational: caring for a forest as a steward",0]]}
+  ]}
+ ]
+}

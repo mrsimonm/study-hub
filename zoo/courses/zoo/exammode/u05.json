@@ -1,0 +1,828 @@
+{
+ "id": "u05",
+ "title": "Warm, hairy and raised on milk",
+ "big": "Mammals have hair, milk and a diaphragm. They keep one body temperature and have different teeth for different jobs.",
+ "words": {
+  "jaws": "The two parts of the mouth that open and close.",
+  "aardvark": "An African animal with a long nose and big ears.",
+  "afrotheria": "One of the big groups of placental mammals.",
+  "euarchontoglires": "One of the big groups of placental mammals.",
+  "laurasiatheria": "One of the big groups of placental mammals.",
+  "xenarthra": "One of the big groups of placental mammals.",
+  "anapsid": "A word for one type of skull.",
+  "diapsid": "A word for one type of skull.",
+  "synapsid": "A word for one type of skull.",
+  "anteater": "A South American animal with a very long nose and tongue.",
+  "atrium": "One of the rooms of a heart.",
+  "ventricle": "One of the rooms of a heart.",
+  "blubber": "A thick layer that some animals have.",
+  "canine": "One kind of tooth.",
+  "incisor": "One kind of tooth.",
+  "incisors": "One kind of teeth.",
+  "premolar": "One kind of tooth.",
+  "premolars": "One kind of teeth.",
+  "molar": "One kind of tooth.",
+  "molars": "One kind of teeth.",
+  "cetartiodactyla": "One of the orders of mammals.",
+  "chiroptera": "One of the orders of mammals.",
+  "lagomorpha": "One of the orders of mammals.",
+  "cooling": "Making something less warm.",
+  "crocodiles": "Large armoured reptiles of rivers.",
+  "crown": "The part of a tooth above the gum. Also: a ring on top of the head.",
+  "deer": "A forest animal. The males have antlers.",
+  "diaphragm": "A part inside the body that helps with breathing.",
+  "echidna": "A spiny animal from Australia with a long thin nose.",
+  "eggs": "Round bodies from which young animals hatch.",
+  "frog": "A small jumping animal that lives near water.",
+  "front": "The side that goes first.",
+  "frontal": "Located behind the forehead.",
+  "parietal": "Located at the top of the head.",
+  "optic": "Having to do with seeing.",
+  "glands": "Body parts that make and release a substance.",
+  "hair": "Thin threads that grow from the skin.",
+  "heterodont": "A word that describes teeth.",
+  "homodont": "A word that describes teeth.",
+  "hypsodont": "A word that describes teeth.",
+  "intestines": "Long tubes where food is digested.",
+  "kangaroo": "A large jumping animal from Australia.",
+  "keel": "A ridge on the breastbone of birds.",
+  "liver": "A large organ that helps with digestion.",
+  "lobes": "Large parts of the brain.",
+  "lungs": "Organs for breathing air.",
+  "manatee": "A large, slow, plant-eating water animal.",
+  "marsupial": "One of the three big groups of mammals. They differ in how they have their young.",
+  "marsupials": "One of the three big groups of mammals. They differ in how they have their young.",
+  "monotremes": "One of the three big groups of mammals. They differ in how they have their young.",
+  "placentals": "One of the three big groups of mammals. They differ in how they have their young.",
+  "metabolic": "Having to do with the energy a body uses.",
+  "metabolic rate": "How much energy a body uses in a certain time.",
+  "milk": "White liquid food for young animals.",
+  "muscle": "A body part that pulls to make movement.",
+  "opossum": "A small furry animal from America.",
+  "platypus": "An Australian animal with a flat beak and a flat tail.",
+  "pouch": "A pocket of skin.",
+  "protects": "Keeps safe from harm.",
+  "rodents": "The order with mice, rats and beavers.",
+  "skull": "The bones of the head.",
+  "sloth": "A very slow animal that hangs in trees.",
+  "swapped": "Changed places.",
+  "teeth": "Hard parts used for biting.",
+  "tooth": "A hard part used for biting.",
+  "thermoneutral": "A word for outside temperatures that suit the body.",
+  "trout": "A fish of cold rivers.",
+  "turtle": "An animal with a hard shell.",
+  "underhair": "One of the kinds of hair in a fur coat.",
+  "guard hair": "One of the kinds of hair in a fur coat.",
+  "uterus": "The organ inside the mother where the young develops.",
+  "whale": "A very large sea animal that breathes air.",
+  "whales": "Very large sea animals that breathe air.",
+  "wolf": "A wild relative of the dog."
+ },
+ "art": {
+  "heart": "<svg viewBox='0 0 300 220'><path d='M150 30 Q96 6 58 40 Q26 78 58 128 Q92 178 158 210 Q232 172 254 120 Q276 66 238 36 Q198 8 150 30 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='3'/><path d='M142 46 Q100 28 74 52 Q56 70 62 92 L142 92 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M160 46 Q198 26 226 48 Q246 68 240 92 L160 92 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M64 104 L142 104 L142 188 Q92 162 64 104 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M160 104 L238 104 Q216 160 160 190 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><g stroke='var(--ink)' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M104 82 L104 112 M97 104 L104 113 L111 104'/><path d='M200 82 L200 112 M193 104 L200 113 L207 104'/></g></svg>",
+  "jaw": "<svg viewBox='0 0 330 170'><path d='M20 92 Q24 128 80 134 L236 140 Q268 142 284 120 L312 34 L288 28 L262 84 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='3' stroke-linejoin='round'/><g fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'><path d='M24 94 L22 68 L32 66 L35 93 Z'/><path d='M37 93 L36 67 L46 66 L48 93 Z'/><path d='M50 93 L50 67 L60 67 L61 92 Z'/><path d='M70 92 Q68 56 80 32 Q94 56 92 92 Z'/><path d='M108 91 L108 72 L119 58 L131 72 L131 90 Z'/><path d='M134 90 L134 70 L146 56 L158 70 L158 89 Z'/><path d='M168 89 L168 62 L177 54 L186 62 L195 54 L204 62 L204 88 Z'/><path d='M207 88 L207 62 L216 54 L225 62 L234 54 L243 62 L243 86 Z'/></g></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "What makes a mammal",
+   "src": "Mammals, slides 8-15; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three mammal marks",
+     "b": "Mammals have <b>hair</b>. They feed their young with <b>milk</b>. They breathe with the <b>diaphragm</b>, a thin muscle under the lungs. No other vertebrates have these three."
+    },
+    {
+     "t": "fill",
+     "q": "Mammals have {hair}, feed their young with {milk} and breathe with a muscle called the {diaphragm}.",
+     "extra": [
+      "feathers",
+      "keel"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Shared with birds",
+     "b": "Birds and mammals both keep a constant body temperature (<b>endothermy</b>). Both also have a heart with four chambers."
+    },
+    {
+     "t": "sort",
+     "q": "Only mammals, or birds too?",
+     "bins": [
+      "Only mammals",
+      "Birds too"
+     ],
+     "items": [
+      [
+       "Hair",
+       0
+      ],
+      [
+       "Constant body temperature",
+       1
+      ],
+      [
+       "Milk glands",
+       0
+      ],
+      [
+       "Heart with four chambers",
+       1
+      ],
+      [
+       "Diaphragm",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Heat is expensive",
+     "b": "In the <b>thermoneutral zone</b> the body needs little energy to keep its temperature. If it gets colder <b>or</b> hotter than that, the <b>metabolic rate</b> goes up."
+    },
+    {
+     "t": "pick",
+     "q": "It gets very hot, above the thermoneutral zone. What does the metabolic rate of a mammal do?",
+     "a": "It goes up",
+     "w": [
+      "It goes down",
+      "It stays the same",
+      "It stops"
+     ],
+     "why": "Cooling costs energy too, just like heating."
+    },
+    {
+     "t": "learn",
+     "h": "Keeping warm",
+     "pts": [
+      [
+       "Guard hair",
+       "long outer hair; gives colour and protects"
+      ],
+      [
+       "Underhair",
+       "short, dense hair; keeps the heat in"
+      ],
+      [
+       "Blubber",
+       "thick fat under the skin of whales and dolphins"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the cover with its job.",
+     "pairs": [
+      [
+       "Guard hair",
+       "Gives colour and protects"
+      ],
+      [
+       "Underhair",
+       "Short and dense, keeps heat in"
+      ],
+      [
+       "Blubber",
+       "Fat layer of whales"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "A heart with four rooms",
+   "src": "Mammals, slides 8 and 16-18; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Count the chambers",
+     "b": "In amphibians the ventricle is shared, so blood rich and poor in oxygen mixes.",
+     "pts": [
+      [
+       "Fish",
+       "2 chambers"
+      ],
+      [
+       "Amphibians",
+       "3 chambers"
+      ],
+      [
+       "Birds and mammals",
+       "4 chambers, fully divided"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the animal with its heart.",
+     "pairs": [
+      [
+       "Trout",
+       "2 chambers"
+      ],
+      [
+       "Frog",
+       "3 chambers"
+      ],
+      [
+       "Dog",
+       "4 chambers"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Four rooms",
+     "b": "The two upper rooms are <b>atria</b>: blood arrives here. The two lower rooms are <b>ventricles</b>: they pump blood out. In drawings the animal's <b>right</b> side is on your <b>left</b>.",
+     "art": "heart"
+    },
+    {
+     "t": "label",
+     "q": "Tap the right room. Remember: left and right are swapped.",
+     "art": "heart",
+     "spots": [
+      [
+       "Right atrium",
+       33.3,
+       30
+      ],
+      [
+       "Left atrium",
+       67.3,
+       29.1
+      ],
+      [
+       "Right ventricle",
+       37.3,
+       61.8
+      ],
+      [
+       "Left ventricle",
+       63.3,
+       62.7
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two loops",
+     "b": "The right ventricle sends blood to the lungs, where it takes up oxygen. It returns to the left atrium. Then the left ventricle pumps it to the whole body."
+    },
+    {
+     "t": "order",
+     "q": "Follow the blood. It has just come back from the body.",
+     "items": [
+      "Right atrium",
+      "Right ventricle",
+      "Lungs",
+      "Left atrium",
+      "Left ventricle",
+      "Body"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The wall in the middle",
+     "b": "The diaphragm splits the body in two. In front of it are the heart and lungs. Behind it are the stomach, liver, kidneys and intestines."
+    },
+    {
+     "t": "sort",
+     "q": "In front of the diaphragm or behind it?",
+     "bins": [
+      "In front",
+      "Behind"
+     ],
+     "items": [
+      [
+       "Heart",
+       0
+      ],
+      [
+       "Stomach",
+       1
+      ],
+      [
+       "Lungs",
+       0
+      ],
+      [
+       "Liver",
+       1
+      ],
+      [
+       "Intestines",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Skull, teeth and legs",
+   "src": "Mammals, slides 5-7 and 19-25; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Holes in the skull",
+     "b": "Count the openings behind the eye.",
+     "pts": [
+      [
+       "Synapsid",
+       "one opening; mammals"
+      ],
+      [
+       "Diapsid",
+       "two openings; lizards, crocodiles, birds"
+      ],
+      [
+       "Anapsid",
+       "no opening; turtles, amphibians"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the animal with its skull.",
+     "pairs": [
+      [
+       "Human",
+       "One opening (synapsid)"
+      ],
+      [
+       "Crocodile",
+       "Two openings (diapsid)"
+      ],
+      [
+       "Turtle",
+       "No opening (anapsid)"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Four kinds of teeth",
+     "b": "Mammals are <b>heterodont</b>: they have different teeth. From front to back: <b>incisors</b>, <b>canine</b>, <b>premolars</b>, <b>molars</b>. Crocodiles are <b>homodont</b>: all teeth look the same."
+    },
+    {
+     "t": "label",
+     "q": "Tap the right tooth. The front of the mouth is on the left.",
+     "art": "jaw",
+     "spots": [
+      [
+       "Incisor",
+       12.4,
+       46.5
+      ],
+      [
+       "Canine",
+       24.5,
+       40
+      ],
+      [
+       "Premolar",
+       40.3,
+       45.9
+      ],
+      [
+       "Molar",
+       62.4,
+       43.5
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Low or high crown",
+     "pts": [
+      [
+       "Brachyodont",
+       "low crown; meat eaters and animals that eat everything"
+      ],
+      [
+       "Hypsodont",
+       "high crown that wears down slowly; plant eaters"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "A plant eater wears its teeth down, so it needs a {high} crown. This type is called {hypsodont}.",
+     "extra": [
+      "low",
+      "homodont"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Legs under the body",
+     "b": "Mammals have their legs <b>under</b> the body, so they run fast. Reptiles and amphibians have them at the <b>sides</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Where are the legs?",
+     "bins": [
+      "Under the body",
+      "At the sides"
+     ],
+     "items": [
+      [
+       "Horse",
+       0
+      ],
+      [
+       "Lizard",
+       1
+      ],
+      [
+       "Mouse",
+       0
+      ],
+      [
+       "Crocodile",
+       1
+      ],
+      [
+       "Deer",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Egg, pouch or placenta",
+   "src": "Mammals, slides 26-33 and 36; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three ways to have young",
+     "pts": [
+      [
+       "Monotremes",
+       "lay eggs: platypus, echidna"
+      ],
+      [
+       "Marsupials",
+       "tiny young finish growing in a pouch: kangaroo, opossum"
+      ],
+      [
+       "Placentals",
+       "young grow in the uterus until birth, fed by a placenta: deer, humans"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which group is it?",
+     "bins": [
+      "Monotremes",
+      "Marsupials",
+      "Placentals"
+     ],
+     "items": [
+      [
+       "Kangaroo",
+       1
+      ],
+      [
+       "Platypus",
+       0
+      ],
+      [
+       "Deer",
+       2
+      ],
+      [
+       "Opossum",
+       1
+      ],
+      [
+       "Echidna",
+       0
+      ],
+      [
+       "Human",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Milk for all",
+     "b": "All three groups feed their young with milk. Even the egg-laying monotremes have milk glands. That is why they count as mammals."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Some mammals lay eggs",
+      "Marsupial young drink milk"
+     ],
+     "lie": "Monotremes have no milk glands",
+     "why": "All mammals have milk glands, also those that lay eggs."
+    },
+    {
+     "t": "learn",
+     "h": "A kangaroo grows up",
+     "b": "A kangaroo spends only a short time in the uterus. Then it moves to the pouch and holds on to a milk gland. It stays until it can live on its own."
+    },
+    {
+     "t": "order",
+     "q": "Put the life of a young kangaroo in order.",
+     "items": [
+      "Short time in the uterus",
+      "Moves to the pouch",
+      "Grows on milk",
+      "Lives on its own"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A folded brain",
+     "b": "In mammals the <b>frontal</b> and <b>parietal lobes</b> of the brain are large. In elephants, primates and dolphins the surface is strongly <b>folded</b>, which gives more room for nerve activity."
+    },
+    {
+     "t": "fill",
+     "q": "The brain of a dolphin has a strongly {folded} surface. In mammals the parietal and {frontal} lobes are large.",
+     "extra": [
+      "smooth",
+      "optic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Who belongs together",
+   "src": "Mammals, slides 35-57",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two small groups",
+     "pts": [
+      [
+       "Afrotheria",
+       "elephants, manatees, hyraxes, aardvark"
+      ],
+      [
+       "Xenarthra",
+       "sloths and anteaters"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Afrotheria or Xenarthra?",
+     "bins": [
+      "Afrotheria",
+      "Xenarthra"
+     ],
+     "items": [
+      [
+       "Elephant",
+       0
+      ],
+      [
+       "Sloth",
+       1
+      ],
+      [
+       "Manatee",
+       0
+      ],
+      [
+       "Anteater",
+       1
+      ],
+      [
+       "Aardvark",
+       0
+      ]
+     ],
+     "why": "The aardvark looks a bit like an anteater, but it belongs to Afrotheria."
+    },
+    {
+     "t": "learn",
+     "h": "Two big groups",
+     "pts": [
+      [
+       "Laurasiatheria",
+       "carnivores, bats, hoofed animals, whales, shrews"
+      ],
+      [
+       "Euarchontoglires",
+       "primates, rodents, rabbits"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which big group?",
+     "bins": [
+      "Laurasiatheria",
+      "Euarchontoglires"
+     ],
+     "items": [
+      [
+       "Bat",
+       0
+      ],
+      [
+       "Human",
+       1
+      ],
+      [
+       "Whale",
+       0
+      ],
+      [
+       "Mouse",
+       1
+      ],
+      [
+       "Wolf",
+       0
+      ],
+      [
+       "Rabbit",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Names worth knowing",
+     "pts": [
+      [
+       "Chiroptera",
+       "bats"
+      ],
+      [
+       "Lagomorpha",
+       "rabbits and hares; they are not rodents"
+      ],
+      [
+       "Cetartiodactyla",
+       "even-toed hoofed animals and whales"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the order with its animals.",
+     "pairs": [
+      [
+       "Chiroptera",
+       "Bats"
+      ],
+      [
+       "Lagomorpha",
+       "Rabbits and hares"
+      ],
+      [
+       "Cetartiodactyla",
+       "Deer, hippos and whales"
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Whales and hippos are in the same order",
+      "Elephants belong to Afrotheria"
+     ],
+     "lie": "Rabbits belong to the rodents",
+     "why": "Rabbits and hares have their own order, Lagomorpha."
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Which thin muscle under the lungs do only mammals have?",
+     "a": "diaphragm",
+     "alt": [
+      "the diaphragm",
+      "diaphram"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the teeth in order from front to back.",
+     "items": [
+      "Incisors",
+      "Canine",
+      "Premolars",
+      "Molars"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "What do we call mammals that lay eggs?",
+     "a": "monotremes",
+     "alt": [
+      "monotreme",
+      "monotremata"
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right room of the heart.",
+     "art": "heart",
+     "spots": [
+      [
+       "Right atrium",
+       33.3,
+       30
+      ],
+      [
+       "Left atrium",
+       67.3,
+       29.1
+      ],
+      [
+       "Right ventricle",
+       37.3,
+       61.8
+      ],
+      [
+       "Left ventricle",
+       63.3,
+       62.7
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Mammals have one opening behind the eye. What is this skull type called?",
+     "a": "synapsid",
+     "alt": [
+      "synapsida"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Sort the mammals.",
+     "bins": [
+      "Marsupials",
+      "Afrotheria",
+      "Laurasiatheria"
+     ],
+     "items": [
+      [
+       "Kangaroo",
+       0
+      ],
+      [
+       "Elephant",
+       1
+      ],
+      [
+       "Bat",
+       2
+      ],
+      [
+       "Opossum",
+       0
+      ],
+      [
+       "Manatee",
+       1
+      ],
+      [
+       "Whale",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Birds and mammals keep a constant body temperature",
+      "The left ventricle pumps blood to the whole body"
+     ],
+     "lie": "Mammals are homodont: all teeth look the same",
+     "why": "Mammals are heterodont: they have different kinds of teeth."
+    },
+    {
+     "t": "type",
+     "q": "What do we call teeth that are all of the same kind, as in crocodiles?",
+     "a": "homodont",
+     "alt": [
+      "homodonty"
+     ]
+    }
+   ]
+  }
+ ]
+}

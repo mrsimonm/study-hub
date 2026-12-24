@@ -1,0 +1,743 @@
+{
+ "id": "u01",
+ "title": "Starfish, sea squirts and us",
+ "big": "Starfish, sea squirts, lampreys and you sit on the same big branch of animals. In all of them the mouth forms second.",
+ "words": {
+  "dead": "No longer alive.",
+  "dies": "Stops living.",
+  "eyes": "Organs for seeing.",
+  "feet": "The parts of the body an animal stands on.",
+  "firm": "Quite hard, not soft.",
+  "front": "The side that goes first.",
+  "latin": "An old language used for scientific names.",
+  "mark": "Here: a typical feature.",
+  "order": "One thing after another. Also a rank for groups of animals.",
+  "rock": "Hard stone.",
+  "sort": "To put things into groups.",
+  "swims": "Moves through water.",
+  "trick": "A clever way of doing something.",
+  "tube": "A long, hollow shape.",
+  "protostomes": "One of the two big branches of animals, for example insects and snails.",
+  "deuterostomes": "One of the two big branches of animals. The name comes from Greek.",
+  "deuterostome": "An animal from one of the two big branches of the animal kingdom.",
+  "embryo": "A living thing at the very start of its development.",
+  "anus": "The opening where waste leaves the body.",
+  "ambulacraria": "A branch of animals that all live in the sea.",
+  "chordata": "The Latin name of a large phylum of animals.",
+  "chordate": "A member of the phylum Chordata.",
+  "chordates": "Members of the phylum Chordata.",
+  "starfish": "A flat sea animal shaped like a star.",
+  "acorn worm": "A soft, worm-like animal that burrows in the sea bottom.",
+  "sea squirt": "A small, bag-like sea animal.",
+  "sea urchin": "A round sea animal covered in spines.",
+  "lancelet": "A small see-through sea animal, shaped a bit like a leaf.",
+  "lancelets": "Small see-through sea animals, shaped a bit like a leaf.",
+  "proboscis": "A long, nose-like body part. In some insects it is a mouth tube.",
+  "collar": "A short ring, like the collar of a shirt.",
+  "trunk": "The main, longest part of a body.",
+  "gill slits": "Breathing structures of some water animals.",
+  "nose": "The part of the face used for smelling.",
+  "echinoderms": "Sea animals with a spiny skin.",
+  "echinoderm": "A sea animal with a spiny skin.",
+  "ambulacral": "Having to do with the tube feet of some sea animals.",
+  "madreporite": "A small sieve plate on the body surface.",
+  "sea lily": "A sea animal that looks like a flower on a stalk.",
+  "sea cucumber": "A soft, long sea animal shaped like a cucumber.",
+  "aristotle's lantern": "A chewing tool built of several teeth in a ring.",
+  "lantern": "A lamp in a case. Here it is part of the name of a chewing tool.",
+  "aristotle": "A thinker in ancient Greece who also wrote about animals.",
+  "filters": "Takes tiny bits of food out of water.",
+  "filter": "To take tiny bits of food out of water.",
+  "threads": "Long, thin strings.",
+  "carnivores": "Animals that eat other animals.",
+  "asteroidea": "A Latin class name.",
+  "echinoidea": "A Latin class name.",
+  "holothuroidea": "A Latin class name.",
+  "crinoidea": "A Latin class name.",
+  "notochord": "A supporting structure inside the body, also called chorda dorsalis.",
+  "belly": "The lower or front side of a body, opposite the back.",
+  "nerve cord": "A long bundle of nerves that carries signals through the body.",
+  "nerve": "Carries signals through the body.",
+  "invertebrates": "Animals without a backbone.",
+  "invertebrate": "An animal without a backbone.",
+  "endostyle": "A structure found in the throat of some chordates.",
+  "throat": "The passage behind the mouth.",
+  "gland": "A body part that makes and releases a substance.",
+  "post-anal": "A word that says where on the body something is.",
+  "larva": "A young form that looks different from the adult.",
+  "skull": "The bony or cartilage case of the head.",
+  "acrania": "Another name for the lancelets.",
+  "tunicin": "A substance named after the tunic.",
+  "tunicates": "A group of sea animals with a coat called a tunic.",
+  "tunic": "The outer coat of some sea animals.",
+  "salp": "A small, see-through sea animal.",
+  "coat": "An outer cover of the body.",
+  "barrel": "A round wooden container.",
+  "knot": "Here: a small, tight bundle.",
+  "jaws": "The two hard parts of the mouth that open and close.",
+  "jawless": "Without the two hard parts that open and close the mouth.",
+  "hagfish": "A long, eel-like sea animal.",
+  "lamprey": "A long, eel-like animal of rivers and seas.",
+  "shark": "A large fish with several rows of teeth.",
+  "trout": "A fish of cold rivers and lakes.",
+  "frog": "A small jumping animal that lives near water.",
+  "slime": "A thick, slippery liquid.",
+  "suck": "To pull liquid in with the mouth.",
+  "sucks": "Pulls liquid in with the mouth.",
+  "metamorphosis": "A big change of the body between young and adult.",
+  "nest": "A place prepared for eggs.",
+  "cyclostomes": "A small group of vertebrates. The name means round mouths.",
+  "gnathostomes": "A large group of vertebrates. It is much larger than its sister group.",
+  "joke": "Something said to make people laugh."
+ },
+ "art": {
+  "chord": "<svg viewBox='0 0 320 180'><path d='M14 92 Q40 42 110 42 L210 50 Q270 60 308 84 Q268 108 220 134 Q120 150 60 132 Q24 118 14 92 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5'/><path d='M48 60 Q120 52 210 60 Q262 66 284 77' fill='none' stroke='var(--teach)' stroke-width='5' stroke-linecap='round'/><path d='M44 80 Q130 72 210 79 T290 88' fill='none' stroke='var(--acc)' stroke-width='11' stroke-linecap='round'/><path d='M16 98 Q60 104 110 104 Q180 104 214 134' fill='none' stroke='var(--mute)' stroke-width='7'/><g stroke='var(--ink)' stroke-width='3.5' stroke-linecap='round'><line x1='62' y1='96' x2='56' y2='118'/><line x1='74' y1='97' x2='68' y2='121'/><line x1='86' y1='98' x2='80' y2='123'/><line x1='98' y1='98' x2='92' y2='124'/></g><ellipse cx='136' cy='127' rx='13' ry='9' fill='var(--trap)' stroke='var(--ink)' stroke-width='1.5'/></svg>"
+ },
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Mouth first or anus first?",
+   "src": "Lecture 8, slides 3-7 and 23-29; Introduction to Vertebrates, slides 3-7",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two ways to start a body",
+     "b": "A very young embryo has one first opening.",
+     "pts": [
+      [
+       "Protostomes",
+       "the first opening becomes the mouth"
+      ],
+      [
+       "Deuterostomes",
+       "the first opening becomes the anus, and the mouth opens second"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which group does it?",
+     "bins": [
+      "Protostomes",
+      "Deuterostomes"
+     ],
+     "items": [
+      [
+       "First opening becomes the mouth",
+       0
+      ],
+      [
+       "First opening becomes the anus",
+       1
+      ],
+      [
+       "The mouth opens second",
+       1
+      ],
+      [
+       "The anus opens second",
+       0
+      ]
+     ],
+     "why": "Deuterostome means \"second mouth\"."
+    },
+    {
+     "t": "learn",
+     "h": "Two branches of deuterostomes",
+     "pts": [
+      [
+       "Ambulacraria",
+       "echinoderms (starfish, sea urchins) and hemichordates (acorn worms)"
+      ],
+      [
+       "Chordata",
+       "lancelets, sea squirts and all vertebrates"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which branch is it on?",
+     "bins": [
+      "Ambulacraria",
+      "Chordata"
+     ],
+     "items": [
+      [
+       "Starfish",
+       0
+      ],
+      [
+       "Dog",
+       1
+      ],
+      [
+       "Acorn worm",
+       0
+      ],
+      [
+       "Sea squirt",
+       1
+      ],
+      [
+       "Sea urchin",
+       0
+      ],
+      [
+       "Lancelet",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Acorn worms",
+     "b": "Acorn worms are hemichordates, the sister group of echinoderms. The body has three parts, from front to back: a <b>proboscis</b> for digging, a short <b>collar</b>, and a long <b>trunk</b>. They also have gill slits."
+    },
+    {
+     "t": "order",
+     "q": "Build an acorn worm from front to back.",
+     "items": [
+      "Proboscis",
+      "Collar",
+      "Trunk"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "You are a deuterostome. What did the first opening of your embryo become?",
+     "a": "The anus",
+     "w": [
+      "The mouth",
+      "The gill slits",
+      "The nose"
+     ],
+     "why": "In deuterostomes the mouth opens second."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Five spiny cousins",
+   "src": "Lecture 8, slides 7-19",
+   "items": [
+    {
+     "t": "learn",
+     "h": "They walk on water power",
+     "b": "Echinoderms move with the <b>ambulacral system</b>. Sea water enters through a sieve plate, the <b>madreporite</b>, and fills canals and little tube feet. (Your slides write \"madrepores\".)"
+    },
+    {
+     "t": "fill",
+     "q": "Echinoderms move with the {ambulacral} system. It is filled with {sea water}, which enters through the {madreporite}.",
+     "extra": [
+      "blood",
+      "proboscis"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three calm ones",
+     "pts": [
+      [
+       "Sea lily",
+       "usually attached to the bottom, filters food from the water"
+      ],
+      [
+       "Sea urchin",
+       "scrapes algae with a ring of teeth called Aristotle's lantern"
+      ],
+      [
+       "Sea cucumber",
+       "defends itself with sticky threads and a poison"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the animal with its trick.",
+     "pairs": [
+      [
+       "Sea lily",
+       "Sits attached and filters water"
+      ],
+      [
+       "Sea urchin",
+       "Has Aristotle's lantern"
+      ],
+      [
+       "Sea cucumber",
+       "Shoots out sticky threads"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The hunters",
+     "b": "Starfish and brittle stars are carnivores. The mouth is on the bottom and the anus on top. They can drop an arm to escape (<b>autotomy</b>) and grow it back (<b>regeneration</b>)."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Starfish are carnivores",
+      "A starfish can grow back a lost arm"
+     ],
+     "lie": "A starfish has its mouth on top",
+     "why": "The mouth is on the bottom and the anus is on top."
+    },
+    {
+     "t": "learn",
+     "h": "Their Latin names",
+     "b": "<b>Asteroidea</b> are starfish.",
+     "pts": [
+      [
+       "Echinoidea",
+       "sea urchins"
+      ],
+      [
+       "Holothuroidea",
+       "sea cucumbers"
+      ],
+      [
+       "Crinoidea",
+       "sea lilies and feather stars"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the Latin name with the animal.",
+     "pairs": [
+      [
+       "Asteroidea",
+       "Starfish"
+      ],
+      [
+       "Echinoidea",
+       "Sea urchin"
+      ],
+      [
+       "Holothuroidea",
+       "Sea cucumber"
+      ],
+      [
+       "Crinoidea",
+       "Sea lily"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "What makes a chordate",
+   "src": "Introduction to Vertebrates, slides 8-15",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The rod in the back",
+     "b": "Every chordate has a <b>notochord</b> (chorda dorsalis), a firm rod along the back. In most chordates it is there only in the embryo and then gets reduced. A few keep it for life."
+    },
+    {
+     "t": "fill",
+     "q": "The {notochord} is a firm rod along the {back}. In most chordates you find it only in the {embryo}.",
+     "extra": [
+      "belly",
+      "adult"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Upside down",
+     "b": "In chordates the nerve cord runs along the back (<b>dorsal</b>) and the heart lies on the belly side (<b>ventral</b>). In invertebrates it is the other way round."
+    },
+    {
+     "t": "sort",
+     "q": "Chordate or invertebrate?",
+     "bins": [
+      "Chordates",
+      "Invertebrates"
+     ],
+     "items": [
+      [
+       "Nerve cord along the back",
+       0
+      ],
+      [
+       "Heart on the back side",
+       1
+      ],
+      [
+       "Heart on the belly side",
+       0
+      ],
+      [
+       "Nerve cord along the belly",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three more marks",
+     "pts": [
+      [
+       "Gill slits",
+       "openings in the wall of the throat"
+      ],
+      [
+       "Endostyle",
+       "a gland in the throat that helps with feeding"
+      ],
+      [
+       "Post-anal tail",
+       "a tail that goes on behind the anus"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match each mark with what it is.",
+     "pairs": [
+      [
+       "Gill slits",
+       "Openings in the throat wall"
+      ],
+      [
+       "Endostyle",
+       "Gland that helps with feeding"
+      ],
+      [
+       "Post-anal tail",
+       "Body part behind the anus"
+      ],
+      [
+       "Notochord",
+       "Firm rod along the back"
+      ]
+     ]
+    },
+    {
+     "t": "label",
+     "q": "Tap the right place on this simple chordate. The head is on the left.",
+     "art": "chord",
+     "spots": [
+      [
+       "Nerve cord",
+       61.3,
+       31.7
+      ],
+      [
+       "Notochord",
+       40.6,
+       42.8
+      ],
+      [
+       "Gill slits",
+       24.1,
+       61.1
+      ],
+      [
+       "Heart",
+       42.5,
+       70.6
+      ],
+      [
+       "Post-anal tail",
+       78.1,
+       59.4
+      ]
+     ],
+     "why": "From the back down: nerve cord, notochord, gut, heart."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Lancelets and sea squirts",
+   "src": "Lecture 8, slides 34-43; Introduction to Vertebrates, slides 19-34",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The lancelet",
+     "b": "Lancelets (amphioxus, <b>Cephalochordata</b>) are small sea animals. They have no skull, so they are also called <b>Acrania</b>. They filter food from the water and keep the notochord all their life."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Lancelets keep the notochord all their life",
+      "Lancelets filter their food from the water"
+     ],
+     "lie": "Lancelets have a skull around the brain",
+     "why": "Lancelets have no skull. That is why they are called Acrania."
+    },
+    {
+     "t": "learn",
+     "h": "A sea squirt changes its life",
+     "b": "Sea squirts are <b>tunicates</b> (Urochordata). The larva swims and has a notochord. Then it settles on a rock. The adult sits still, filters water, and only a small nerve knot is left of its brain."
+    },
+    {
+     "t": "sort",
+     "q": "Young or adult sea squirt?",
+     "bins": [
+      "Larva",
+      "Adult"
+     ],
+     "items": [
+      [
+       "Swims around",
+       0
+      ],
+      [
+       "Sits fixed on a rock",
+       1
+      ],
+      [
+       "Has a notochord",
+       0
+      ],
+      [
+       "Has only a small nerve knot left",
+       1
+      ]
+     ],
+     "why": "That is why people joke that a sea squirt eats its own brain."
+    },
+    {
+     "t": "learn",
+     "h": "A coat of their own",
+     "b": "Tunicates are named after their coat, the tunic. It is made of <b>tunicin</b>. Not all of them sit still: <b>salps</b> look like small barrels and swim in the open sea."
+    },
+    {
+     "t": "match",
+     "q": "Match the pairs.",
+     "pairs": [
+      [
+       "Tunicin",
+       "Material of the coat"
+      ],
+      [
+       "Salp",
+       "Barrel that swims in the open sea"
+      ],
+      [
+       "Adult sea squirt",
+       "Sits on a rock"
+      ],
+      [
+       "Lancelet",
+       "Notochord for life"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Round mouths, no jaws",
+   "src": "Lecture 8, slides 46-54; Introduction to Vertebrates, slides 35-45",
+   "items": [
+    {
+     "t": "learn",
+     "h": "No jaws yet",
+     "b": "<b>Cyclostomes</b> have a round mouth and no jaws. There are only two groups: hagfish and lampreys. All other vertebrates have jaws and are called <b>gnathostomes</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Jaws or no jaws?",
+     "bins": [
+      "No jaws",
+      "Jaws"
+     ],
+     "items": [
+      [
+       "Hagfish",
+       0
+      ],
+      [
+       "Shark",
+       1
+      ],
+      [
+       "Lamprey",
+       0
+      ],
+      [
+       "Frog",
+       1
+      ],
+      [
+       "Trout",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Tell them apart",
+     "pts": [
+      [
+       "Hagfish",
+       "lives in the sea, eats dead animals, has reduced eyes and makes masses of slime"
+      ],
+      [
+       "Lamprey",
+       "has a larva; many adults are parasites that suck the blood of fish"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Hagfish or lamprey?",
+     "bins": [
+      "Hagfish",
+      "Lamprey"
+     ],
+     "items": [
+      [
+       "Makes masses of slime",
+       0
+      ],
+      [
+       "Adult may suck blood from fish",
+       1
+      ],
+      [
+       "Has reduced eyes",
+       0
+      ],
+      [
+       "Has a larva that changes its body",
+       1
+      ],
+      [
+       "Eats dead animals",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A lamprey life",
+     "b": "The lamprey larva (<b>ammocoete</b>) lives in the sand and filters food. Its body then changes completely (<b>metamorphosis</b>). The adult builds a nest, breeds once and dies."
+    },
+    {
+     "t": "order",
+     "q": "Put the life of a lamprey in order.",
+     "items": [
+      "Larva filters food in the sand",
+      "Metamorphosis changes the body",
+      "Adult builds a nest and breeds",
+      "Adult dies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Unit check",
+   "check": true,
+   "items": [
+    {
+     "t": "type",
+     "q": "Which firm rod along the back do all chordates have, at least as embryos?",
+     "a": "notochord",
+     "alt": [
+      "chorda dorsalis",
+      "chorda"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Sort the animals.",
+     "bins": [
+      "Echinoderms",
+      "Tunicates",
+      "Cyclostomes"
+     ],
+     "items": [
+      [
+       "Hagfish",
+       2
+      ],
+      [
+       "Starfish",
+       0
+      ],
+      [
+       "Salp",
+       1
+      ],
+      [
+       "Sea cucumber",
+       0
+      ],
+      [
+       "Lamprey",
+       2
+      ],
+      [
+       "Sea squirt",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "type",
+     "q": "In deuterostomes, what does the first opening of the embryo become?",
+     "a": "anus",
+     "alt": [
+      "the anus"
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Chordates have a tail behind the anus",
+      "Chordates have gill slits, at least as embryos"
+     ],
+     "lie": "Chordates have the nerve cord on the belly side",
+     "why": "In chordates the nerve cord lies along the back."
+    },
+    {
+     "t": "type",
+     "q": "Which echinoderm has Aristotle's lantern?",
+     "a": "sea urchin",
+     "alt": [
+      "urchin",
+      "sea urchins",
+      "echinoidea"
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "An adult {sea squirt} sits on a rock. A {lancelet} has no skull and keeps its notochord for life.",
+     "extra": [
+      "lamprey",
+      "hagfish"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Which jawless animal may suck blood from fish?",
+     "a": "lamprey",
+     "alt": [
+      "lampreys"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "What do all gnathostomes have?",
+     "a": "Jaws",
+     "w": [
+      "Tube feet",
+      "A coat of tunicin",
+      "An ambulacral system"
+     ]
+    }
+   ]
+  }
+ ]
+}
