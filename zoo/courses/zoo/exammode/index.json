@@ -39,7 +39,8 @@
      ["u02-l1", "The body of a fish"],
      ["u02-l3", "Sharks and rays"],
      ["u02-l4", "Bony fish"],
-     ["u02-l5", "Old fish and modern fish"]
+     ["u02-l5", "Old fish and modern fish"],
+     ["u02-x1", "Gills, hearts and teeth of fish"]
     ]
    },
    {
@@ -63,7 +64,9 @@
      ["u05-l1", "What makes a mammal"],
      ["u05-l2", "The heart and the blood"],
      ["u05-l3", "Teeth and skulls"],
-     ["u05-l4", "Egg, pouch or placenta"]
+     ["u05-l4", "Egg, pouch or placenta"],
+     ["u05-l5", "The big mammal groups"],
+     ["u05-x1", "All vertebrates side by side"]
     ]
    },
    {
@@ -73,6 +76,7 @@
      ["u06-l1", "Symmetry and layers"],
      ["u06-l2", "Mouth, body space, moulting"],
      ["u06-l3", "The ranks"],
+     ["u06-l4", "The main animal groups"],
      ["u07-l1", "Sponges and jellyfish"],
      ["u07-l2", "The body of a mollusc"],
      ["u07-l3", "The slides with Exam: on them", 1],
@@ -113,7 +117,7 @@
   ],
   "checks": [
    {
-    "id": "vert",
+    "id": "vert", "guess": true,
     "title": "Vertebrate test",
     "n": 10,
     "pass": 70,
