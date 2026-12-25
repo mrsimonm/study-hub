@@ -34,7 +34,8 @@
      ["u13-l2", "The three modes from lecture 2"],
      ["u13-l3", "Darwin against Wallace, from lecture 2"],
      ["u02-l1", "In the glossary", 1],
-     ["u02-l2", "In the glossary", 1]
+     ["u02-l2", "In the glossary", 1],
+     ["u02-l3", "Papers on the island rule"]
     ]
    },
    {
@@ -55,6 +56,7 @@
     "steps": [
      ["u06-l1", "In the glossary", 1],
      ["u06-l2", "The newer paper of topic 4", 1],
+     ["u06-l3", "The classic paper of topic 4"],
      ["u07-l1", "In the glossary", 1],
      ["u07-l2", "The newer paper of topic 5", 1],
      ["u08-l1", "In the glossary", 1],
@@ -67,6 +69,7 @@
     "steps": [
      ["u09-l1", "In the glossary", 1],
      ["u09-l2", "The two papers of topic 7", 1],
+     ["u09-l3", "Numbers from topic 7"],
      ["u10-l1", "In the glossary", 1],
      ["u10-l2", "A paper of topic 8", 1],
      ["u10-l3", "The order of the five drivers"],
