@@ -3,6 +3,17 @@
  "title": "How many species are there?",
  "big": "Nobody knows the exact number. It depends on what we call a species and on what we have not found yet.",
  "words": {
+  "authors": "People who write papers.",
+  "billion": "A thousand million.",
+  "Casson": "The name of a scientist.",
+  "Hodkinson": "The name of a scientist.",
+  "Joppa": "The name of a scientist.",
+  "Raven": "The name of a scientist.",
+  "ratio": "How large one number is compared with another.",
+  "taxonomists": "Scientists who name and describe species.",
+  "dollars": "The money of the United States.",
+  "needed": "Necessary.",
+  "guess": "To give an answer without knowing it for sure.",
   "alive": "Living.",
   "beaks": "The hard mouth parts of birds.",
   "breed": "To have young.",
@@ -29,6 +40,14 @@
    {"t":"sort","q":"Who says it?","bins":["Mora et al.","Wiens"],"items":[["About 8.7 million species",0],["Prokaryotes are underestimated",1],["Finding new higher groups has levelled off",0],["Over 700 new genera are described each year",1],["We have too few DNA data",1]]},
    {"t":"learn","h":"Why count at all?","b":"To find threatened species, to calculate extinction rates, to follow climate change, and for education."},
    {"t":"lie","q":"Which one is NOT a reason to count species?","true":["To find threatened species","To calculate extinction rates","To follow climate change"],"lie":"Because laws demand a fixed number","why":"The reasons are threatened species, extinction rates, climate change and education."}
+  ]},
+  {"id":"l3","title":"Four more ways to guess","src":"Symposium group 6", "items": [
+   {"t":"learn","h":"Four estimates before Mora","pts":[["May: body size","10 to 50 million animals"],["Raven: latitude","3 to 5 million large organisms"],["Hodkinson and Casson: known to unknown","1.84 to 2.57 million insects"]]},
+   {"t":"match","q":"Match the scientist with the method.","pairs":[["May","Body size"],["Raven","Latitudinal gradient"],["Hodkinson and Casson","Ratio of known to unknown insects"],["Mora","Numbers of higher groups"]]},
+   {"t":"learn","h":"Counting the authors","b":"Joppa et al. looked at how many authors describe new plants. They estimated that <b>13 to 18 %</b> of plant species are still unknown."},
+   {"t":"fill","q":"Joppa et al. estimated that {13 to 18} % of {plant} species are still unknown.","extra":["70 to 80","insect"]},
+   {"t":"learn","h":"What it would take","b":"To describe all species, Mora et al. estimated <b>303,000</b> taxonomists, <b>1,200</b> years and <b>364 billion</b> US dollars."},
+   {"t":"match","q":"Match the number with its meaning.","pairs":[["8.7 million","Species on Earth"],["303,000","Taxonomists needed"],["1,200","Years needed"],["364 billion","US dollars needed"]]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"sort","q":"Sort like in the exam: true or false?","bins":["True","False"],"items":[["Mora et al. estimated about 8.7 million species",0],["The biological species concept works well for bacteria",1],["Different species concepts can give different counts",0],["The number of prokaryotes is probably underestimated",0],["No new genera are found today",1],["Species that look alike can be separate species",0]],"why":"Bacteria are asexual, so the biological concept fails. Over 700 genera are described each year."},

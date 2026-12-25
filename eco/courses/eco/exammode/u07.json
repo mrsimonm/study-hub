@@ -3,6 +3,15 @@
  "title": "Why the tropics are so rich",
  "big": "The closer to the equator, the more species. Climate and energy are the main reason.",
  "words": {
+  "problem": "Something that makes a thing hard.",
+  "mislead": "To make you believe something wrong.",
+  "searching": "Looking for something.",
+  "sharper": "Here: stronger, with a bigger difference.",
+  "throughout": "During all of it.",
+  "warm": "A little hot.",
+  "ten": "The number 10.",
+  "wet": "With a lot of water.",
+  "defining": "Saying exactly what something is.",
   "pond": "A small area of still water.",
   "ponds": "Small areas of still water.",
   "returned": "Went back."
@@ -27,6 +36,16 @@
    {"t":"order","q":"Put the reasons in order, the most important first.","items":["Climate and energy","Habitat area","Evolutionary history","Biotic factors"],"why":"This is the order of priority that group 5 gave."},
    {"t":"learn","h":"The role of history","b":"<b>Diversification</b> is speciation (new species arise) minus extinction. Most groups evolved in the tropics and stayed adapted to them. This is called tropical conservatism."},
    {"t":"fill","q":"Diversification is {speciation} minus {extinction}. Most groups evolved in the {tropics}.","extra":["migration","cold"]}
+  ]},
+  {"id":"l3","title":"Cold times and hard counting","src":"Symposium group 5", "items": [
+   {"t":"learn","h":"The past matters","pts":[["Warm periods","a larger tropical zone"],["Cold periods","a sharper gradient between tropics and poles"]]},
+   {"t":"fill","q":"In {cold} periods the gradient is sharper. In {warm} periods the tropical zone is larger.","extra":["dry","wet"]},
+   {"t":"learn","h":"Fossils can mislead","b":"Fossils show that there were gradients in the past too. But the fossil record is <b>biased</b>: some places and groups are studied more than others."},
+   {"t":"lie","q":"Find the false statement.","true":["Fossils show gradients in the past","The fossil record is biased"],"lie":"The gradient exists only today","why":"Fossils support gradients throughout the history of the Earth."},
+   {"t":"learn","h":"Three problems with counting","pts":[["Defining area","larger areas hold more species"],["Sampling effort","more searching finds more species"],["Evolutionary rates","hard to measure"]]},
+   {"t":"match","q":"Match the problem with the reason.","pairs":[["Defining area","Larger areas hold more species"],["Sampling effort","More searching finds more species"],["Evolutionary rates","Hard to measure how quickly groups change"]]},
+   {"t":"learn","h":"Richness or evenness?","pts":[["Species richness","how many species there are"],["Species evenness","how equally the individuals are shared among them"]]},
+   {"t":"sort","q":"Richness or evenness?","bins":["Richness","Evenness"],"items":[["Ten species live here",0],["One species has 90 % of all individuals",1],["The number of species",0],["Every species is equally common",1]]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"Diversity within one community is … diversity.","a":"alpha","alt":["alpha diversity"],"hint":"The first Greek letter."},
