@@ -109,7 +109,30 @@
   "lepidos": "A Greek word. It means scale.",
   "nema": "A Greek word. It means thread.",
   "brachys": "A Greek word. It means short.",
-  "pteron": "A Greek word. It means wing."
+  "pteron": "A Greek word. It means wing.",
+  "dermaptera": "An order of insects.",
+  "hymenoptera": "An order of insects.",
+  "ephemeroptera": "An order of insects.",
+  "holometabola": "A big group of winged insects.",
+  "hemimetabola": "A big group of winged insects.",
+  "prolegs": "Soft, short legs of some larvae.",
+  "funnel": "A cone-shaped hole.",
+  "anal lobe": "A part of an insect wing.",
+  "palps": "Small feelers beside the mouth.",
+  "rove beetle": "A long, thin beetle.",
+  "mantispid": "An insect that hunts with its front legs.",
+  "earwig": "A small brown insect, common in gardens.",
+  "alderfly": "A dark insect that sits near water.",
+  "stoneflies": "Insects that live near water.",
+  "petiole": "A part of some insects.",
+  "pincers": "Two parts that close to grab something.",
+  "chewing": "Cutting and grinding food.",
+  "jaws": "Hard parts that grip or cut food.",
+  "rear": "The back end.",
+  "czech": "From the country around Prague.",
+  "republic": "A kind of country.",
+  "thorax": "The body part just behind the head.",
+  "species": "One kind of living thing."
  },
  "art": {
   "under": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M80 8 C118 8 136 50 136 100 C136 160 110 192 80 192 C50 192 24 160 24 100 C24 50 42 8 80 8 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M30 56 H130' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M25 118 H135 M29 138 H131 M38 158 H122 M52 176 H108' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M25 92 H135' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M44 80 L80 74 L80 122 C68 122 56 104 44 96 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M116 80 L80 74 L80 122 C92 122 104 104 116 96 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 8 C278 8 296 50 296 100 C296 160 270 192 240 192 C210 192 184 160 184 100 C184 50 202 8 240 8 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M190 56 H290' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M185 118 H295 M189 138 H291 M198 158 H282 M212 176 H268' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M185 92 H295' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='222' cy='80' rx='15' ry='8' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(-8 222 80)'/><ellipse cx='258' cy='80' rx='15' ry='8' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round' transform='rotate(8 258 80)'/><path d='M160 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>",
@@ -124,7 +147,7 @@
     {
      "t": "learn",
      "h": "A complete change",
-     "b": "In <b>Holometabola</b> the young stage is a <b>larva</b>. It looks nothing like the adult. Then comes the <b>pupa</b>, a resting stage that does not eat. Inside it the body is rebuilt into the <b>imago</b>, the adult."
+     "b": "In <b>Holometabola</b> the young stage is a <b>larva</b>. It looks nothing like the adult. Then comes the <b>pupa</b>, a resting stage that does not eat. Last comes the <b>imago</b>, the adult. From the lecture (no slide): the body is rebuilt inside the pupa."
     },
     {
      "t": "order",
@@ -180,7 +203,7 @@
       ],
       [
        "Megaloptera",
-       "Alderflies. Smoky wings, few rough veins. Larva in water, gills on the abdomen."
+       "Alderflies. Smoky wings, rough veins. Larva in water, gills on the abdomen."
       ],
       [
        "Raphidioptera",
@@ -389,7 +412,7 @@
     {
      "t": "learn",
      "h": "Flies have two wings",
-     "b": "Flies (order <b>Diptera</b>) have only <b>one pair</b> of wings. The hind pair became <b>halteres</b>, small knobs that keep the balance in flight. Fly larvae have <b>no legs</b>."
+     "b": "Flies (order <b>Diptera</b>) have only <b>one pair</b> of wings. The hind pair became <b>halteres</b>, small knobs. From the lecture (no slide): they keep the balance in flight. Fly larvae have <b>no legs</b>."
     },
     {
      "t": "fill",
@@ -639,6 +662,290 @@
        46
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Larvae and look-alikes",
+   "src": "Lecture 7, pages 6, 8, 17, 41, 45, 47, 55-56; Seminar 7, pages 5, 7, 9-11, 17, 24-27, 30-31; Seminar 6, page 10; Protocol 7",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Larvae you may get to name",
+     "pts": [
+      [
+       "Neuroptera",
+       "Long sucking jaws. Antlions wait in a sand funnel."
+      ],
+      [
+       "Megaloptera",
+       "In water. Gills along the abdomen, 1 or 2 tail parts."
+      ],
+      [
+       "Trichoptera",
+       "In water, often in a case it built."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Whose larva is it?",
+     "bins": [
+      "Neuroptera",
+      "Megaloptera",
+      "Trichoptera"
+     ],
+     "items": [
+      [
+       "Gills along the abdomen",
+       1
+      ],
+      [
+       "Long sucking jaws",
+       0
+      ],
+      [
+       "Lives in a case it built",
+       2
+      ],
+      [
+       "Waits in a sand funnel",
+       0
+      ],
+      [
+       "One tail part",
+       1
+      ]
+     ],
+     "why": "Tail parts: 1 or 2 in Megaloptera, 2 long ones in Plecoptera, 3 in Ephemeroptera."
+    },
+    {
+     "t": "learn",
+     "h": "Count the prolegs",
+     "b": "Prolegs are the soft extra legs on the abdomen.",
+     "pts": [
+      [
+       "Lepidoptera",
+       "1 to 4 pairs, plus 1 pair at the rear end."
+      ],
+      [
+       "Symphyta",
+       "More than 4 pairs. One simple eye."
+      ],
+      [
+       "Apocrita",
+       "No legs at all."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Whose larva is it?",
+     "bins": [
+      "Lepidoptera",
+      "Symphyta",
+      "Apocrita"
+     ],
+     "items": [
+      [
+       "More than 4 pairs of prolegs",
+       1
+      ],
+      [
+       "1 to 4 pairs of prolegs and a rear pair",
+       0
+      ],
+      [
+       "No legs at all",
+       2
+      ],
+      [
+       "One simple eye and many prolegs",
+       1
+      ]
+     ],
+     "why": "A sawfly larva looks like a caterpillar but has more prolegs."
+    },
+    {
+     "t": "learn",
+     "h": "Do not be fooled",
+     "pts": [
+      [
+       "Rove beetle",
+       "Short elytra, but no pincers. Polyphaga."
+      ],
+      [
+       "Hoverfly",
+       "Wasp colours, but one pair of wings. Brachycera."
+      ],
+      [
+       "Mantispid",
+       "Grasping legs, but clear net wings. Neuroptera."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What do you write for this specimen?",
+     "pairs": [
+      [
+       "Rove beetle",
+       "Polyphaga"
+      ],
+      [
+       "Hoverfly",
+       "Brachycera"
+      ],
+      [
+       "Mantispid",
+       "Neuroptera"
+      ],
+      [
+       "Earwig",
+       "Dermaptera"
+      ]
+     ],
+     "why": "An earwig has short front wings too, but also pincers."
+    },
+    {
+     "t": "learn",
+     "h": "Two small signs",
+     "pts": [
+      [
+       "Plecoptera",
+       "The hind wing has a wide rear part, the anal lobe."
+      ],
+      [
+       "Trichoptera",
+       "Long palps beside the mouth."
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "The hind wing of Plecoptera has a large {anal lobe}. Beside the mouth of Trichoptera hang long {palps}.",
+     "extra": [
+      "halteres",
+      "combs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 7, pages 1, 7, 10, 32, 35, 44-45, 54; Seminar 7, pages 2, 10, 13-14, 21-22, 24-26, 29-31; Protocol 7",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Which life stage is found only in Holometabola?",
+     "a": "Pupa",
+     "w": [
+      "Nymph",
+      "Imago",
+      "Egg"
+     ],
+     "why": "Holometabola: larva, pupa, imago. Hemimetabola: nymph, imago."
+    },
+    {
+     "t": "pick",
+     "q": "How does an alderfly (Megaloptera) hold its wings at rest?",
+     "a": "Like a roof over the abdomen",
+     "w": [
+      "Flat on top of the abdomen",
+      "Straight out to both sides",
+      "Upright above the thorax"
+     ],
+     "why": "Stoneflies (Plecoptera) lay them flat."
+    },
+    {
+     "t": "pick",
+     "q": "What did the hind wings of Diptera become?",
+     "a": "Halteres",
+     "w": [
+      "Elytra",
+      "Hemelytra",
+      "Tegmina"
+     ],
+     "why": "The other three are kinds of front wings."
+    },
+    {
+     "t": "pick",
+     "q": "Which insects have hind coxae that divide the first abdomen segment?",
+     "a": "Adephaga",
+     "w": [
+      "Polyphaga",
+      "Symphyta",
+      "Brachycera"
+     ],
+     "why": "In Polyphaga the first segment stays whole and the hind coxae can move freely."
+    },
+    {
+     "t": "pick",
+     "q": "What joins the front and hind wings of Hymenoptera?",
+     "a": "Tiny hooks",
+     "w": [
+      "Flat scales",
+      "Sticky wax",
+      "Long hairs"
+     ],
+     "why": "That is why two pairs can look like one."
+    },
+    {
+     "t": "pick",
+     "q": "What is the mouthpart of an adult caddisfly (Trichoptera) called?",
+     "a": "Haustellum",
+     "w": [
+      "Halteres",
+      "Petiole",
+      "Arista"
+     ],
+     "why": "Butterflies (Lepidoptera) have a coiled proboscis."
+    },
+    {
+     "t": "pick",
+     "q": "It has short antennae with 3 or 4 segments, often with an arista. Which suborder is it?",
+     "a": "Brachycera",
+     "w": [
+      "Nematocera",
+      "Symphyta",
+      "Adephaga"
+     ],
+     "why": "Nematocera have long antennae with more than 4 segments."
+    },
+    {
+     "t": "pick",
+     "q": "Which feature separates Apocrita from Symphyta?",
+     "a": "A narrow waist",
+     "w": [
+      "Two pairs of wings",
+      "Wings joined by hooks",
+      "Chewing mouthparts"
+     ],
+     "why": "All Hymenoptera share the other three features. Symphyta have a broad waist."
+    },
+    {
+     "t": "pick",
+     "q": "Which is the largest order of insects in the world?",
+     "a": "Coleoptera",
+     "w": [
+      "Hymenoptera",
+      "Lepidoptera",
+      "Diptera"
+     ],
+     "why": "About 400,000 species. In the Czech Republic alone, Hymenoptera has the most species."
+    },
+    {
+     "t": "pick",
+     "q": "A larva lives in water in a case of sand or sticks. Which order is it?",
+     "a": "Trichoptera",
+     "w": [
+      "Megaloptera",
+      "Neuroptera",
+      "Lepidoptera"
+     ],
+     "why": "The larva of Megaloptera also lives in water, but it has no case."
     }
    ]
   },

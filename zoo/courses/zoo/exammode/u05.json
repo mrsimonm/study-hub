@@ -76,7 +76,71 @@
   "uterus": "The organ inside the mother where the young develops.",
   "whale": "A very large sea animal that breathes air.",
   "whales": "Very large sea animals that breathe air.",
-  "wolf": "A wild relative of the dog."
+  "wolf": "A wild relative of the dog.",
+  "breathing": "Taking air in and out.",
+  "lays": "Puts out of the body, as with eggs.",
+  "cool": "A little cold.",
+  "double": "Two times.",
+  "female": "The sex that lays eggs or bears young.",
+  "species": "One kind of living thing.",
+  "loop": "A round way that ends where it started.",
+  "shark": "A large fish with a skeleton of cartilage.",
+  "pigeon": "A grey bird common in cities.",
+  "eagle": "A very large bird of prey.",
+  "salamander": "An amphibian with a long tail.",
+  "reptiles": "The class with snakes, lizards and turtles.",
+  "amphibians": "The class with frogs and salamanders.",
+  "scales": "Small flat plates on the skin.",
+  "feathers": "The light cover of birds.",
+  "bare": "With nothing on it.",
+  "dolphin": "A small whale with a long snout.",
+  "flippers": "Flat limbs used for swimming.",
+  "oxygen": "The gas that animals need to breathe.",
+  "partial": "Not complete.",
+  "cerebrum": "One of the parts of the brain.",
+  "cerebellum": "One of the parts of the brain.",
+  "brain stem": "One of the parts of the brain.",
+  "stem": "A part that carries something.",
+  "occipital": "Located at the back of the head.",
+  "occipital lobe": "One of the parts of the brain.",
+  "coordinates": "Makes things work well together.",
+  "vision": "The sense of seeing.",
+  "bony": "With a skeleton of bone.",
+  "jaw": "The bone of the mouth that holds the teeth.",
+  "palate": "A part inside the mouth.",
+  "atlas": "The name of a bone.",
+  "axis": "The name of a bone.",
+  "vertebrae": "The small bones that form the backbone.",
+  "enamel": "One of the materials of a tooth.",
+  "dentin": "One of the materials of a tooth.",
+  "pulp": "One of the parts of a tooth.",
+  "synapsids": "A group of animals named after their skull.",
+  "therapsids": "A group of animals known from fossils.",
+  "cynodonts": "A group of animals known from fossils.",
+  "reproductive": "Having to do with having young.",
+  "tract": "A system of connected organs.",
+  "cloaca": "One shared opening of the body.",
+  "lateral": "At the side.",
+  "vagina": "A part of the female reproductive organs.",
+  "vaginas": "A part of the female reproductive organs.",
+  "cervix": "The lower, narrow end of the uterus.",
+  "chorion": "One of the thin skins around an embryo.",
+  "allantois": "One of the thin skins around an embryo.",
+  "amniotic": "With a bag of fluid around the embryo.",
+  "amnion": "One of the thin skins around an embryo.",
+  "yolk": "The yellow part of an egg.",
+  "yolk sac": "A bag inside an egg.",
+  "embryo": "A living thing at the very start of its development.",
+  "ray-finned": "With fins held by thin bony rays.",
+  "ray": "A thin line that starts at one point.",
+  "finned": "Having fins of a certain kind.",
+  "thermoneutral zone": "A range of outside temperatures that suit the body.",
+  "canines": "One kind of teeth.",
+  "hyraxes": "Small furry animals from Africa that look like large guinea pigs.",
+  "stable": "Staying the same.",
+  "minimal": "As low as possible.",
+  "lizards": "Reptiles with four legs and a long tail.",
+  "snakes": "Long reptiles without legs."
  },
  "art": {
   "heart": "<svg viewBox='0 0 300 220'><path d='M150 30 Q96 6 58 40 Q26 78 58 128 Q92 178 158 210 Q232 172 254 120 Q276 66 238 36 Q198 8 150 30 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='3'/><path d='M142 46 Q100 28 74 52 Q56 70 62 92 L142 92 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M160 46 Q198 26 226 48 Q246 68 240 92 L160 92 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M64 104 L142 104 L142 188 Q92 162 64 104 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><path d='M160 104 L238 104 Q216 160 160 190 Z' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2.5' stroke-linejoin='round'/><g stroke='var(--ink)' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M104 82 L104 112 M97 104 L104 113 L111 104'/><path d='M200 82 L200 112 M193 104 L200 113 L207 104'/></g></svg>",
@@ -168,7 +232,8 @@
        "Blubber",
        "thick fat under the skin of whales and dolphins"
       ]
-     ]
+     ],
+     "b": "From the lecture (no slide): guard hair gives the colour."
     },
     {
      "t": "match",
@@ -198,7 +263,7 @@
     {
      "t": "learn",
      "h": "Count the chambers",
-     "b": "In amphibians the ventricle is shared, so blood rich and poor in oxygen mixes.",
+     "b": "In amphibians the ventricle is shared, so blood rich and poor in oxygen mixes. Most reptiles also have 3 chambers. Crocodiles have 4.",
      "pts": [
       [
        "Fish",
@@ -405,7 +470,8 @@
        "Hypsodont",
        "high crown that wears down slowly; plant eaters"
       ]
-     ]
+     ],
+     "b": "From the lecture (no slide): who has which crown."
     },
     {
      "t": "fill",
@@ -418,7 +484,7 @@
     {
      "t": "learn",
      "h": "Legs under the body",
-     "b": "Mammals have their legs <b>under</b> the body, so they run fast. Reptiles and amphibians have them at the <b>sides</b>."
+     "b": "From the lecture (no slide): mammals have their legs <b>under</b> the body, so they run fast. Reptiles and amphibians have them at the <b>sides</b>. The lecturer calls this important."
     },
     {
      "t": "sort",
@@ -698,6 +764,483 @@
      ],
      "lie": "Rabbits belong to the rodents",
      "why": "Rabbits and hares have their own order, Lagomorpha."
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Blood, skin and heat compared",
+   "src": "Mammals, slides 10 and 15-17; Lecture 10, slide 11",
+   "items": [
+    {
+     "t": "learn",
+     "h": "One loop or two",
+     "b": "Fish have a <b>single loop</b>: heart, gills, body, heart. Land vertebrates have a <b>double loop</b>: one to the lungs and one to the body."
+    },
+    {
+     "t": "sort",
+     "q": "How many loops does the blood have?",
+     "bins": [
+      "Single loop",
+      "Double loop"
+     ],
+     "items": [
+      [
+       "Trout",
+       0
+      ],
+      [
+       "Lizard",
+       1
+      ],
+      [
+       "Shark",
+       0
+      ],
+      [
+       "Pigeon",
+       1
+      ],
+      [
+       "Horse",
+       1
+      ],
+      [
+       "Turtle",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The wall in the ventricle",
+     "b": "How well is the ventricle divided?",
+     "pts": [
+      [
+       "Amphibians",
+       "no wall, the blood mixes"
+      ],
+      [
+       "Most reptiles",
+       "a partial wall"
+      ],
+      [
+       "Crocodiles, birds, mammals",
+       "a complete wall, no mixing"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "How is the ventricle divided?",
+     "bins": [
+      "No wall",
+      "Partial wall",
+      "Complete wall"
+     ],
+     "items": [
+      [
+       "Frog",
+       0
+      ],
+      [
+       "Turtle",
+       1
+      ],
+      [
+       "Crocodile",
+       2
+      ],
+      [
+       "Salamander",
+       0
+      ],
+      [
+       "Eagle",
+       2
+      ],
+      [
+       "Dog",
+       2
+      ]
+     ],
+     "why": "Crocodiles are the exception among reptiles."
+    },
+    {
+     "t": "learn",
+     "h": "Three kinds of cover",
+     "b": "Reptiles have <b>scales</b>, birds have <b>feathers</b> and mammals have <b>hair</b>. Amphibian skin has none of these. It is bare and has many glands."
+    },
+    {
+     "t": "match",
+     "q": "Match the class with its skin.",
+     "pairs": [
+      [
+       "Reptiles",
+       "Scales"
+      ],
+      [
+       "Birds",
+       "Feathers"
+      ],
+      [
+       "Mammals",
+       "Hair"
+      ],
+      [
+       "Amphibians",
+       "Bare skin with glands"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The warm flipper trick",
+     "b": "A dolphin has blubber on its body, but not in its <b>flippers</b>. There, warm blood flows in next to cool blood that flows back, and it passes on its heat."
+    },
+    {
+     "t": "fill",
+     "q": "A dolphin's flippers have no {blubber}. Warm blood flowing in gives its {heat} to the cool blood flowing back.",
+     "extra": [
+      "oxygen",
+      "diaphragm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "title": "Brain, head and teeth compared",
+   "src": "Mammals, slides 21-23, 26 and 27; lecture recording 2021",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Three brains",
+     "b": "The <b>cerebrum</b> is the front part of the brain.",
+     "pts": [
+      [
+       "Bony fish",
+       "small cerebrum, bigger optic lobes"
+      ],
+      [
+       "Birds",
+       "large and smooth cerebrum"
+      ],
+      [
+       "Mammals",
+       "very large, folded cerebrum"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the animal with its brain.",
+     "pairs": [
+      [
+       "Bony fish",
+       "Optic lobes are bigger than the cerebrum"
+      ],
+      [
+       "Bird",
+       "Large, smooth cerebrum"
+      ],
+      [
+       "Mammal",
+       "Very large, folded cerebrum"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Jobs in the brain",
+     "pts": [
+      [
+       "Cerebellum",
+       "coordinates movement"
+      ],
+      [
+       "Brain stem",
+       "breathing and other vital functions"
+      ],
+      [
+       "Occipital lobe",
+       "vision"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the part of the brain with its job.",
+     "pairs": [
+      [
+       "Cerebellum",
+       "Coordinates movement"
+      ],
+      [
+       "Brain stem",
+       "Controls breathing"
+      ],
+      [
+       "Occipital lobe",
+       "Vision"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "New parts in the head",
+     "pts": [
+      [
+       "Ear bones",
+       "some were jaw bones in early synapsids"
+      ],
+      [
+       "Hard palate",
+       "roof of the mouth; complete in mammals"
+      ],
+      [
+       "Atlas and axis",
+       "first two neck vertebrae; let the head turn"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the part with its fact.",
+     "pairs": [
+      [
+       "Ear bones",
+       "Once part of the jaw"
+      ],
+      [
+       "Hard palate",
+       "Complete roof of the mouth"
+      ],
+      [
+       "Atlas and axis",
+       "First two neck vertebrae"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Layers of a tooth",
+     "b": "The crown of a tooth has hard <b>enamel</b> on the outside. Under it is <b>dentin</b>. In the middle is the soft <b>pulp</b> with blood vessels and nerves."
+    },
+    {
+     "t": "order",
+     "q": "Order the layers of a tooth from outside to inside.",
+     "items": [
+      "Enamel",
+      "Dentin",
+      "Pulp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "title": "Origin, eggs and numbers",
+   "src": "Mammals, slides 6, 7, 31-34",
+   "items": [
+    {
+     "t": "learn",
+     "h": "From synapsid to mammal",
+     "b": "Early <b>synapsids</b> lived about 300 million years ago, for example Dimetrodon. Then came the <b>therapsids</b>, then the <b>cynodonts</b>, and from them the mammals."
+    },
+    {
+     "t": "order",
+     "q": "Put the line to the mammals in order, oldest first.",
+     "items": [
+      "Early synapsids",
+      "Therapsids",
+      "Cynodonts",
+      "Mammals"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three female tracts",
+     "pts": [
+      [
+       "Monotremes",
+       "large eggs; everything opens into a cloaca"
+      ],
+      [
+       "Marsupials",
+       "two lateral vaginas and one medial vagina"
+      ],
+      [
+       "Placentals",
+       "one vagina; embryo linked to a placenta"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the group with its female reproductive tract.",
+     "pairs": [
+      [
+       "Monotremes",
+       "Opens into a cloaca"
+      ],
+      [
+       "Marsupials",
+       "Two lateral vaginas"
+      ],
+      [
+       "Placentals",
+       "One vagina"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Same bags inside",
+     "b": "The egg of a platypus holds an <b>amnion</b>, a <b>chorion</b>, an <b>allantois</b> and a <b>yolk sac</b>. The embryo of a placental mammal also has an amnion, a chorion and a yolk sac."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these is not found inside an amniotic egg?",
+     "a": "Cervix",
+     "w": [
+      "Chorion",
+      "Allantois",
+      "Yolk sac"
+     ],
+     "why": "The cervix is a part of the female reproductive tract."
+    },
+    {
+     "t": "learn",
+     "h": "Who has most species?",
+     "b": "In the slide table, ray-finned fish have 26,848 species, birds 9,934, amphibians 5,918 and mammals 5,416. Amphibians have the most <b>endangered</b> species: 1,811."
+    },
+    {
+     "t": "order",
+     "q": "Order the groups by number of species, most first.",
+     "items": [
+      "Ray-finned fish",
+      "Birds",
+      "Amphibians",
+      "Mammals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Mammals, slides 5, 8, 11, 16-18, 23, 27, 30, 45, 52 and 53",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Which structure is found only in mammals?",
+     "a": "Diaphragm",
+     "w": [
+      "Heart with four chambers",
+      "Amnion around the embryo",
+      "Lungs for breathing air"
+     ],
+     "why": "Hair and milk glands are also found only in mammals."
+    },
+    {
+     "t": "pick",
+     "q": "What is typical for the skull of a mammal?",
+     "a": "One opening behind the eye",
+     "w": [
+      "Two openings behind the eye",
+      "No opening behind the eye",
+      "Three openings behind the eye"
+     ],
+     "why": "This skull type is called synapsid."
+    },
+    {
+     "t": "pick",
+     "q": "In which animals does all blood mix in one ventricle without a wall?",
+     "a": "Amphibians",
+     "w": [
+      "Birds",
+      "Mammals",
+      "Crocodiles"
+     ],
+     "why": "The other three have a completely divided ventricle."
+    },
+    {
+     "t": "pick",
+     "q": "Which reptiles have a completely divided heart?",
+     "a": "Crocodiles",
+     "w": [
+      "Turtles",
+      "Lizards",
+      "Snakes"
+     ],
+     "why": "Most reptiles have a ventricle with a partial wall."
+    },
+    {
+     "t": "pick",
+     "q": "Where does the right ventricle of a mammal pump the blood?",
+     "a": "To the lungs",
+     "w": [
+      "To the whole body",
+      "To the left ventricle",
+      "To the right atrium"
+     ],
+     "why": "The left ventricle pumps blood to the whole body."
+    },
+    {
+     "t": "pick",
+     "q": "What does heterodont mean?",
+     "a": "Teeth of different types",
+     "w": [
+      "Teeth all of the same type",
+      "Teeth with a high crown",
+      "A jaw without any teeth"
+     ],
+     "why": "Mammals have incisors, canines, premolars and molars."
+    },
+    {
+     "t": "pick",
+     "q": "What is the metabolic rate like in the thermoneutral zone?",
+     "a": "Minimal and stable",
+     "w": [
+      "Rising as it gets colder",
+      "Rising as it gets hotter",
+      "At its highest level"
+     ],
+     "why": "It goes up when the temperature leaves this zone, in both directions."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these mammals lays eggs?",
+     "a": "Echidna",
+     "w": [
+      "Kangaroo",
+      "Opossum",
+      "Anteater"
+     ],
+     "why": "The echidna and the platypus are monotremes."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these animals belongs to Afrotheria?",
+     "a": "Manatee",
+     "w": [
+      "Sloth",
+      "Bat",
+      "Rabbit"
+     ],
+     "why": "Elephants, hyraxes and the aardvark belong there too."
+    },
+    {
+     "t": "pick",
+     "q": "How does the cerebrum of a mammal differ from that of a bird?",
+     "a": "It has a folded surface",
+     "w": [
+      "It has a smooth surface",
+      "It is smaller than the optic lobes",
+      "It is missing completely"
+     ],
+     "why": "The slide shows a smooth cerebrum in fish, amphibians, reptiles and birds."
     }
    ]
   },

@@ -92,7 +92,50 @@
   "upper": "The one that is higher.",
   "warty": "Covered with small bumps.",
   "yolk": "The yellow part of an egg.",
-  "yolk sac": "A bag inside an egg."
+  "yolk sac": "A bag inside an egg.",
+  "bone": "A hard part of the skeleton.",
+  "crocodiles": "Large armoured reptiles of rivers.",
+  "hair": "Thin threads that grow from the skin.",
+  "dangerous": "Able to hurt or kill.",
+  "lays": "Puts out of the body, as with eggs.",
+  "mother": "The female parent.",
+  "primitive": "Very early and simple.",
+  "species": "One kind of living thing.",
+  "surinam": "A country in South America.",
+  "lissamphibia": "A scientific name for a group of animals.",
+  "temnospondyli": "A group of animals known only from fossils.",
+  "sarcopterygii": "One of the big groups of fish.",
+  "actinopterygii": "One of the big groups of fish.",
+  "chondrichthyes": "One of the big groups of fish.",
+  "cyclostomata": "One of the big groups of vertebrates that live in water.",
+  "urostyle": "A bone found in some animals.",
+  "femur": "One of the long bones of a leg.",
+  "tibiofibula": "One of the long bones of a frog's leg.",
+  "quadrate": "A bone of the skull.",
+  "vertebrae": "The small bones that form the backbone.",
+  "tadpoles": "The young form of frogs.",
+  "vocal": "Having to do with the voice.",
+  "vocal sac": "A bag of skin that makes a frog's call louder.",
+  "dart": "A small arrow. Hunters put poison on it.",
+  "cryptodira": "One of the two suborders of turtles.",
+  "pleurodira": "One of the two suborders of turtles.",
+  "python": "A large snake that is not venomous.",
+  "pythons": "Large snakes that are not venomous.",
+  "cobra": "A venomous snake from Africa and Asia.",
+  "cobras": "Venomous snakes from Africa and Asia.",
+  "venom": "A poison that an animal injects.",
+  "neurotoxic": "Harmful to the nerves.",
+  "thermoreceptors": "Special sense cells found in some snakes.",
+  "leatherback": "One kind of sea turtle.",
+  "diving": "Swimming down under water.",
+  "oviparous": "A word for one way of having young.",
+  "viviparous": "A word for one way of having young.",
+  "parthenogenesis": "A special way of having young.",
+  "incubate": "To keep eggs warm until they hatch.",
+  "cretaceous": "The last period of the dinosaurs.",
+  "permian": "A period of Earth's history, before the dinosaurs.",
+  "limbs": "Arms and legs, or wings.",
+  "shed": "To lose something old, such as skin."
  },
  "art": {
   "egg": "<svg viewBox='0 0 320 210'><ellipse cx='160' cy='105' rx='136' ry='94' fill='var(--card)' stroke='var(--ink)' stroke-width='7'/><path d='M96 128 Q160 108 226 128 Q220 182 160 184 Q102 182 96 128 Z' fill='var(--ana-soft)' stroke='var(--ana)' stroke-width='3'/><ellipse cx='160' cy='74' rx='70' ry='44' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='4'/><path d='M160 118 L160 100' stroke='var(--trap)' stroke-width='4'/><path d='M132 70 Q134 52 152 54 Q162 58 160 68 Q182 62 196 78 Q200 96 184 98 Q188 86 176 84 Q164 100 148 90 Q134 88 132 70 Z' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='2.5' stroke-linejoin='round'/><circle cx='145' cy='66' r='3.5' fill='var(--ink)'/></svg>",
@@ -120,7 +163,7 @@
     {
      "t": "learn",
      "h": "Tiktaalik, the link",
-     "b": "<b>Tiktaalik</b> is a fossil between fish and tetrapods. Its body still looked like a fish, but it could lift its head. The change from fins to legs happened in the water."
+     "b": "<b>Tiktaalik</b> is a fossil between fish and tetrapods. Its body still looked like a fish. From the lecture (no slide): it could lift its head. The change from fins to legs happened in the water."
     },
     {
      "t": "lie",
@@ -224,7 +267,7 @@
     {
      "t": "learn",
      "h": "Forever young",
-     "b": "Some salamanders stay in the water and keep larval features such as outer gills, but they can still breed. This is <b>paedomorphosis</b>. A Mexican salamander called Ambystoma does it."
+     "b": "Some amphibians show <b>paedomorphosis</b>. From the lecture (no slide): they stay in the water and keep larval features such as outer gills, but they can still breed. A Mexican salamander called Ambystoma does it."
     },
     {
      "t": "pick",
@@ -643,6 +686,498 @@
        1
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Amphibians up close",
+   "src": "Lecture 10, slides 5, 10, 11, 15, 19, 21 and 26; Seminar Amphibians and reptiles, slides 7, 8 and 28",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two big names",
+     "b": "All amphibians alive today are called <b>Lissamphibia</b>. The first primitive amphibians were most probably the <b>Temnospondyli</b>."
+    },
+    {
+     "t": "fill",
+     "q": "All living amphibians are called {Lissamphibia}. The first primitive amphibians were most probably {Temnospondyli}.",
+     "extra": [
+      "Sarcopterygii",
+      "Gymnophiona"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Bones of a jumper",
+     "b": "Frogs have no tail, but they have a special bone.",
+     "pts": [
+      [
+       "Urostyle",
+       "one bone made of fused vertebrae"
+      ],
+      [
+       "Femur",
+       "upper bone of the back leg"
+      ],
+      [
+       "Tibiofibula",
+       "lower bone of the back leg"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the frog bone with its place.",
+     "pairs": [
+      [
+       "Urostyle",
+       "Fused vertebrae at the end of the back"
+      ],
+      [
+       "Femur",
+       "Upper part of the back leg"
+      ],
+      [
+       "Tibiofibula",
+       "Lower part of the back leg"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Lungs and young",
+     "pts": [
+      [
+       "Caecilians",
+       "left lung reduced; most give birth; young feed on the mother's skin"
+      ],
+      [
+       "Frogs",
+       "two lungs; only 10% care for their young"
+      ],
+      [
+       "Salamanders",
+       "some have reduced lungs; most care for their young"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which amphibians?",
+     "bins": [
+      "Caecilians",
+      "Frogs",
+      "Salamanders"
+     ],
+     "items": [
+      [
+       "Left lung is reduced",
+       0
+      ],
+      [
+       "Only 10% care for their young",
+       1
+      ],
+      [
+       "Most care for their young",
+       2
+      ],
+      [
+       "Young feed on the mother's skin",
+       0
+      ],
+      [
+       "Have a urostyle",
+       1
+      ],
+      [
+       "Most give birth to live young",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three famous frogs",
+     "pts": [
+      [
+       "Darwin's frog",
+       "tadpoles grow in the vocal sac"
+      ],
+      [
+       "Surinam toad",
+       "young grow in the mother's back"
+      ],
+      [
+       "Golden poison frog",
+       "one of the poison dart frogs"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the frog with its fact.",
+     "pairs": [
+      [
+       "Darwin's frog",
+       "Tadpoles in the vocal sac"
+      ],
+      [
+       "Surinam toad",
+       "Young in the back"
+      ],
+      [
+       "Golden poison frog",
+       "A poison dart frog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "title": "Necks, jaws and old skin",
+   "src": "Lecture 10, slides 37-41 and 48-52; Seminar Amphibians and reptiles, slide 17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Two ways to hide a head",
+     "b": "Turtles have two suborders.",
+     "pts": [
+      [
+       "Cryptodira",
+       "\"hidden neck\"; it bends up and down"
+      ],
+      [
+       "Pleurodira",
+       "\"side neck\"; it folds to the left or right"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which turtles?",
+     "bins": [
+      "Cryptodira",
+      "Pleurodira"
+     ],
+     "items": [
+      [
+       "Name means hidden neck",
+       0
+      ],
+      [
+       "Name means side neck",
+       1
+      ],
+      [
+       "Neck bends up and down",
+       0
+      ],
+      [
+       "Neck folds to the left or right",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One piece or many",
+     "b": "Snakes normally shed their old skin in <b>one piece</b>. Lizards, turtles and crocodiles shed it in <b>pieces</b>."
+    },
+    {
+     "t": "sort",
+     "q": "How does the old skin come off?",
+     "bins": [
+      "In one piece",
+      "In pieces"
+     ],
+     "items": [
+      [
+       "Python",
+       0
+      ],
+      [
+       "Lizard",
+       1
+      ],
+      [
+       "Turtle",
+       1
+      ],
+      [
+       "Cobra",
+       0
+      ],
+      [
+       "Crocodile",
+       1
+      ]
+     ],
+     "why": "Pythons and cobras are snakes."
+    },
+    {
+     "t": "learn",
+     "h": "Tools of a snake",
+     "pts": [
+      [
+       "Quadrate bone",
+       "movable; lets the jaw open wide"
+      ],
+      [
+       "Thermoreceptors",
+       "sense heat"
+      ],
+      [
+       "Neurotoxic venom",
+       "the most dangerous type, often fatal"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the snake tool with its fact.",
+     "pairs": [
+      [
+       "Quadrate bone",
+       "Lets the jaw open wide"
+      ],
+      [
+       "Thermoreceptors",
+       "Sense heat"
+      ],
+      [
+       "Neurotoxic venom",
+       "Most dangerous type"
+      ],
+      [
+       "Jacobson's organ",
+       "Detects smells"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The leatherback",
+     "b": "The <b>leatherback</b> is a sea turtle. It is almost endothermic, dives the deepest and travels up to 11,000 km. Like all turtles, it comes to land to lay its eggs."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "The leatherback is almost endothermic",
+      "The leatherback is the deepest diving sea turtle"
+     ],
+     "lie": "The leatherback lays its eggs in the sea",
+     "why": "All turtles lay their eggs on land."
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "title": "Eggs, sex and care",
+   "src": "Lecture 10, slides 15, 32, 35, 41, 42, 48 and 55; Seminar Amphibians and reptiles, slide 23",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Egg or live birth",
+     "b": "<b>Oviparous</b> animals lay eggs. <b>Viviparous</b> animals give birth to live young. All turtles and crocodiles lay eggs, and so do most snakes and lizards. Most caecilians give birth."
+    },
+    {
+     "t": "sort",
+     "q": "Oviparous or viviparous?",
+     "bins": [
+      "Oviparous",
+      "Viviparous"
+     ],
+     "items": [
+      [
+       "Turtles",
+       0
+      ],
+      [
+       "Most caecilians",
+       1
+      ],
+      [
+       "Crocodiles",
+       0
+      ],
+      [
+       "Most snakes",
+       0
+      ],
+      [
+       "Most lizards",
+       0
+      ],
+      [
+       "Give birth to live young",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Warm nest, other sex",
+     "b": "In some reptiles the <b>temperature</b> decides the sex of the young. Some lizards can breed without a male: <b>parthenogenesis</b>. Fertilization is normally internal; the mating organ is the <b>hemipenis</b>."
+    },
+    {
+     "t": "fill",
+     "q": "In some reptiles the {temperature} decides the sex of the young. Breeding without a male is called {parthenogenesis}.",
+     "extra": [
+      "yolk",
+      "amplexus"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Good parents",
+     "b": "Snakes do not care for their young. The exception is the <b>python</b>, which incubates its eggs. Crocodiles do care for their young."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Pythons incubate their eggs",
+      "Crocodiles care for their young"
+     ],
+     "lie": "Most snakes care for their young",
+     "why": "Snakes show no parental care. Pythons are the exception."
+    },
+    {
+     "t": "learn",
+     "h": "The last of its order",
+     "b": "The <b>tuatara</b> is the only species left in the order <b>Rhynchocephalia</b>. It has a row of spines on its neck and back and eats mostly insects."
+    },
+    {
+     "t": "pick",
+     "q": "Which order of reptiles has only one living species?",
+     "a": "Rhynchocephalia",
+     "w": [
+      "Crocodilia",
+      "Testudines",
+      "Squamata"
+     ],
+     "why": "The one species is the tuatara of New Zealand."
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 10, slides 3, 11, 15, 19, 30-32, 42, 48 and 58; Seminar Amphibians and reptiles, slides 17, 21 and 30",
+   "items": [
+    {
+     "t": "pick",
+     "q": "From which group of fish did the tetrapods evolve?",
+     "a": "Sarcopterygii",
+     "w": [
+      "Actinopterygii",
+      "Chondrichthyes",
+      "Cyclostomata"
+     ],
+     "why": "Sarcopterygii are the lobe-finned fish."
+    },
+    {
+     "t": "pick",
+     "q": "In which period did the first tetrapods evolve from fish?",
+     "a": "Devonian",
+     "w": [
+      "Jurassic",
+      "Cretaceous",
+      "Permian"
+     ],
+     "why": "It was the middle Devonian, 380 to 400 million years ago."
+    },
+    {
+     "t": "pick",
+     "q": "Which group has a urostyle?",
+     "a": "Frogs",
+     "w": [
+      "Salamanders",
+      "Caecilians",
+      "Snakes"
+     ],
+     "why": "The urostyle is one bone made of fused vertebrae."
+    },
+    {
+     "t": "pick",
+     "q": "Which order of amphibians has no limbs?",
+     "a": "Gymnophiona",
+     "w": [
+      "Anura",
+      "Caudata",
+      "Lissamphibia"
+     ],
+     "why": "These are the caecilians. Lissamphibia is the name for all living amphibians, not an order."
+    },
+    {
+     "t": "pick",
+     "q": "What is true for the eggs of amphibians?",
+     "a": "They have no shell and no amnion",
+     "w": [
+      "They have a hard shell and an amnion",
+      "They have a soft shell and an amnion",
+      "They have a hard shell but no amnion"
+     ],
+     "why": "That is why they need water or a moist place."
+    },
+    {
+     "t": "pick",
+     "q": "Which skin is typical for reptiles?",
+     "a": "Dry skin with keratin scales",
+     "w": [
+      "Moist skin with many glands",
+      "Dry skin with hair and glands",
+      "Moist skin with keratin scales"
+     ],
+     "why": "The dry skin has no glands and stops water loss."
+    },
+    {
+     "t": "pick",
+     "q": "How do snakes normally shed their skin?",
+     "a": "In one piece",
+     "w": [
+      "In many small pieces",
+      "First the tail, then the head",
+      "Only once in their life"
+     ],
+     "why": "Lizards, turtles and crocodiles shed it in pieces."
+    },
+    {
+     "t": "pick",
+     "q": "What is the lower part of the turtle shell called?",
+     "a": "Plastron",
+     "w": [
+      "Carapace",
+      "Urostyle",
+      "Quadrate"
+     ],
+     "why": "The carapace is the upper part."
+    },
+    {
+     "t": "pick",
+     "q": "Which snout is typical for an alligator?",
+     "a": "U-shaped, lower teeth hidden",
+     "w": [
+      "V-shaped, teeth always visible",
+      "U-shaped, teeth always visible",
+      "V-shaped, lower teeth hidden"
+     ],
+     "why": "The V-shaped snout with visible teeth is typical for a crocodile."
+    },
+    {
+     "t": "pick",
+     "q": "What do most lizards have that snakes do not have?",
+     "a": "Movable eyelids",
+     "w": [
+      "Jacobson's organ",
+      "Scales on the skin",
+      "Internal fertilization"
+     ],
+     "why": "Snakes cannot blink. The other three are found in both."
     }
    ]
   },
