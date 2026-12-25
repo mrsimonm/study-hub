@@ -43,7 +43,7 @@
   "ostia": "A part of a sponge.",
   "osculum": "A part of a sponge.",
   "spicules": "A part of a sponge.",
-  "gemmules": "Something that freshwater sponges make.",
+  "gemmules": "A word from the life of some water animals.",
   "choanocytes": "A kind of cell.",
   "cnidocytes": "A kind of cell.",
   "medusa": "One of the two body shapes of some water animals.",
@@ -63,7 +63,7 @@
   "radula": "A band of tiny teeth in the mouth.",
   "ligament": "A part of a mussel.",
   "adductor muscle": "A part of a mussel.",
-  "glochidium": "A word from the life of freshwater mussels.",
+  "glochidium": "The name of a young stage of some animals.",
   "valves": "The two halves of a mussel shell.",
   "operculum": "A lid on the foot of some snails.",
   "tips": "The far ends.",
@@ -87,7 +87,57 @@
   "gills": "Organs of many water animals.",
   "breathes": "Takes in air or oxygen.",
   "muscle": "The part of a body that pulls and moves it.",
-  "sting": "A sharp point that can inject poison."
+  "sting": "A sharp point that can inject poison.",
+  "contectus": "Part of a Latin animal name.",
+  "stagnalis": "Part of a Latin animal name.",
+  "corneus": "Part of a Latin animal name.",
+  "auricularia": "Part of a Latin animal name.",
+  "radix": "Part of a Latin animal name.",
+  "pomatia": "Part of a Latin animal name.",
+  "punctum": "Part of a Latin animal name.",
+  "pygmaeum": "Part of a Latin animal name.",
+  "cepaea": "Part of a Latin animal name.",
+  "hortensis": "Part of a Latin animal name.",
+  "cochlodina": "Part of a Latin animal name.",
+  "laminata": "Part of a Latin animal name.",
+  "succinea": "Part of a Latin animal name.",
+  "putris": "Part of a Latin animal name.",
+  "xerolenta": "Part of a Latin animal name.",
+  "obvia": "Part of a Latin animal name.",
+  "vulgaris": "Part of a Latin animal name.",
+  "limax": "Part of a Latin animal name.",
+  "cinereoniger": "Part of a Latin animal name.",
+  "anodonta": "Part of a Latin animal name.",
+  "anatina": "Part of a Latin animal name.",
+  "unio": "Part of a Latin animal name.",
+  "pictorum": "Part of a Latin animal name.",
+  "margaritifera": "Part of a Latin animal name.",
+  "pisidium": "Part of a Latin animal name.",
+  "keel": "A sharp ridge along the middle.",
+  "lip": "The edge of an opening.",
+  "striped": "With lines of another colour.",
+  "slim": "Thin, not wide.",
+  "specimen": "One real animal shown to you.",
+  "glochidia": "A word from the life of some water animals.",
+  "medusae": "A word from the life of some water animals.",
+  "cocoons": "Cases that protect eggs or young.",
+  "planula": "The name of a young stage of some animals.",
+  "trochophore": "The name of a young stage of some animals.",
+  "ephyra": "The name of a young stage of some animals.",
+  "larva": "A young animal that looks different from the adult.",
+  "polyplacophora": "A class of molluscs.",
+  "tubifex": "The Latin name of a thin red worm.",
+  "capsules": "Small closed cases.",
+  "drought": "A long time without water.",
+  "hole": "An opening.",
+  "breathing": "Taking in air.",
+  "coil": "A shape that winds round and round.",
+  "freshwater": "Water without salt, as in rivers and lakes.",
+  "front": "The side that points forward.",
+  "nearer": "Closer.",
+  "species": "One kind of animal.",
+  "teeth": "Hard points for biting or for holding things together.",
+  "tough": "Strong, hard to break."
  },
  "art": {
   "sponge": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M112 188 C78 145 82 75 124 32 L196 32 C238 75 242 145 208 188 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M136 166 C112 130 118 80 142 32 L178 32 C202 80 208 130 184 166 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='124' cy='75' r='5' fill='var(--acc)'/><circle cx='196' cy='75' r='5' fill='var(--acc)'/><circle cx='120' cy='97' r='5' fill='var(--acc)'/><circle cx='200' cy='97' r='5' fill='var(--acc)'/><circle cx='121' cy='119' r='5' fill='var(--acc)'/><circle cx='199' cy='119' r='5' fill='var(--acc)'/><circle cx='127' cy='141' r='5' fill='var(--acc)'/><circle cx='193' cy='141' r='5' fill='var(--acc)'/><path d='M98 64 H122 M222 64 H222' stroke='var(--card)' stroke-width='6'/><path d='M58 64 H80 M75 60 L80 64 L75 68' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 64 H240 M245 60 L240 64 L245 68' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 86 H116 M204 86 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 86 H80 M75 82 L80 86 L75 90' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 86 H240 M245 82 L240 86 L245 90' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 108 H116 M204 108 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 108 H80 M75 104 L80 108 L75 112' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 108 H240 M245 104 L240 108 L245 112' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M88 130 H116 M204 130 H232' stroke='var(--card)' stroke-width='6'/><path d='M58 130 H80 M75 126 L80 130 L75 134' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M262 130 H240 M245 126 L240 130 L245 134' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M160 60 V8 M154 15 L160 8 L166 15' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
@@ -202,7 +252,7 @@
     {
      "t": "learn",
      "h": "Hydrozoa, the class for the test",
-     "b": "The class <b>Hydrozoa</b> includes <b>Hydra</b>, a small freshwater polyp with a ring of tentacles. Hydra never has a medusa stage. Many other Hydrozoa grow as small branched colonies of polyps."
+     "b": "The class <b>Hydrozoa</b> includes <b>Hydra</b>, a small freshwater polyp with a ring of tentacles. Hydra never has a medusa stage. Another freshwater hydrozoan, <b>Craspedacusta</b>, does have a medusa. It is less than 2 cm wide."
     },
     {
      "t": "fill",
@@ -374,7 +424,8 @@
        "Stylommatophora",
        "2 pairs of tentacles, eyes on the tips. Mostly on land."
       ]
-     ]
+     ],
+     "b": "The missing lid: from the lecture (no slide)."
     },
     {
      "t": "sort",
@@ -581,6 +632,331 @@
      ],
      "lie": "Polychaeta are hermaphrodites",
      "why": "Polychaeta have separate sexes. Earthworms and leeches are hermaphrodites."
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Species on the exam slides",
+   "src": "Seminar 2 (2022), pages 37, 40, 41, 48, 51, 53-55, 57 and the pages marked Exam: 41, 58, 59, 60; Lecture 2, pages 28, 30, 31, 34, 35; List of taxa for the invertebrate test",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Water snails marked Exam",
+     "b": "In the 2022 seminar these species stand under the word Exam.",
+     "pts": [
+      [
+       "Caenogastropoda",
+       "<b>Viviparus contectus</b>, with a lid"
+      ],
+      [
+       "Basommatophora",
+       "<b>Lymnaea stagnalis</b> (pointed), <b>Planorbarius corneus</b> (flat coil), <b>Radix auricularia</b> (very wide opening)"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "You see this water snail in the test. What do you write?",
+     "bins": [
+      "Caenogastropoda",
+      "Basommatophora"
+     ],
+     "items": [
+      [
+       "Radix auricularia",
+       1
+      ],
+      [
+       "Viviparus contectus",
+       0
+      ],
+      [
+       "Planorbarius corneus",
+       1
+      ],
+      [
+       "Shell closed by a lid",
+       0
+      ],
+      [
+       "Lymnaea stagnalis",
+       1
+      ]
+     ],
+     "why": "Of the four species, only Viviparus has a lid."
+    },
+    {
+     "t": "learn",
+     "h": "Land snails marked Exam",
+     "b": "All are <b>Stylommatophora</b>. So are <b>Cochlodina laminata</b> (long, slim shell), <b>Succinea putris</b> and <b>Xerolenta obvia</b>.",
+     "pts": [
+      [
+       "Helix pomatia",
+       "Big shell, up to 5 cm"
+      ],
+      [
+       "Punctum pygmaeum",
+       "Tiny, up to 1.6 mm"
+      ],
+      [
+       "Cepaea hortensis",
+       "White-lipped snail, striped or yellow"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the land snail and its shell.",
+     "pairs": [
+      [
+       "Helix pomatia",
+       "Up to 5 cm"
+      ],
+      [
+       "Punctum pygmaeum",
+       "Up to 1.6 mm"
+      ],
+      [
+       "Cepaea hortensis",
+       "White lip, striped or yellow"
+      ],
+      [
+       "Cochlodina laminata",
+       "Long and slim"
+      ]
+     ],
+     "why": "Four different shells, one answer in the test: Stylommatophora."
+    },
+    {
+     "t": "learn",
+     "h": "Two slugs marked Exam",
+     "b": "Both are <b>Stylommatophora</b>. Look at the breathing hole and the back.",
+     "pts": [
+      [
+       "Arion vulgaris",
+       "Hole nearer the front. No keel (ridge) on the back."
+      ],
+      [
+       "Limax cinereoniger",
+       "Hole further back. A keel on the back."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which slug is it?",
+     "bins": [
+      "Arion",
+      "Limax"
+     ],
+     "items": [
+      [
+       "Keel on the back",
+       1
+      ],
+      [
+       "Breathing hole nearer the front",
+       0
+      ],
+      [
+       "No keel",
+       0
+      ],
+      [
+       "Breathing hole further back",
+       1
+      ]
+     ],
+     "why": "For both slugs you write Stylommatophora."
+    },
+    {
+     "t": "learn",
+     "h": "Mussels marked Exam",
+     "b": "For all of them you write <b>Bivalvia</b>. Look at the teeth where the valves join.",
+     "pts": [
+      [
+       "Anodonta anatina",
+       "No teeth, thin valves"
+      ],
+      [
+       "Unio pictorum, Margaritifera margaritifera",
+       "With teeth"
+      ],
+      [
+       "Pisidium",
+       "Young mussels sit on the gills of the mother, not on fish"
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "A mussel without teeth and with thin valves is {Anodonta}. In the test you write {Bivalvia} for every mussel.",
+     "extra": [
+      "Unio",
+      "Gastropoda"
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Final round. What do you write in the test?",
+     "bins": [
+      "Basommatophora",
+      "Stylommatophora",
+      "Bivalvia"
+     ],
+     "items": [
+      [
+       "Succinea putris",
+       1
+      ],
+      [
+       "Unio pictorum",
+       2
+      ],
+      [
+       "Radix auricularia",
+       0
+      ],
+      [
+       "Limax cinereoniger",
+       1
+      ],
+      [
+       "Pisidium",
+       2
+      ],
+      [
+       "Xerolenta obvia",
+       1
+      ],
+      [
+       "Lymnaea stagnalis",
+       0
+      ],
+      [
+       "Margaritifera margaritifera",
+       2
+      ]
+     ],
+     "why": "Never write the species. Write the lowest name on the list."
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 2, pages 3, 5, 14, 16, 20, 22, 26-28, 30-33, 40-43, 45, 47, 49; Seminar 2 (2022), pages 27, 31, 39, 53, 58, 59; List of taxa for the invertebrate test",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Through which part does water leave a sponge?",
+     "a": "Osculum",
+     "w": [
+      "Ostia",
+      "Choanocytes",
+      "Spicules"
+     ],
+     "why": "Water comes in through the ostia and leaves through the osculum."
+    },
+    {
+     "t": "pick",
+     "q": "How do freshwater sponges survive cold and drought?",
+     "a": "As gemmules",
+     "w": [
+      "As glochidia",
+      "As medusae",
+      "As cocoons"
+     ],
+     "why": "Gemmules are small tough capsules."
+    },
+    {
+     "t": "pick",
+     "q": "Which statement about Hydra is true?",
+     "a": "It has no medusa stage",
+     "w": [
+      "It has no tentacles",
+      "It lives only in the sea",
+      "It has three body layers"
+     ],
+     "why": "Hydra is a freshwater polyp with tentacles. Cnidaria have two body layers."
+    },
+    {
+     "t": "pick",
+     "q": "Which class of molluscs has no radula?",
+     "a": "Bivalvia",
+     "w": [
+      "Gastropoda",
+      "Cephalopoda",
+      "Polyplacophora"
+     ],
+     "why": "Mussels filter their food. They have no head and no radula."
+    },
+    {
+     "t": "pick",
+     "q": "Which young stage of freshwater mussels lives on the gills of fish?",
+     "a": "Glochidium",
+     "w": [
+      "Planula",
+      "Trochophore",
+      "Ephyra"
+     ],
+     "why": "Planula and ephyra belong to Cnidaria. The trochophore is a larva of Polychaeta."
+    },
+    {
+     "t": "pick",
+     "q": "Test specimen: a water snail with a flat coil and eyes at the base of its one pair of tentacles. What do you write?",
+     "a": "Basommatophora",
+     "w": [
+      "Stylommatophora",
+      "Caenogastropoda",
+      "Heterobranchia"
+     ],
+     "why": "It is Planorbarius corneus. Heterobranchia is true, but it is not the lowest name on the list."
+    },
+    {
+     "t": "pick",
+     "q": "Test specimen: a freshwater snail whose shell is closed by an operculum. What do you write?",
+     "a": "Caenogastropoda",
+     "w": [
+      "Basommatophora",
+      "Stylommatophora",
+      "Gastropoda"
+     ],
+     "why": "For example Viviparus contectus. Gastropoda is true, but it is not the lowest name on the list."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these has a keel on its back?",
+     "a": "Limax",
+     "w": [
+      "Arion",
+      "Helix",
+      "Lymnaea"
+     ],
+     "why": "Limax is a slug with a keel. Arion is a slug without one. Helix and Lymnaea have a coiled shell."
+    },
+    {
+     "t": "pick",
+     "q": "Tubifex tubifex is a thin red worm made of rings. It has no suckers and no parapodia. Which class is it?",
+     "a": "Oligochaeta",
+     "w": [
+      "Polychaeta",
+      "Hirudinea",
+      "Hydrozoa"
+     ],
+     "why": "Polychaeta have parapodia and Hirudinea have suckers. The earthworm is in the same class as Tubifex."
+    },
+    {
+     "t": "pick",
+     "q": "Which ringed worms have separate sexes?",
+     "a": "Polychaeta",
+     "w": [
+      "Oligochaeta",
+      "Hirudinea",
+      "All three classes"
+     ],
+     "why": "Oligochaeta and Hirudinea are hermaphrodites."
     }
    ]
   },

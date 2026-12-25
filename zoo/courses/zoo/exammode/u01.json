@@ -88,7 +88,78 @@
   "nest": "A place prepared for eggs.",
   "cyclostomes": "A small group of vertebrates. The name means round mouths.",
   "gnathostomes": "A large group of vertebrates. It is much larger than its sister group.",
-  "joke": "Something said to make people laugh."
+  "joke": "Something said to make people laugh.",
+  "plesiomorphy": "A word from the study of evolution, used for one kind of feature.",
+  "apomorphy": "A word from the study of evolution, used for one kind of feature.",
+  "germ": "Here: a layer of cells in a very young embryo.",
+  "germ layers": "Layers of cells in a very young embryo.",
+  "layers": "Sheets that lie on top of each other.",
+  "thyroid": "A gland in the neck of vertebrates.",
+  "relative": "A member of the same family.",
+  "relatives": "Members of the same family.",
+  "distant": "Far away.",
+  "cambrian": "A period of Earth history.",
+  "devonian": "A period of Earth history.",
+  "carboniferous": "A period of Earth history.",
+  "jurassic": "A period of Earth history.",
+  "newcomers": "Those who appear for the first time.",
+  "reptiles": "A group of vertebrates with dry skin, for example lizards.",
+  "tentacles": "Soft, thin feelers.",
+  "veins": "Tubes that carry blood to the heart.",
+  "scales": "Small, hard plates on the skin.",
+  "horny": "Made of the same material as fingernails.",
+  "semelparous": "A word that describes how often an animal breeds.",
+  "breeds": "Has young.",
+  "hermaphrodite": "A word about the sexes of an animal.",
+  "gonochoric": "A word about the sexes of an animal.",
+  "minerals": "Hard, stone-like substances.",
+  "mineralized": "Made hard by stone-like substances.",
+  "skeleton": "The frame that supports a body.",
+  "reduced": "Made smaller or lost.",
+  "respiratory": "Having to do with breathing.",
+  "cloaca": "One shared opening for waste and other things.",
+  "holothurin": "A substance named after the sea cucumbers.",
+  "cuvierian tubules": "Body parts named after the scientist Cuvier.",
+  "cuvierian": "Named after the scientist Cuvier.",
+  "tubules": "Very small tubes.",
+  "evisceration": "A word for one kind of defence.",
+  "defence": "A way to protect yourself.",
+  "insides": "The organs inside a body.",
+  "sexes": "Male and female.",
+  "males": "Animals that make sperm.",
+  "females": "Animals that make eggs.",
+  "belts": "Bands that go around something.",
+  "pyrosome": "A tunicate of the open sea.",
+  "colony": "A group of animals that live joined together.",
+  "glowing": "Giving off light.",
+  "hollow": "Empty inside.",
+  "blastopore": "The first opening of a very young embryo.",
+  "hemichordates": "A group of sea animals. The name means half chordates.",
+  "dorsal": "On the upper side of an animal.",
+  "ventral": "On the lower side of an animal.",
+  "centre": "The main place.",
+  "liver": "A large organ in the belly.",
+  "gallbladder": "A small bag that stores a liquid for digestion.",
+  "olfactores": "A name for one branch of the chordates.",
+  "algae": "Simple plant-like living things in water.",
+  "parasites": "Animals that live from another animal and harm it.",
+  "lungs": "Organs for breathing air.",
+  "gills": "Organs for breathing in water.",
+  "diffusion": "The slow spreading of a substance by itself.",
+  "lampreys": "Long, eel-like animals of rivers and seas.",
+  "bare": "Without a cover.",
+  "covered": "With something on top.",
+  "larvae": "Young forms that look different from the adult (plural of larva).",
+  "oxygen": "The gas that animals need to breathe.",
+  "vertebrates": "Animals with a backbone.",
+  "vertebrate": "Here: of an animal with a backbone.",
+  "muscle": "Body tissue that makes movement.",
+  "poison": "A substance that harms living things.",
+  "species": "One kind of living thing.",
+  "teeth": "Hard parts used for biting or scraping.",
+  "throwing": "Sending something out with force.",
+  "tunicate": "A sea animal with a coat of its own.",
+  "working": "Here: able to do its job."
  },
  "art": {
   "chord": "<svg viewBox='0 0 320 180'><path d='M14 92 Q40 42 110 42 L210 50 Q270 60 308 84 Q268 108 220 134 Q120 150 60 132 Q24 118 14 92 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5'/><path d='M48 60 Q120 52 210 60 Q262 66 284 77' fill='none' stroke='var(--teach)' stroke-width='5' stroke-linecap='round'/><path d='M44 80 Q130 72 210 79 T290 88' fill='none' stroke='var(--acc)' stroke-width='11' stroke-linecap='round'/><path d='M16 98 Q60 104 110 104 Q180 104 214 134' fill='none' stroke='var(--mute)' stroke-width='7'/><g stroke='var(--ink)' stroke-width='3.5' stroke-linecap='round'><line x1='62' y1='96' x2='56' y2='118'/><line x1='74' y1='97' x2='68' y2='121'/><line x1='86' y1='98' x2='80' y2='123'/><line x1='98' y1='98' x2='92' y2='124'/></g><ellipse cx='136' cy='127' rx='13' ry='9' fill='var(--trap)' stroke='var(--ink)' stroke-width='1.5'/></svg>"
@@ -631,6 +702,476 @@
       "Adult builds a nest and breeds",
       "Adult dies"
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Our closest relatives",
+   "src": "Lecture 8, slides 34-37 and 52; Introduction to Vertebrates, slides 5, 12, 13 and 17",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Old marks and new marks",
+     "pts": [
+      [
+       "Plesiomorphy",
+       "an old feature shared with other groups: three germ layers, mouth opens second, gill slits"
+      ],
+      [
+       "Apomorphy",
+       "a new feature of the group itself: notochord, nerve tube on the back, endostyle"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Old or new feature of the chordates?",
+     "bins": [
+      "Plesiomorphy",
+      "Apomorphy"
+     ],
+     "items": [
+      [
+       "Three germ layers",
+       0
+      ],
+      [
+       "Notochord",
+       1
+      ],
+      [
+       "Gill slits",
+       0
+      ],
+      [
+       "Nerve tube on the back",
+       1
+      ],
+      [
+       "Mouth opens second",
+       0
+      ],
+      [
+       "Endostyle",
+       1
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "What happens to them later",
+     "b": "Chordates that live in water keep their gill slits for life. Land vertebrates have them only as embryos. The <b>endostyle</b> turns into the <b>thyroid</b>, for example when a lamprey larva becomes an adult."
+    },
+    {
+     "t": "fill",
+     "q": "In land vertebrates gill slits exist only in the {embryo}. In a lamprey the {endostyle} turns into the {thyroid}.",
+     "extra": [
+      "heart",
+      "adult"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "A sea squirt is closer than a lancelet",
+     "b": "On the lecture tree, tunicates and vertebrates sit together in one group, the <b>Olfactores</b>. Lancelets branch off before them. So a sea squirt is a closer relative of you than a lancelet."
+    },
+    {
+     "t": "order",
+     "q": "Order them from the most distant to the closest relative of vertebrates.",
+     "items": [
+      "Echinoderms",
+      "Lancelets",
+      "Tunicates"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Who came when",
+     "b": "<b>Cambrian</b>: first chordates and vertebrates.",
+     "pts": [
+      [
+       "Devonian",
+       "first land vertebrates"
+      ],
+      [
+       "Carboniferous",
+       "first reptiles"
+      ],
+      [
+       "Jurassic",
+       "first birds"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the period with its newcomers.",
+     "pairs": [
+      [
+       "Cambrian",
+       "First chordates"
+      ],
+      [
+       "Devonian",
+       "First land vertebrates"
+      ],
+      [
+       "Carboniferous",
+       "First reptiles"
+      ],
+      [
+       "Jurassic",
+       "First birds"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "title": "Hagfish, lamprey and the skeleton",
+   "src": "Lecture 8, slides 48-54; Introduction to Vertebrates, slides 39, 41 and 44",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Look at a hagfish",
+     "b": "Hagfish live in the deep sea. They have no jaws and no scales. Around the mouth sit <b>four pairs of tentacles</b>. They also have extra hearts in their veins."
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Find it.",
+     "true": [
+      "Hagfish have tentacles around the mouth",
+      "Hagfish have extra hearts in their veins"
+     ],
+     "lie": "Hagfish are covered with scales",
+     "why": "The skin of hagfish has no scales. It makes a lot of slime."
+    },
+    {
+     "t": "learn",
+     "h": "Two faces of a lamprey",
+     "pts": [
+      [
+       "Larva",
+       "U-shaped mouth, eyes hidden under the skin, filters food"
+      ],
+      [
+       "Adult",
+       "round mouth with horny teeth, working eyes, one nostril"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Larva or adult lamprey?",
+     "bins": [
+      "Larva",
+      "Adult"
+     ],
+     "items": [
+      [
+       "U-shaped mouth",
+       0
+      ],
+      [
+       "Round mouth with horny teeth",
+       1
+      ],
+      [
+       "Eyes hidden under the skin",
+       0
+      ],
+      [
+       "Working eyes",
+       1
+      ],
+      [
+       "Filters food",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Breed once, then die",
+     "b": "Your slides count 38 lamprey species, and 18 of them are carnivores or parasites. A lamprey breeds only once and then dies. The word for this is <b>semelparous</b>."
+    },
+    {
+     "t": "fill",
+     "q": "The slides count {38} lamprey species. An animal that breeds once and then dies is called {semelparous}.",
+     "extra": [
+      "hermaphrodite",
+      "380"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "How the skeleton changed",
+     "b": "At first the inner skeleton had no minerals (lampreys). Then a mineralized <b>outer</b> skeleton appeared (old armoured fish). Later the <b>inner</b> skeleton became mineralized too (bony fish). In land vertebrates the outer one is reduced in the trunk."
+    },
+    {
+     "t": "order",
+     "q": "Put the steps of the vertebrate skeleton in order.",
+     "items": [
+      "Inner skeleton without minerals",
+      "Mineralized outer skeleton appears",
+      "Inner skeleton becomes mineralized",
+      "Outer skeleton is reduced in the trunk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "title": "Explain the sea cucumber",
+   "src": "Lecture 8, slides 7, 14-16, 19, 36, 39 and 42; Introduction to Vertebrates, slides 32 and 34",
+   "items": [
+    {
+     "t": "learn",
+     "h": "The slide that says Explain!!",
+     "b": "One slide shows a fish looking out of a sea cucumber and only says <b>Explain!!</b> It gives no answer. The slide before it helps: sea cucumbers breathe with <b>respiratory trees</b> in the <b>cloaca</b>, the opening at the rear end."
+    },
+    {
+     "t": "fill",
+     "q": "Sea cucumbers breathe with respiratory {trees}. They lie in the {cloaca}.",
+     "extra": [
+      "mouth",
+      "feet"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three ways to scare an enemy",
+     "pts": [
+      [
+       "Holothurin",
+       "a poison"
+      ],
+      [
+       "Cuvierian tubules",
+       "sticky threads"
+      ],
+      [
+       "Evisceration",
+       "it throws out its insides, which partly grow back"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the defence of a sea cucumber.",
+     "pairs": [
+      [
+       "Holothurin",
+       "Poison"
+      ],
+      [
+       "Cuvierian tubules",
+       "Sticky threads"
+      ],
+      [
+       "Evisceration",
+       "Throwing out the insides"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "One sex or both?",
+     "pts": [
+      [
+       "Gonochoric",
+       "males and females are separate: nearly all echinoderms, lancelets"
+      ],
+      [
+       "Hermaphrodite",
+       "male and female in one body: almost all tunicates"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Gonochoric or hermaphrodite?",
+     "bins": [
+      "Gonochoric",
+      "Hermaphrodite"
+     ],
+     "items": [
+      [
+       "Most echinoderms",
+       0
+      ],
+      [
+       "Most tunicates",
+       1
+      ],
+      [
+       "Lancelets",
+       0
+      ],
+      [
+       "Both sexes in one body",
+       1
+      ],
+      [
+       "Separate males and females",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Three kinds of tunicate",
+     "pts": [
+      [
+       "Sea squirt",
+       "the adult sits fixed"
+      ],
+      [
+       "Salp",
+       "swims in the open sea with open muscle belts"
+      ],
+      [
+       "Pyrosome",
+       "a glowing colony shaped like a hollow cylinder"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the tunicate.",
+     "pairs": [
+      [
+       "Sea squirt",
+       "Adult sits fixed"
+      ],
+      [
+       "Salp",
+       "Open muscle belts"
+      ],
+      [
+       "Pyrosome",
+       "Glowing hollow colony"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 8, slides 3-7, 15, 19, 34, 48-54; Introduction to Vertebrates, slides 4, 5, 7, 8, 13, 20, 39 and 41",
+   "items": [
+    {
+     "t": "pick",
+     "q": "What does the first opening (blastopore) of a deuterostome embryo become?",
+     "a": "Anus",
+     "w": [
+      "Mouth",
+      "Notochord",
+      "Gill slits"
+     ],
+     "why": "In deuterostomes the mouth opens second."
+    },
+    {
+     "t": "pick",
+     "q": "Which group belongs to the Ambulacraria?",
+     "a": "Hemichordates",
+     "w": [
+      "Lancelets",
+      "Tunicates",
+      "Lampreys"
+     ],
+     "why": "Ambulacraria are the echinoderms and the hemichordates."
+    },
+    {
+     "t": "pick",
+     "q": "Where do the nerve centre and the heart lie in vertebrates?",
+     "a": "Nerve centre dorsal, heart ventral",
+     "w": [
+      "Nerve centre ventral, heart dorsal",
+      "Both on the dorsal side",
+      "Both on the ventral side"
+     ],
+     "why": "In invertebrates it is the other way round."
+    },
+    {
+     "t": "pick",
+     "q": "Which organ of vertebrates comes from the endostyle?",
+     "a": "Thyroid",
+     "w": [
+      "Liver",
+      "Heart",
+      "Gallbladder"
+     ],
+     "why": "In lampreys the change happens during metamorphosis."
+    },
+    {
+     "t": "pick",
+     "q": "What fills the ambulacral system of echinoderms?",
+     "a": "Sea water",
+     "w": [
+      "Blood",
+      "Air",
+      "Slime"
+     ],
+     "why": "The water enters through the madreporite."
+    },
+    {
+     "t": "pick",
+     "q": "Which animal keeps a notochord along its whole body for life?",
+     "a": "Lancelet",
+     "w": [
+      "Adult sea squirt",
+      "Sea urchin",
+      "Starfish"
+     ],
+     "why": "Sea squirts have a notochord only as larvae. Echinoderms have none."
+    },
+    {
+     "t": "pick",
+     "q": "Which group is the closest relative of vertebrates on the lecture tree?",
+     "a": "Tunicates",
+     "w": [
+      "Lancelets",
+      "Echinoderms",
+      "Hemichordates"
+     ],
+     "why": "Tunicates and vertebrates together are called Olfactores."
+    },
+    {
+     "t": "pick",
+     "q": "What do hagfish and lampreys have in common?",
+     "a": "A round mouth without jaws",
+     "w": [
+      "A skin covered with scales",
+      "A mouth with strong jaws",
+      "A mineralized inner skeleton"
+     ],
+     "why": "Both have bare skin, and neither has jaws."
+    },
+    {
+     "t": "pick",
+     "q": "How does the larva of a lamprey feed?",
+     "a": "It filters its food",
+     "w": [
+      "It sucks blood from fish",
+      "It scrapes algae off rocks",
+      "It eats dead animals"
+     ],
+     "why": "Only some adult lampreys are parasites of fish."
+    },
+    {
+     "t": "pick",
+     "q": "How do sea cucumbers breathe?",
+     "a": "With respiratory trees in the cloaca",
+     "w": [
+      "With gill slits in the throat",
+      "With lungs next to the heart",
+      "With gills under a hard lid"
+     ],
+     "why": "Oxygen enters the respiratory trees by diffusion."
     }
    ]
   },
