@@ -99,7 +99,39 @@
   "neo": "A Greek word part. It means new.",
   "ensis": "A Latin word. It means sword.",
   "sternum": "The Latin word for chest.",
-  "rhynchos": "A Greek word. It means nose."
+  "rhynchos": "A Greek word. It means nose.",
+  "odonata": "An order of insects.",
+  "polyneoptera": "A big group of winged insects.",
+  "paraneoptera": "A big group of winged insects.",
+  "mask": "A mouthpart of some young insects.",
+  "slim": "Thin.",
+  "leaf-like": "Flat and thin, like a leaf.",
+  "direct": "Straight, with nothing in between.",
+  "indirect": "Through something else in between.",
+  "muscles": "Parts that pull and move the body.",
+  "mole cricket": "A stout insect that lives in the ground.",
+  "centrotus": "A small insect that sits on shrubs.",
+  "thorn": "A hard, sharp point.",
+  "water scorpion": "A flat brown insect that lives in ponds.",
+  "scorpion": "A hunter of warm, dry places.",
+  "cerci": "A pair of parts at the tail end of some insects.",
+  "cerocerci": "A tail part of some insects.",
+  "cauda": "A tail part of some insects.",
+  "siphunculi": "A part of some insects.",
+  "raptorial": "A kind of insect leg.",
+  "digging": "Making a hole in the ground.",
+  "mammals": "Animals with fur that give milk.",
+  "hemelytra": "A kind of insect front wing.",
+  "chewing": "Cutting and grinding food.",
+  "sucking": "Pulling in liquid.",
+  "cloudy": "Not fully clear.",
+  "hearing": "Noticing sounds.",
+  "wingless": "Without wings.",
+  "labium": "A part of the mouth of an insect.",
+  "mouthparts": "The parts around the mouth of an insect.",
+  "fan": "A thing that opens wide from one point.",
+  "prey": "An animal that is hunted.",
+  "specimen": "One animal shown for study."
  },
  "art": {
   "odonata": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M70 62 C52 90 40 140 48 176 C58 170 68 110 76 66 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M82 62 C100 90 112 140 104 176 C94 170 84 110 76 66 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M73 70 L79 70 L80 188 L72 188 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='76' cy='54' rx='11' ry='17' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M58 28 H94' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='54' cy='28' rx='9' ry='10' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='98' cy='28' rx='9' ry='10' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='76' cy='28' rx='9' ry='7' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M236 62 C206 44 176 44 166 54 C170 68 206 74 236 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 62 C270 44 300 44 310 54 C306 68 270 74 240 70 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M236 74 C210 72 178 82 172 98 C184 116 222 112 236 86 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M240 74 C266 72 298 82 304 98 C292 116 254 112 240 86 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M228 80 L248 80 L246 186 L230 186 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='238' cy='66' rx='14' ry='20' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='227' cy='34' rx='13' ry='13' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='249' cy='34' rx='13' ry='13' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M138 10 V190' stroke='var(--line)' stroke-width='2' stroke-dasharray='5 6'/></svg>",
@@ -177,11 +209,11 @@
      "pts": [
       [
        "Ephemeroptera",
-       "Mayflies. Nymph: 3 tail threads, gills on the abdomen. Winged <b>subimago</b> stage before the adult."
+       "Mayflies. Nymph: 3 tail threads, gills along the abdomen. Winged <b>subimago</b> stage before the adult."
       ],
       [
        "Plecoptera",
-       "Stoneflies. Nymph: 2 tail threads, gills near the legs. Adult wings lie flat."
+       "Stoneflies. Nymph: 2 tail threads, gills close to the legs, some also at the mouth or tail end. Adult wings lie flat."
       ]
      ]
     },
@@ -214,7 +246,7 @@
        1
       ],
       [
-       "Gills on the abdomen",
+       "Gills along the abdomen",
        0
       ]
      ]
@@ -315,7 +347,7 @@
     {
      "t": "learn",
      "h": "Leather wings and egg cases",
-     "b": "Mayflies and dragonflies have thin, clear wings. Cockroaches and mantises have leathery front wings, the <b>tegmina</b>, which protect the hind wings. They lay their eggs in a case, the <b>ootheca</b>."
+     "b": "Mayflies and dragonflies have thin, clear wings. Cockroaches and mantises have leathery front wings, the <b>tegmina</b>, which lie over the hind wings. They lay their eggs in a case, the <b>ootheca</b>."
     },
     {
      "t": "fill",
@@ -612,6 +644,281 @@
        83
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Water young and odd specimens",
+   "src": "Lecture 6, pages 11, 13, 19, 32, 36, 54-56, 61; Seminar 6, pages 3-4, 8-9, 14, 16, 18, 20-22, 25; Seminar 6 protocol",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Young Odonata live in water",
+     "b": "Both have the mask. Look at the body.",
+     "pts": [
+      [
+       "Zygoptera",
+       "Slim. Leaf-like gills at the tail end."
+      ],
+      [
+       "Anisoptera",
+       "Thick. No gills to see. From the lecture (no slide): they are hidden inside."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which nymph is it?",
+     "bins": [
+      "Zygoptera",
+      "Anisoptera",
+      "Ephemeroptera"
+     ],
+     "items": [
+      [
+       "Mask, slim body, leaf-like gills at the tail end",
+       0
+      ],
+      [
+       "Mask, thick body, no gills to see",
+       1
+      ],
+      [
+       "Three tail threads, gills along the abdomen",
+       2
+      ],
+      [
+       "Young of a damselfly",
+       0
+      ],
+      [
+       "Young of a dragonfly",
+       1
+      ]
+     ],
+     "why": "The mask is the folding lip of Odonata."
+    },
+    {
+     "t": "learn",
+     "h": "Two ways to move wings",
+     "pts": [
+      [
+       "Paleoptera",
+       "Muscles pull the wings themselves: direct wing muscles."
+      ],
+      [
+       "Neoptera",
+       "Muscles move the body wall, and the wings follow: indirect wing muscles."
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Paleoptera move their wings with {direct} muscles. Neoptera use {indirect} muscles and can {fold} the wings on the abdomen.",
+     "extra": [
+      "spread",
+      "leathery"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Odd ones on the table",
+     "pts": [
+      [
+       "Mole cricket",
+       "Digs with wide front legs. Still Ensifera."
+      ],
+      [
+       "Centrotus",
+       "A long thorn grows back from the pronotum. Auchenorrhyncha."
+      ],
+      [
+       "Water scorpion",
+       "Raptorial (grasping) front legs, long tail tube. Heteroptera."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "What do you write for this specimen?",
+     "pairs": [
+      [
+       "Mole cricket",
+       "Ensifera"
+      ],
+      [
+       "Centrotus with a long thorn",
+       "Auchenorrhyncha"
+      ],
+      [
+       "Water scorpion",
+       "Heteroptera"
+      ]
+     ],
+     "why": "The water scorpion is an insect with six legs, not a scorpion."
+    },
+    {
+     "t": "learn",
+     "h": "Look at the tail end",
+     "pts": [
+      [
+       "Dermaptera",
+       "Cerci like strong pincers."
+      ],
+      [
+       "Aphidoidea",
+       "A small tail, the cauda, between two siphunculi."
+      ],
+      [
+       "Coccoidea, male",
+       "Long white threads, the cerocerci."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Whose tail end is it?",
+     "bins": [
+      "Dermaptera",
+      "Aphidoidea",
+      "Coccoidea"
+     ],
+     "items": [
+      [
+       "Cauda",
+       1
+      ],
+      [
+       "Cerci like pincers",
+       0
+      ],
+      [
+       "Cerocerci of the male",
+       2
+      ],
+      [
+       "Two siphunculi",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 6, pages 8, 13, 19, 28, 33, 46, 54, 59; Seminar 6, pages 3, 5, 7-8, 11, 13-15, 17-18, 24; Seminar 6 protocol",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Which life stage is found only in Ephemeroptera?",
+     "a": "Subimago",
+     "w": [
+      "Nymph",
+      "Imago",
+      "Egg"
+     ],
+     "why": "The subimago has cloudy wings. It moults once more into the imago."
+    },
+    {
+     "t": "pick",
+     "q": "Where do the nymphs of mayflies carry their gills?",
+     "a": "Along the abdomen",
+     "w": [
+      "Close to the legs",
+      "Around the mouth",
+      "On the antennae"
+     ],
+     "why": "Gills close to the legs or mouth belong to stonefly nymphs (Plecoptera)."
+    },
+    {
+     "t": "pick",
+     "q": "Which group does not fold its wings on the abdomen?",
+     "a": "Paleoptera",
+     "w": [
+      "Neoptera",
+      "Polyneoptera",
+      "Paraneoptera"
+     ],
+     "why": "Paleoptera are the mayflies and Odonata. Polyneoptera and Paraneoptera are parts of Neoptera."
+    },
+    {
+     "t": "pick",
+     "q": "Which order has nymphs that catch prey with a mask?",
+     "a": "Odonata",
+     "w": [
+      "Ephemeroptera",
+      "Plecoptera",
+      "Mantodea"
+     ],
+     "why": "The mask is a changed lower lip (labium)."
+    },
+    {
+     "t": "pick",
+     "q": "What kind of front legs does a mantis use for hunting?",
+     "a": "Raptorial",
+     "w": [
+      "Jumping",
+      "Digging",
+      "Swimming"
+     ],
+     "why": "Raptorial legs are made for grasping prey."
+    },
+    {
+     "t": "pick",
+     "q": "Where are the hearing organs of Caelifera?",
+     "a": "On the abdomen",
+     "w": [
+      "On the front legs",
+      "On the antennae",
+      "On the front wings"
+     ],
+     "why": "They sit on the first abdomen segment. In Ensifera they are on the front legs."
+    },
+    {
+     "t": "pick",
+     "q": "What are hemelytra?",
+     "a": "Front wings, half hard and half thin",
+     "w": [
+      "Front wings, hard all over",
+      "Front wings, thin all over",
+      "Hind wings, folded like a fan"
+     ],
+     "why": "They belong to Heteroptera. The base is hard, the tip is thin."
+    },
+    {
+     "t": "pick",
+     "q": "Which group has chewing mouthparts?",
+     "a": "Blattodea",
+     "w": [
+      "Aphidoidea",
+      "Heteroptera",
+      "Sternorrhyncha"
+     ],
+     "why": "The other three pierce and suck."
+    },
+    {
+     "t": "pick",
+     "q": "Which suborder is wingless and sucks the blood of mammals only?",
+     "a": "Anoplura",
+     "w": [
+      "Heteroptera",
+      "Auchenorrhyncha",
+      "Caelifera"
+     ],
+     "why": "Sucking lice hold on to hair with strong claws."
+    },
+    {
+     "t": "pick",
+     "q": "What are the two little tubes on the abdomen of an aphid called?",
+     "a": "Siphunculi",
+     "w": [
+      "Cerocerci",
+      "Tegmina",
+      "Cerci"
+     ],
+     "why": "The small tail between them is the cauda."
     }
    ]
   },

@@ -48,6 +48,70 @@
   "why": "Darwin: competition between individuals; Wallace: the environment."
  },
  {
+  "id": "k1-4",
+  "t": "t1",
+  "q": "Which statements about the modes of selection are true?",
+  "right": [
+   "Stabilising selection favours intermediate phenotypes",
+   "Directional selection shifts the average trait value",
+   "Disruptive selection favours both extremes",
+   "Antibiotic resistance is an example of directional selection"
+  ],
+  "wrong": [
+   "Stabilising selection increases variation",
+   "Human birth weight is an example of disruptive selection"
+  ],
+  "why": "Stabilising favours the middle (birth weight), directional one extreme (antibiotic resistance), disruptive both extremes."
+ },
+ {
+  "id": "k1-5",
+  "t": "t1",
+  "q": "Which founders of ecology are matched with the right idea?",
+  "right": [
+   "Linnaeus: modern taxonomy",
+   "Humboldt: plant distributions linked to climate and altitude",
+   "Willdenow: similar climates give similar vegetation",
+   "Warming: plant ecology"
+  ],
+  "wrong": [
+   "Theophrastus: evolution by natural selection",
+   "Darwin: father of biogeography"
+  ],
+  "why": "Lecture 2: Darwin and Wallace found natural selection. Humboldt and Wallace are the names linked to biogeography."
+ },
+ {
+  "id": "k1-6",
+  "t": "t1",
+  "q": "Which statements about temperature and organisms are true?",
+  "right": [
+   "Ectotherms rely mainly on external heat",
+   "Birds and mammals are endotherms",
+   "Temperature falls with elevation",
+   "Extreme temperatures often limit distributions"
+  ],
+  "wrong": [
+   "Most reptiles make their body heat by metabolism",
+   "A rise of 10 °C often halves the rate of enzyme processes"
+  ],
+  "why": "Enzyme rates often double with each 10 °C. Average temperature falls by about 0.7 °C per 100 m of elevation."
+ },
+ {
+  "id": "k1-7",
+  "t": "t1",
+  "q": "Which statements about sexual selection are true?",
+  "right": [
+   "Darwin saw it as a special case of natural selection",
+   "Intrasexual selection is competition within one sex for mates",
+   "Intersexual selection is mate choice by the other sex"
+  ],
+  "wrong": [
+   "It favours only traits that help survival",
+   "Wallace thought female choice was its main force",
+   "Two males fighting for females is intersexual selection"
+  ],
+  "why": "Intra = within one sex, inter = between the sexes. Wallace stressed survival benefits instead of female choice."
+ },
+ {
   "id": "k2-1",
   "t": "t2",
   "q": "Which ecogeographical rules are stated correctly?",
@@ -78,6 +142,54 @@
    "It applies only to birds"
   ],
   "why": "Generally holds, but context- and lineage-dependent; methods matter."
+ },
+ {
+  "id": "k2-3",
+  "t": "t2",
+  "q": "Which results of island rule studies are correct?",
+  "right": [
+   "Foster found that most island rodents were larger",
+   "Foster found that most island carnivores were smaller",
+   "Meiri et al. found no clear signal once family relations were controlled",
+   "Benítez-López et al. found the pattern in mammals, birds and reptiles"
+  ],
+  "wrong": [
+   "Foster found that most island artiodactyls were larger",
+   "Benítez-López et al. found the strongest pattern in amphibians"
+  ],
+  "why": "Artiodactyls (such as deer) got smaller. In amphibians the pattern was weak."
+ },
+ {
+  "id": "k2-4",
+  "t": "t2",
+  "q": "Which results of the bird song study are correct?",
+  "right": [
+   "Complexity was the number of different note types in 50 notes",
+   "Songs are more complex in northern temperate regions than in the tropics",
+   "Song-learning oscines have more complex songs than suboscines",
+   "Migratory oscines have more complex songs"
+  ],
+  "wrong": [
+   "Species with bigger brains have more complex songs",
+   "Oscines in forests have more complex songs than those in open habitats"
+  ],
+  "why": "Forests go with simpler songs. The study found no support for complex song as a signal of intelligence."
+ },
+ {
+  "id": "k2-5",
+  "t": "t2",
+  "q": "Which factors combine to give extremely complex bird songs, according to Lecture 3?",
+  "right": [
+   "Vocal learning",
+   "Ecological context",
+   "Evolutionary history"
+  ],
+  "wrong": [
+   "Large brain size",
+   "Strong sexual selection",
+   "Many species in the same area"
+  ],
+  "why": "There is no single driver. The common ideas of sexual selection, species recognition and intelligence were not supported."
  },
  {
   "id": "k3-1",
@@ -112,6 +224,38 @@
   "why": "Stott et al. 2024: life histories are not just fast or slow."
  },
  {
+  "id": "k3-3",
+  "t": "t3",
+  "q": "Which life-history examples from Group 1 are correct?",
+  "right": [
+   "Pacific salmon reproduce once and then die",
+   "European rabbits reproduce several times",
+   "The harvest mouse matures within weeks",
+   "The American robin invests a lot in its young"
+  ],
+  "wrong": [
+   "The acacia tree invests a lot in its young",
+   "The African bush elephant matures within 2 years"
+  ],
+  "why": "Salmon are semelparous, rabbits iteroparous. The elephant matures at 12 to 20 years."
+ },
+ {
+  "id": "k3-4",
+  "t": "t3",
+  "q": "Which organisms or groups do NOT fit the fast to slow line well, or lack evidence for it?",
+  "right": [
+   "Marine turtles",
+   "Most trees",
+   "Invertebrates other than insects"
+  ],
+  "wrong": [
+   "Mammals",
+   "Birds",
+   "Corals"
+  ],
+  "why": "Trees live long and mature late but still have many offspring. The line works well for tetrapods, vascular plants and corals."
+ },
+ {
   "id": "k4-1",
   "t": "t4",
   "q": "Which statements about Allee effects are true?",
@@ -142,6 +286,38 @@
    "Bark beetles prefer cold climates"
   ],
   "why": "Mechanisms: mates, safety, teamwork, changing habitat."
+ },
+ {
+  "id": "k4-3",
+  "t": "t4",
+  "q": "Which statements about the evidence for Allee effects are true?",
+  "right": [
+   "Most experiments measure costs to individuals",
+   "Clear field evidence of some kind was found in 63 of 91 studies",
+   "Only about 1 % of wild records show it at population level",
+   "Atlantic cod produced fewer young per spawner at low numbers"
+  ],
+  "wrong": [
+   "The stricter the test, the more evidence there is",
+   "Muir et al. found that the effect depends on the taxon, not the mechanism"
+  ],
+  "why": "The stricter the test, the rarer the evidence: 69 %, then 8 %, then 1 %. The size of the effect varies by mechanism, not taxon."
+ },
+ {
+  "id": "k4-4",
+  "t": "t4",
+  "q": "Which statements about rescue and connected patches are true?",
+  "right": [
+   "Immigrants can delay local extinction",
+   "Isolated Glanville fritillary populations did worse when very small",
+   "Dispersal can also pull a patch below its Allee threshold"
+  ],
+  "wrong": [
+   "Isolated patches receive the most immigrants",
+   "Large isolated fritillary populations did much worse than connected ones",
+   "The rescue effect needs a strong Allee effect"
+  ],
+  "why": "More connection usually helps, but an Allee pit happens when a patch loses too many individuals and gets too little rescue."
  },
  {
   "id": "k5-1",
@@ -176,6 +352,38 @@
   "why": "Krebs 1995: ~11× with both; Oli 2026: capture-mark-recapture over 43 years."
  },
  {
+  "id": "k5-3",
+  "t": "t5",
+  "q": "Which statements about the Krebs et al. 1995 experiment are true?",
+  "right": [
+   "Fences kept out mammalian predators",
+   "Birds of prey could still hunt the hares",
+   "Extra food alone gave about 3 times more hares",
+   "Keeping predators out gave about 2 times more hares"
+  ],
+  "wrong": [
+   "Fertilised plots had about 11 times more hares",
+   "The fenced plots had no decline"
+  ],
+  "why": "Only food and fences together reached about 11 times. Fertiliser helped the plants, not the hares."
+ },
+ {
+  "id": "k5-4",
+  "t": "t5",
+  "q": "Which are NON-LETHAL effects of predators on prey?",
+  "right": [
+   "Stress caused by the risk of being caught",
+   "Prey avoid good feeding places",
+   "Prey change their behaviour"
+  ],
+  "wrong": [
+   "The prey is killed and eaten",
+   "A parasitoid kills its host",
+   "A seed is eaten by a mouse"
+  ],
+  "why": "Non-lethal effects are stress and changed behaviour. In the glossary, parasitoids and seed predation count as predation."
+ },
+ {
   "id": "k6-1",
   "t": "t6",
   "q": "Which statements about food-web structure are true?",
@@ -190,6 +398,54 @@
    "Complex webs are always stable"
   ],
   "why": "Complexity supports resilience but is not automatically stable."
+ },
+ {
+  "id": "k6-2",
+  "t": "t6",
+  "q": "Which statements about Paine 1966 are true?",
+  "right": [
+   "He removed the predatory sea star Pisaster",
+   "The number of species fell from 15 to 8",
+   "Mussels took over the space",
+   "It shows the effect of a keystone species"
+  ],
+  "wrong": [
+   "Species number rose after the removal",
+   "He removed the mussels and the sea stars increased"
+  ],
+  "why": "Without the predator one strong competitor, the mussel, took the space and pushed the others out."
+ },
+ {
+  "id": "k6-3",
+  "t": "t6",
+  "q": "Which statements about keystone and dominant species are true?",
+  "right": [
+   "A keystone species has a large effect for its small biomass",
+   "A dominant species has a large effect because of its high biomass",
+   "Removing a keystone species can change the whole community"
+  ],
+  "wrong": [
+   "Keystone and dominant mean the same",
+   "A keystone species is known by its high number of individuals",
+   "A dominant species is rare in its community"
+  ],
+  "why": "Keystone: the role counts. Dominant: the mass counts."
+ },
+ {
+  "id": "k6-4",
+  "t": "t6",
+  "q": "Which statements about disturbance and change in food webs are true?",
+  "right": [
+   "High modularity helps to keep a disturbance inside one module",
+   "With low modularity a disturbance spreads more easily",
+   "Invasive species can cause rewiring",
+   "Other prey to switch to supports resilience"
+  ],
+  "wrong": [
+   "Rewiring always harms the ecosystem",
+   "About 90 % of the energy passes to the next trophic level"
+  ],
+  "why": "Rewiring can buffer a web or create risky new links. Only about 10 % of the energy reaches the next level."
  },
  {
   "id": "k7-1",
@@ -224,6 +480,38 @@
   "why": "Point → alpha → beta → gamma."
  },
  {
+  "id": "k7-3",
+  "t": "t7",
+  "q": "Which statements about the history of the latitudinal gradient are true?",
+  "right": [
+   "In warm periods the tropical zone was larger",
+   "Gradients are sharper in cold periods",
+   "Most groups evolved under tropical conditions",
+   "Fossil records can be biased"
+  ],
+  "wrong": [
+   "Most species left the tropics and lost their tropical needs",
+   "Fossils show that gradients exist only today"
+  ],
+  "why": "Tropical conservatism: most lineages stayed adapted to the tropics."
+ },
+ {
+  "id": "k7-4",
+  "t": "t7",
+  "q": "Which groups are exceptions to the latitudinal diversity gradient?",
+  "right": [
+   "Parasites",
+   "Aquatic flora",
+   "Secondary marine mammals",
+   "Secondary marine birds"
+  ],
+  "wrong": [
+   "Most land vertebrates",
+   "Most land plants"
+  ],
+  "why": "Aquatic flora peaks in temperate zones. Secondary marine mammals and birds are richer toward the poles."
+ },
+ {
   "id": "k8-1",
   "t": "t8",
   "q": "Which statements about counting species are true?",
@@ -254,6 +542,38 @@
    "Functional"
   ],
   "why": "Each highlights different processes and gives different counts."
+ },
+ {
+  "id": "k8-3",
+  "t": "t8",
+  "q": "Which estimates of species number are matched correctly?",
+  "right": [
+   "May: 10 to 50 million animals, from body size",
+   "Raven: 3 to 5 million large organisms, from the latitudinal gradient",
+   "Hodkinson and Casson: about 1.8 to 2.6 million insects",
+   "Mora et al.: about 8.7 million species, from higher taxa"
+  ],
+  "wrong": [
+   "Joppa et al.: 80 % of plant species are still unknown",
+   "Mora et al.: about 87 million species, from DNA"
+  ],
+  "why": "Joppa et al. estimated that 13 to 18 % of plant species are still to be found."
+ },
+ {
+  "id": "k8-4",
+  "t": "t8",
+  "q": "Where does the biological species concept have problems?",
+  "right": [
+   "Asexual organisms",
+   "Populations separated by geography",
+   "Plants that hybridise often"
+  ],
+  "wrong": [
+   "Animals that breed only with their own kind",
+   "Species that look different",
+   "A horse and a donkey with a sterile mule"
+  ],
+  "why": "The concept needs breeding. A sterile mule fits it well: the parents stay separate species."
  },
  {
   "id": "k9-1",
@@ -288,6 +608,54 @@
   "why": "Background rates come from the fossil record (~2 E/MSY)."
  },
  {
+  "id": "k9-3",
+  "t": "t9",
+  "q": "Which statements about extinction rates are true?",
+  "right": [
+   "Ceballos et al. used a background rate of 2 E/MSY",
+   "Amphibians have the highest modern rate compared with the background",
+   "Most recorded vertebrate extinctions since 1500 came after 1900",
+   "The highly conservative estimate counts only species listed as extinct"
+  ],
+  "wrong": [
+   "About 477 vertebrate extinctions were expected since 1900 at the background rate",
+   "The background rate includes human influence"
+  ],
+  "why": "About 9 were expected since 1900, but the conservative count is 477."
+ },
+ {
+  "id": "k9-4",
+  "t": "t9",
+  "q": "Which numbers for the Big Five are correct?",
+  "right": [
+   "End-Permian: about 96 % of species lost",
+   "End-Cretaceous: about 76 % of species lost",
+   "Late Devonian: about 75 % of species lost"
+  ],
+  "wrong": [
+   "End-Ordovician: about 40 % of species lost",
+   "End-Triassic: about 96 % of species lost",
+   "End-Permian: the smallest of the five"
+  ],
+  "why": "Ordovician 86, Devonian 75, Permian 96, Triassic 80, Cretaceous 76. The Permian was the worst."
+ },
+ {
+  "id": "k9-5",
+  "t": "t9",
+  "q": "Which statements about extinction debt are true?",
+  "right": [
+   "Species can survive for decades after the damage",
+   "Loss of a partner species can cause it",
+   "Restoring habitat in time can still prevent the loss",
+   "Taurepo shrubs lost their bird pollinators around 1870"
+  ],
+  "wrong": [
+   "It means that a species is already extinct",
+   "It affects only animals"
+  ],
+  "why": "The debt is a time lag between damage and extinction, and that is also the chance to act."
+ },
+ {
   "id": "k10-1",
   "t": "t10",
   "q": "Which are DIRECT drivers of biodiversity loss?",
@@ -318,6 +686,54 @@
    "Wild mammal biomass has increased"
   ],
   "why": "Plants ≈450 Gt C; animals ≈2; wild mammals down ~82.5 %."
+ },
+ {
+  "id": "k10-3",
+  "t": "t10",
+  "q": "Which statements about the ranking of direct drivers are true?",
+  "right": [
+   "Land and sea use change is ranked first overall",
+   "Direct exploitation is ranked second overall",
+   "Direct exploitation is ranked first in the sea",
+   "Climate change is ranked below pollution overall"
+  ],
+  "wrong": [
+   "Climate change is ranked first overall",
+   "Invasive alien species are ranked second overall"
+  ],
+  "why": "Order on the Group 8 slide: land/sea use, direct exploitation, pollution, climate change, invasive alien species."
+ },
+ {
+  "id": "k10-4",
+  "t": "t10",
+  "q": "For which dimensions of biodiversity is land and sea use change the leading driver?",
+  "right": [
+   "Species populations",
+   "Ecosystem structure",
+   "Ecosystem function"
+  ],
+  "wrong": [
+   "Community composition",
+   "Genetic composition",
+   "Species traits"
+  ],
+  "why": "Climate change leads for community and genetic composition, invasive alien species for species traits."
+ },
+ {
+  "id": "k10-5",
+  "t": "t10",
+  "q": "Which are INDIRECT drivers named by Group 8 or the glossary?",
+  "right": [
+   "Population growth",
+   "Demand for resources",
+   "Weak or misdirected laws",
+   "Social and economic processes"
+  ],
+  "wrong": [
+   "Overfishing",
+   "Pollution of rivers"
+  ],
+  "why": "Overfishing is direct exploitation. Pollution is a direct driver too."
  },
  {
   "id": "k11-1",
@@ -352,6 +768,38 @@
   "why": "Timber and crops are material; recreation is non-material."
  },
  {
+  "id": "k11-3",
+  "t": "t11",
+  "q": "Which statements about Costanza et al. 1997 are true?",
+  "right": [
+   "They valued ecosystem services at about 33 trillion US dollars a year",
+   "The value was about 1.8 times the global economy",
+   "Total economic value is consumer surplus plus net rent"
+  ],
+  "wrong": [
+   "They introduced the idea of nature's contributions to people",
+   "They valued nature at about 1.8 trillion US dollars a year",
+   "They rejected the use of money to value nature"
+  ],
+  "why": "Nature's contributions to people is the idea of Díaz et al. 2018, which allows many kinds of value."
+ },
+ {
+  "id": "k11-4",
+  "t": "t11",
+  "q": "Which are nature-based solutions?",
+  "right": [
+   "Restoring a floodplain to reduce floods",
+   "Reforestation to store carbon",
+   "A constructed wetland that cleans water"
+  ],
+  "wrong": [
+   "A concrete wall against floods",
+   "A chemical plant that cleans water",
+   "A dam built for electricity"
+  ],
+  "why": "They work through ecosystems and help both people and biodiversity."
+ },
+ {
   "id": "k12-1",
   "t": "t12",
   "q": "Which statements about citizen-science data are true?",
@@ -382,5 +830,37 @@
    "Citizen science started with smartphones"
   ],
   "why": "The Christmas Bird Count dates from 1900."
+ },
+ {
+  "id": "k12-3",
+  "t": "t12",
+  "q": "Which statements about the Christmas Bird Count are true?",
+  "right": [
+   "Frank Chapman proposed it in 1900",
+   "It replaced a Christmas hunting tradition",
+   "Volunteers count birds within a 24-hour period",
+   "Rare birds may look too common in its data"
+  ],
+  "wrong": [
+   "It was started by the ECSA",
+   "Only professional scientists may count"
+  ],
+  "why": "The older tradition was the Side Hunt. Observers like to look for rare birds, which biases the data."
+ },
+ {
+  "id": "k12-4",
+  "t": "t12",
+  "q": "Which statements about citizen science papers are true?",
+  "right": [
+   "Silvertown 2009: technical tools helped citizen science to grow",
+   "Silvertown 2009: the public is a source of free labour and skills",
+   "Fraisl et al. 2022: quality checks belong in the project design",
+   "At least half of GBIF observations come from citizen science"
+  ],
+  "wrong": [
+   "Fraisl et al. 2022: expert checks alone are enough for big projects",
+   "Silvertown 2009: citizen science was well covered in the literature"
+  ],
+  "why": "Checks by experts alone do not scale up. In 2009 much citizen science was hidden in grey literature."
  }
 ]

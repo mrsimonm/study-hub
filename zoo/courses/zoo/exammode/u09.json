@@ -103,7 +103,39 @@
   "deca": "A Greek word part. It means ten.",
   "ostracon": "A Greek word. It means shell.",
   "pseudo": "A Greek word part. It means false.",
-  "book": "Pages held between two covers."
+  "book": "Pages held between two covers.",
+  "maxillipeds": "Limbs of a crayfish.",
+  "chelipeds": "Limbs of a crayfish.",
+  "pereopods": "Limbs of a crayfish.",
+  "pleopods": "Limbs of a crayfish.",
+  "seasonal": "Only there for a part of the year.",
+  "dorsoventrally": "A direction: from back to belly.",
+  "laterally": "A direction: from side to side.",
+  "marine": "Of the sea.",
+  "equally": "In the same amount.",
+  "pancrustacea": "A large group of arthropods.",
+  "hexapoda": "A subphylum of arthropods. It includes the insects.",
+  "myriapoda": "A subphylum of arthropods.",
+  "thecostraca": "A subclass of crustaceans.",
+  "balanus": "A genus of crustaceans.",
+  "sacculina": "A genus of crustaceans.",
+  "arachnida": "A class of arthropods.",
+  "subphylum": "A group just below a phylum.",
+  "abdominal": "Of the rear body part.",
+  "pseudoscorpion": "A very small relative of spiders.",
+  "araneus": "A genus of spiders.",
+  "glands": "Organs that make a liquid.",
+  "gland": "An organ that makes a liquid.",
+  "trait": "A feature you can see or test.",
+  "litter": "Dead leaves on the ground.",
+  "specimen": "One animal kept for study.",
+  "parasite": "An animal that lives on or in another animal and harms it.",
+  "reptiles": "Animals such as snakes and lizards.",
+  "damp": "A little wet.",
+  "ricinus": "A species name.",
+  "eggs": "The first stage in the life of most animals.",
+  "rocks": "Large stones.",
+  "seems": "Looks as if it is so."
  },
  "art": {
   "flea": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M150 60 C215 52 250 90 238 126 L290 172 L222 156 C180 186 122 170 118 128 C116 96 126 72 150 60 Z' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><path d='M150 60 C132 34 92 40 88 72 C84 90 96 96 92 108 C104 112 116 108 121 102 C126 82 136 68 150 60 Z' fill='var(--soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><circle cx='106' cy='66' r='11' fill='var(--ink)'/><path d='M136 128 L120 142 M150 134 L136 152 M166 138 L154 158 M182 140 L172 160' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M122 52 L140 22 M140 22 L112 6 M140 22 L176 6 M126 14 L120 22 M158 13 L164 22 M150 17 L150 6' fill='none' stroke='var(--ink)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
@@ -724,6 +756,300 @@
        "Tiny body in one piece"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "Traps, legs and protocol questions",
+   "src": "Lecture 4 Crustacea (M04_1), slides 16-18 and 27; Seminar 4 (M04_3), slides 4, 7, 10, 20, 24, 29, 36-38; Protocol 4 (M04_4); list of taxa 2026 (M00_1)",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Legs of a crayfish",
+     "b": "The legs with the big claws are the <b>chelipeds</b>.",
+     "pts": [
+      [
+       "Maxillipeds",
+       "First 3 pairs. Help with eating."
+      ],
+      [
+       "Pereopods",
+       "Walking legs on the thorax."
+      ],
+      [
+       "Pleopods",
+       "Small limbs on the abdomen. Can carry the eggs."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the limbs of a crayfish and their job.",
+     "pairs": [
+      [
+       "Maxillipeds",
+       "Help with eating"
+      ],
+      [
+       "Chelipeds",
+       "Carry the big claws"
+      ],
+      [
+       "Pereopods",
+       "Walking"
+      ],
+      [
+       "Pleopods",
+       "Sit on the abdomen, can carry eggs"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Pools that come and go",
+     "b": "Both orders live in <b>seasonal</b> waters.",
+     "pts": [
+      [
+       "Notostraca",
+       "Flattened <b>dorsoventrally</b>: from back to belly."
+      ],
+      [
+       "Anostraca",
+       "Flattened <b>laterally</b>: from the sides."
+      ]
+     ]
+    },
+    {
+     "t": "fill",
+     "q": "Anostraca and Notostraca live in {seasonal} waters. Notostraca are {dorsoventrally} flattened, Anostraca are {laterally} flattened.",
+     "extra": [
+      "marine",
+      "equally"
+     ],
+     "why": "This is question 2 of Protocol 4."
+    },
+    {
+     "t": "learn",
+     "h": "Names from the lecture",
+     "pts": [
+      [
+       "Pancrustacea",
+       "Crustacea and Hexapoda (insects) together."
+      ],
+      [
+       "Thecostraca",
+       "Fourth subclass of Maxillopoda. Balanus sits fixed on sea rocks."
+      ],
+      [
+       "Sacculina",
+       "Also Thecostraca, but a parasite inside crabs."
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Balanus sits fixed on rocks in the sea",
+      "Sacculina is a parasite of crabs"
+     ],
+     "lie": "Pancrustacea are the Crustacea and the Chelicerata",
+     "why": "Pancrustacea are the Crustacea and the Hexapoda."
+    },
+    {
+     "t": "learn",
+     "h": "Look twice",
+     "pts": [
+      [
+       "Small shrimp shape",
+       "Free thorax segments: Amphipoda. One shell over head and thorax: Decapoda."
+      ],
+      [
+       "Very long legs",
+       "One oval body: Opilionida. Thin waist: Araneida."
+      ],
+      [
+       "Five pairs of legs?",
+       "Xiphosura. One pair is not legs but long pedipalps."
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Specimen test. What do you write?",
+     "pairs": [
+      [
+       "Shrimp shape, thorax segments free",
+       "Amphipoda"
+      ],
+      [
+       "Shrimp shape, one shell over the thorax",
+       "Decapoda"
+      ],
+      [
+       "Very long legs, one oval body",
+       "Opilionida"
+      ],
+      [
+       "Very long legs, thin waist",
+       "Araneida"
+      ],
+      [
+       "Big shield, seems to have five pairs of legs",
+       "Xiphosura"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "On the test you must write the lowest name on the list. Is this answer low enough?",
+     "bins": [
+      "Yes, correct level",
+      "No, too general"
+     ],
+     "items": [
+      [
+       "Isopoda",
+       0
+      ],
+      [
+       "Arachnida",
+       1
+      ],
+      [
+       "Acari",
+       0
+      ],
+      [
+       "Malacostraca",
+       1
+      ],
+      [
+       "Copepoda",
+       0
+      ],
+      [
+       "Crustacea",
+       1
+      ]
+     ],
+     "why": "Arachnida and Malacostraca have orders below them on the list, so you must name the order."
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 4 Crustacea (M04_1), slides 8 and 27; Lecture 4 Chelicerata (M04_2), slides 18-26; Seminar 4 (M04_3), slides 4, 7, 10, 15, 20-39",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Which two groups together form the Pancrustacea?",
+     "a": "Crustacea and Hexapoda",
+     "w": [
+      "Crustacea and Chelicerata",
+      "Crustacea and Myriapoda",
+      "Chelicerata and Hexapoda"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "How many pairs of antennae do crustaceans have?",
+     "a": "Two pairs",
+     "w": [
+      "No antennae",
+      "One pair",
+      "Three pairs"
+     ],
+     "why": "Chelicerata have none."
+    },
+    {
+     "t": "pick",
+     "q": "Which class of crustaceans has limbs on the abdomen too?",
+     "a": "Malacostraca",
+     "w": [
+      "Branchiopoda",
+      "Maxillopoda",
+      "Arachnida"
+     ],
+     "why": "Those abdominal limbs are the pleopods. Arachnida are not crustaceans."
+    },
+    {
+     "t": "pick",
+     "q": "Where do Anostraca and Notostraca live?",
+     "a": "In seasonal waters",
+     "w": [
+      "In the deep sea",
+      "In damp leaf litter",
+      "In the airways of reptiles"
+     ]
+    },
+    {
+     "t": "pick",
+     "q": "Which group lives on fish and holds on with two round suckers?",
+     "a": "Branchiura",
+     "w": [
+      "Copepoda",
+      "Cladocera",
+      "Pentastomida"
+     ],
+     "why": "The two suckers are changed mouth limbs, not eyes."
+    },
+    {
+     "t": "pick",
+     "q": "Which order is flattened from the sides and has free thorax segments?",
+     "a": "Amphipoda",
+     "w": [
+      "Isopoda",
+      "Decapoda",
+      "Notostraca"
+     ],
+     "why": "Isopoda have free segments too, but they are flattened from above."
+    },
+    {
+     "t": "pick",
+     "q": "To which subphylum do horseshoe crabs (Xiphosura) belong?",
+     "a": "Chelicerata",
+     "w": [
+      "Crustacea",
+      "Hexapoda",
+      "Myriapoda"
+     ],
+     "why": "They have chelicerae and no antennae."
+    },
+    {
+     "t": "pick",
+     "q": "Where are the venom glands of a pseudoscorpion?",
+     "a": "In the pedipalps",
+     "w": [
+      "In the telson",
+      "In the chelicerae",
+      "In the spinnerets"
+     ],
+     "why": "The real scorpion has its venom gland in the telson."
+    },
+    {
+     "t": "pick",
+     "q": "Which trait tells a harvestman (Opilionida) from a spider (Araneida)?",
+     "a": "One oval body without a waist",
+     "w": [
+      "Eight eyes in two or three rows",
+      "Spinnerets that make silk",
+      "Chelicerae with a venom gland"
+     ],
+     "why": "Harvestmen also have only one pair of eyes."
+    },
+    {
+     "t": "pick",
+     "q": "Which animal passes on Lyme disease?",
+     "a": "Ixodes",
+     "w": [
+      "Varroa",
+      "Sarcoptes",
+      "Araneus"
+     ],
+     "why": "Ixodes ricinus is a tick, so its order is Acari."
     }
    ]
   },
