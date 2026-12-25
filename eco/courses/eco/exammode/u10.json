@@ -3,6 +3,21 @@
  "title": "What drives the crisis",
  "big": "Human pressures push wild species back. Even the weight of life on Earth shows it.",
  "words": {
+  "fourth": "Number 4 in a list.",
+  "grasslands": "Open land covered with grass.",
+  "ahead": "In front of.",
+  "alien": "Here: brought in from another region.",
+  "composition": "What something is made up of.",
+  "coral": "A small sea animal that builds reefs.",
+  "function": "How something works.",
+  "mistake": "Something that is wrong.",
+  "oceans": "The great seas of the Earth.",
+  "overuse": "Taking too much.",
+  "ranking": "A list in order of importance.",
+  "reefs": "Hard structures in the sea built by tiny animals.",
+  "strongest": "With the most effect.",
+  "stopping": "Making something end.",
+  "protecting": "Keeping safe.",
   "crisis": "A very bad situation.",
   "emissions": "Gases or other things that are let out into the air.",
   "given": "Here: shown, written.",
@@ -31,6 +46,16 @@
    {"t":"order","q":"Order by total biomass, the heaviest first.","items":["Livestock","Humans","Wild mammals","Wild birds"],"why":"0.1, then 0.06, then 0.007, then 0.002 Gt C."},
    {"t":"learn","h":"What was lost","b":"Humans changed the numbers a lot. The biomass of wild mammals fell by about <b>82.5 %</b>. The biomass of plants fell by about <b>50 %</b>."},
    {"t":"fill","q":"Wild mammals lost about {82.5} % of their biomass, plants about {50} %.","extra":["8.5","5"]}
+  ]},
+  {"id":"l3","title":"Which driver is the strongest?","src":"Symposium group 8 slides 4 to 11 (Jaureguiberry et al. 2022)", "items": [
+   {"t":"learn","h":"The ranking","b":"1. <b>Land and sea use change</b> 28.3 %<br>2. <b>Direct exploitation</b> 24.6 %<br>3. <b>Pollution</b> 19.1 %<br>4. <b>Climate change</b> 15.3 %<br>5. <b>Invasive alien species</b> 12.7 %"},
+   {"t":"order","q":"Order the five drivers, the strongest first.","items":["Land and sea use change","Direct exploitation","Pollution","Climate change","Invasive alien species"],"why":"The numbers are from the Group 8 slide. The order matters most."},
+   {"t":"learn","h":"It differs by realm","pts":[["On land and in fresh water","land use change is first"],["In the sea","direct exploitation is first, such as fishing"]]},
+   {"t":"sort","q":"What is the strongest driver there?","bins":["Land and sea use change","Direct exploitation"],"items":[["Forests",0],["Oceans",1],["Rivers",0],["Coral reefs",1],["Grasslands",0]]},
+   {"t":"learn","h":"It differs by what you measure","b":"Leading driver of change in …","pts":[["Populations, ecosystem structure and function","land and sea use"],["Community and genetic composition","climate change"],["Species traits","invasive alien species"]]},
+   {"t":"sort","q":"What is the leading driver of change?","bins":["Land and sea use","Climate change","Invasive alien species"],"items":[["Species populations",0],["Community composition",1],["Species traits",2],["Ecosystem structure",0],["Genetic composition",1],["Ecosystem function",0]]},
+   {"t":"learn","h":"A common mistake","b":"Many people think of climate change first. In this ranking it is only <b>fourth</b>. Protecting land and stopping overuse matter too."},
+   {"t":"lie","q":"Find the false statement.","true":["Direct exploitation is second overall","Pollution is ahead of climate change"],"lie":"Climate change is the strongest driver overall","why":"Climate change is fourth. Land and sea use change is first."}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"Which group has most of the biomass on Earth?","a":"plants","alt":["plant","the plants"],"hint":"About 450 Gt C."},

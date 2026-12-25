@@ -43,7 +43,7 @@
       { id: "t7", num: 7, short: "Latitudinal gradient", steps: 4, q: 14, voc: 14, mas: true },
       { id: "t8", num: 8, short: "Counting species", steps: 3, q: 13, voc: 10, mas: true },
       { id: "t9", num: 9, short: "Sixth extinction", steps: 3, q: 13, voc: 9, mas: true },
-      { id: "t10", num: 10, short: "Biodiversity drivers", steps: 3, q: 12, voc: 10, mas: true },
+      { id: "t10", num: 10, short: "Biodiversity drivers", steps: 4, q: 15, voc: 10, mas: true },
       { id: "t11", num: 11, short: "Value of nature", steps: 3, q: 12, voc: 10, mas: true },
       { id: "t12", num: 12, short: "Citizen science", steps: 3, q: 13, voc: 14, mas: true }
     ],

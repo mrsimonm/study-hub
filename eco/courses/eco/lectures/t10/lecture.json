@@ -11,6 +11,7 @@
   "**Direct drivers**: measurable pressures that change ecosystems right away (habitat conversion, harvesting, pollution, introductions, greenhouse gases).",
   "**Indirect drivers**: social, economic, demographic, technological and institutional processes behind the direct ones.",
   "Jaureguiberry et al. screened **45,162 studies** down to **154** for their synthesis, and compared terrestrial, freshwater and marine realms and world regions.",
+  "Ranking of direct drivers: **land and sea use change** first, then direct exploitation, pollution, climate change and invasive alien species. In the sea direct exploitation leads.",
   "Bar-On et al.: biomass measured in **gigatons of carbon**. Plants ≈ 450 Gt C dominate; animals only ≈ 2 Gt C.",
   "**Biomass reallocation**: livestock (0.1 Gt C) and humans (0.06) far outweigh wild mammals (0.007); wild mammal biomass fell by ~82.5 %."
  ],
@@ -153,6 +154,40 @@
     "A survey of farm animals only"
    ],
    "e": "Combines existing studies, DNA sequencing, satellite data and sampling."
+  },
+  {
+   "id": "t10-top",
+   "q": "Which direct driver is ranked first overall in Jaureguiberry et al.?",
+   "answer": "Land and sea use change",
+   "wrong": [
+    "Climate change",
+    "Invasive alien species",
+    "Pollution"
+   ],
+   "e": "Order on the Group 8 slide: land/sea use 28.3 %, direct exploitation 24.6 %, pollution 19.1 %, climate change 15.3 %, invasive alien species 12.7 %.",
+   "fol": true
+  },
+  {
+   "id": "t10-sea",
+   "q": "Which direct driver is ranked first in the sea?",
+   "answer": "Direct exploitation",
+   "wrong": [
+    "Land and sea use change",
+    "Pollution",
+    "Climate change"
+   ],
+   "e": "On land and in fresh water it is land and sea use change; in the sea it is direct exploitation, such as fishing."
+  },
+  {
+   "id": "t10-ebv",
+   "q": "For which dimension of biodiversity is climate change the leading driver?",
+   "answer": "Community composition",
+   "wrong": [
+    "Species populations",
+    "Ecosystem structure",
+    "Species traits"
+   ],
+   "e": "Climate change also leads for genetic composition. Invasive alien species lead for species traits, land and sea use change for the rest."
   }
  ],
  "vocab": [
