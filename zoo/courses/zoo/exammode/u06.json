@@ -79,7 +79,39 @@
   "crab": "A sea animal with big claws.",
   "spider": "A small hunter with eight legs.",
   "centipede": "A long animal with many legs.",
-  "beetle": "A common insect, such as the ladybird."
+  "beetle": "A common insect, such as the ladybird.",
+  "metazoa": "A scientific name for a very big group of living things.",
+  "opisthokonta": "A scientific name for a very big group of living things.",
+  "fungi": "Mushrooms, moulds and yeasts.",
+  "lineage": "A branch of a family tree.",
+  "zygote": "A stage in the life of an embryo.",
+  "morula": "A stage in the life of an embryo.",
+  "blastula": "A stage in the life of an embryo.",
+  "gastrula": "A stage in the life of an embryo.",
+  "cleavage": "A process at the very start of life.",
+  "spiral": "Winding round, like a spring.",
+  "starfish": "A sea animal with five arms.",
+  "larvae": "Young animals that look different from the adults.",
+  "homology": "A word about why two animals look alike.",
+  "homoplasy": "A word about why two animals look alike.",
+  "ancestor": "An animal that others come from, long ago.",
+  "trait": "A feature of a living thing.",
+  "shark": "A large fish with sharp teeth.",
+  "dolphin": "A sea mammal that breathes air.",
+  "coelom": "A space inside the body of some animals.",
+  "ventral": "A word for a side or end of the body.",
+  "dorsal": "A word for a side or end of the body.",
+  "anterior": "A word for a side or end of the body.",
+  "posterior": "A word for a side or end of the body.",
+  "lateral": "A word for a side or end of the body.",
+  "drosophilidae": "The Latin name of a group.",
+  "melanogaster": "Part of a Latin animal name.",
+  "rear": "The back end.",
+  "belly": "The soft underside of a body.",
+  "divides": "Splits into parts.",
+  "phyla": "More than one phylum.",
+  "proves": "Shows for sure.",
+  "separately": "Not together."
  },
  "art": {
   "layers": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><ellipse cx='160' cy='100' rx='92' ry='92' fill='var(--teach-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='68' ry='68' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='40' ry='40' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/><ellipse cx='160' cy='100' rx='15' ry='15' fill='var(--card)' stroke='var(--ink)' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/></svg>"
@@ -549,6 +581,255 @@
        "Beetle"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "From egg to family tree",
+   "src": "Lecture 1, slides 12, 20, 21, 23, 26, 28, 29, 30; Lecture 2, page 18",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Animals and their nearest relatives",
+     "b": "Animals, also called <b>Metazoa</b>, have a body of many cells and feed on organic material. Animals and <b>fungi</b> both belong to one lineage, the <b>Opisthokonta</b>. Plants do not."
+    },
+    {
+     "t": "fill",
+     "q": "Animals are also called {Metazoa}. Animals and {fungi} belong to one lineage, the {Opisthokonta}.",
+     "extra": [
+      "plants",
+      "Parazoa"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The first days of an embryo",
+     "b": "First there is one cell, the <b>zygote</b>. It divides into a ball of cells, the <b>morula</b>. Then the ball becomes hollow: the <b>blastula</b>. Then cells move inside and the body layers form: the <b>gastrula</b>."
+    },
+    {
+     "t": "order",
+     "q": "Put the stages of the embryo in order, youngest first.",
+     "items": [
+      "Zygote",
+      "Morula",
+      "Blastula",
+      "Gastrula"
+     ],
+     "why": "One cell, ball, hollow ball, ball with layers."
+    },
+    {
+     "t": "learn",
+     "h": "How the egg cell divides",
+     "b": "The first divisions are called <b>cleavage</b>.",
+     "pts": [
+      [
+       "Protostomia",
+       "Spiral cleavage"
+      ],
+      [
+       "Deuterostomia",
+       "Radial cleavage"
+      ],
+      [
+       "Starfish",
+       "Deuterostomia. Adults are radial, but their larvae are usually bilateral."
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Protostomia or Deuterostomia?",
+     "bins": [
+      "Protostomia",
+      "Deuterostomia"
+     ],
+     "items": [
+      [
+       "Spiral cleavage",
+       0
+      ],
+      [
+       "Radial cleavage",
+       1
+      ],
+      [
+       "Starfish",
+       1
+      ],
+      [
+       "Snails",
+       0
+      ],
+      [
+       "Blastopore becomes the anus",
+       1
+      ]
+     ],
+     "why": "A starfish looks radial as an adult, but it is not a relative of jellyfish."
+    },
+    {
+     "t": "learn",
+     "h": "Related, or only alike?",
+     "pts": [
+      [
+       "Homology",
+       "Alike because both come from the same ancestor"
+      ],
+      [
+       "Homoplasy",
+       "Alike, but the trait came up separately. Example: the body shape of a shark and a dolphin."
+      ]
+     ]
+    },
+    {
+     "t": "lie",
+     "q": "One of these is false. Which one?",
+     "true": [
+      "Homology comes from a shared ancestor",
+      "Shark and dolphin got their body shape separately"
+     ],
+     "lie": "Homoplasy proves that two animals are close relatives",
+     "why": "Homoplasy means the trait came up separately, so it says nothing about being related."
+    },
+    {
+     "t": "match",
+     "q": "Match the word and its meaning.",
+     "pairs": [
+      [
+       "Zygote",
+       "The single first cell"
+      ],
+      [
+       "Gastrula",
+       "Stage with body layers"
+      ],
+      [
+       "Cleavage",
+       "First divisions of the egg cell"
+      ],
+      [
+       "Opisthokonta",
+       "Lineage of animals and fungi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 1, slides 12, 13, 16, 25, 26, 27, 29, 30, 34, 37; Lecture 2, page 18",
+   "items": [
+    {
+     "t": "pick",
+     "q": "Which phylum is the only one placed in Parazoa?",
+     "a": "Porifera",
+     "w": [
+      "Cnidaria",
+      "Annelida",
+      "Mollusca"
+     ],
+     "why": "Sponges have no real tissues and no symmetry."
+    },
+    {
+     "t": "pick",
+     "q": "Which body layers do Diploblastica have?",
+     "a": "Ectoderm and endoderm",
+     "w": [
+      "Ectoderm and mesoderm",
+      "Mesoderm and endoderm",
+      "Only the endoderm"
+     ],
+     "why": "Two layers, outer and inner. The mesoderm is missing."
+    },
+    {
+     "t": "pick",
+     "q": "What does the blastopore become in Deuterostomia?",
+     "a": "The anus",
+     "w": [
+      "The mouth",
+      "The coelom",
+      "The skin"
+     ],
+     "why": "In Protostomia it becomes the mouth."
+    },
+    {
+     "t": "pick",
+     "q": "Which two phyla belong to Ecdysozoa?",
+     "a": "Nematoda and Arthropoda",
+     "w": [
+      "Annelida and Arthropoda",
+      "Annelida and Mollusca",
+      "Nematoda and Mollusca"
+     ],
+     "why": "Both shed their cuticle. Annelida and Mollusca are Spiralia."
+    },
+    {
+     "t": "pick",
+     "q": "Which animals have a true coelom, lined by mesoderm?",
+     "a": "Ringed worms",
+     "w": [
+      "Roundworms",
+      "Flatworms",
+      "Sponges"
+     ],
+     "why": "Sorting animals by body cavity is the older system. The newer one uses Protostomia, Deuterostomia, Spiralia and Ecdysozoa."
+    },
+    {
+     "t": "pick",
+     "q": "What is tagmatisation?",
+     "a": "Several segments join into one working unit",
+     "w": [
+      "The body divides into repeated segments",
+      "Senses and nerves gather at the front end",
+      "The old cuticle is shed so the body can grow"
+     ],
+     "why": "Repeated pieces: segmentation. Senses in front: cephalisation. Shedding: ecdysis."
+    },
+    {
+     "t": "pick",
+     "q": "What kind of symmetry do most Triploblastica have?",
+     "a": "Bilateral",
+     "w": [
+      "Radial",
+      "Spiral",
+      "None"
+     ],
+     "why": "Adult starfish are radial, but their larvae are usually bilateral."
+    },
+    {
+     "t": "pick",
+     "q": "What does the first word of the name Drosophila melanogaster tell you?",
+     "a": "The genus",
+     "w": [
+      "The family",
+      "The order",
+      "The class"
+     ],
+     "why": "The family is Drosophilidae, the order Diptera, the class Insecta."
+    },
+    {
+     "t": "pick",
+     "q": "Two animals share a trait that came up separately in each line. What is this called?",
+     "a": "Homoplasy",
+     "w": [
+      "Homology",
+      "Segmentation",
+      "Cephalisation"
+     ],
+     "why": "Homology is a trait shared because of a common ancestor."
+    },
+    {
+     "t": "pick",
+     "q": "Which word means the belly side of an animal?",
+     "a": "Ventral",
+     "w": [
+      "Dorsal",
+      "Anterior",
+      "Lateral"
+     ],
+     "why": "Dorsal: back side. Anterior: front end. Lateral: at the side. Posterior: rear end."
     }
    ]
   },

@@ -91,7 +91,85 @@
   "uropygial": "A word for something near the base of the tail.",
   "wets": "Makes something wet.",
   "wing": "The body part used for flight.",
-  "yolk": "The yellow part of an egg."
+  "yolk": "The yellow part of an egg.",
+  "chickens": "Common farm birds.",
+  "distances": "How far places are from each other.",
+  "eggs": "Round bodies from which young animals hatch.",
+  "flew": "Moved through the air.",
+  "headed": "Having a head of a certain kind.",
+  "hiding": "Staying where nobody can see you.",
+  "owls": "Birds that hunt at night.",
+  "ready": "Prepared.",
+  "snakes": "Long reptiles without legs.",
+  "themselves": "They alone, without help.",
+  "trait": "Something typical of an animal.",
+  "mirandornithes": "A branch in the family tree of birds.",
+  "columbaves": "A branch in the family tree of birds.",
+  "elementaves": "A branch in the family tree of birds.",
+  "telluraves": "A branch in the family tree of birds.",
+  "strisores": "A branch in the family tree of birds.",
+  "cursorimorphae": "A branch in the family tree of birds.",
+  "afroaves": "A branch in the family tree of birds.",
+  "australaves": "A branch in the family tree of birds.",
+  "gruiformes": "One of the orders of birds.",
+  "eurypygiformes": "One of the orders of birds.",
+  "opisthocomiformes": "One of the orders of birds.",
+  "flamingo": "A tall pink bird with long legs.",
+  "flamingos": "Tall pink birds with long legs.",
+  "grebe": "A diving bird of lakes.",
+  "grebes": "Diving birds of lakes.",
+  "cuckoo": "A bird that lays its eggs in other birds' nests.",
+  "bustard": "A large, heavy ground bird of open grassland.",
+  "crane": "A tall bird with long legs and a long neck.",
+  "cranes": "Tall birds with long legs and a long neck.",
+  "gull": "A white and grey bird of the coast.",
+  "gulls": "White and grey birds of the coast.",
+  "heron": "A long-legged bird that catches fish.",
+  "herons": "Long-legged birds that catch fish.",
+  "swift": "A small, very fast bird with narrow wings.",
+  "swans": "Large white birds with long necks.",
+  "woodpecker": "A bird that makes holes in trees.",
+  "woodpeckers": "Birds that make holes in trees.",
+  "sparrow": "A small brown bird, common in towns.",
+  "starling": "A dark, shiny bird, common in towns.",
+  "songbird": "A small bird that sings.",
+  "songbirds": "Small birds that sing.",
+  "pelican": "A large bird with a bag of skin under its beak.",
+  "vultures": "Large birds that eat dead animals.",
+  "falcons": "Fast birds of prey with pointed wings.",
+  "parrots": "Colourful birds with a strong curved beak.",
+  "hoatzin": "A strange bird from South America.",
+  "sunbittern": "A bird with a colourful pattern on its wings.",
+  "seriema": "A long-legged ground bird from South America.",
+  "screamer": "A large, loud bird from South America.",
+  "tufted": "With a small bunch of feathers on the head.",
+  "claws": "Sharp, curved nails.",
+  "tinamou": "A ground bird from South America.",
+  "cassowary": "A very large bird from Australia and New Guinea.",
+  "emu": "A very large bird from Australia.",
+  "rhea": "A very large bird from South America.",
+  "shaft": "The long, stiff middle part.",
+  "barb": "One of the small parts of a feather.",
+  "barbule": "One of the small parts of a feather.",
+  "hook": "A small curved part that holds on to something.",
+  "remiges": "The scientific name of some feathers.",
+  "rectrices": "The scientific name of some feathers.",
+  "tibiotarsus": "A bone found in birds.",
+  "coracoid": "A bone near the shoulder.",
+  "fusion": "Growing together into one.",
+  "forebrain": "The front part of the brain.",
+  "neurons": "Nerve cells.",
+  "cones": "Cells in the eye that sense colour.",
+  "primates": "The order with monkeys, apes and humans.",
+  "rodents": "The order with mice, rats and beavers.",
+  "bats": "Small flying mammals that are active at night.",
+  "insects": "Small animals with six legs.",
+  "archosaurs": "A big group of reptiles and their relatives.",
+  "pterosaurs": "Flying reptiles that died out.",
+  "ornithischian": "Belonging to one of the two big groups of dinosaurs.",
+  "mesozoic": "The age of the dinosaurs.",
+  "asymmetric": "With two sides that are not the same.",
+  "predators": "Animals that hunt other animals."
  },
  "art": {
   "feather": "<svg viewBox='0 0 330 150'><path d='M100 75 Q110 34 190 32 Q276 36 318 74 Q276 124 190 124 Q108 122 100 75 Z' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='2.5'/><g stroke='var(--mute)' stroke-width='1.5'><line x1='114' y1='75' x2='128' y2='48.7'/><line x1='114' y1='75' x2='128' y2='101.3'/><line x1='125' y1='75' x2='139' y2='44.9'/><line x1='125' y1='75' x2='139' y2='105.1'/><line x1='136' y1='75' x2='150' y2='42.1'/><line x1='136' y1='75' x2='150' y2='107.9'/><line x1='147' y1='75' x2='161' y2='40.1'/><line x1='147' y1='75' x2='161' y2='109.9'/><line x1='158' y1='75' x2='172' y2='38.8'/><line x1='158' y1='75' x2='172' y2='111.2'/><line x1='169' y1='75' x2='183' y2='38.1'/><line x1='169' y1='75' x2='183' y2='111.9'/><line x1='180' y1='75' x2='194' y2='38.0'/><line x1='180' y1='75' x2='194' y2='112.0'/><line x1='191' y1='75' x2='205' y2='38.5'/><line x1='191' y1='75' x2='205' y2='111.5'/><line x1='202' y1='75' x2='216' y2='39.6'/><line x1='202' y1='75' x2='216' y2='110.4'/><line x1='213' y1='75' x2='227' y2='41.3'/><line x1='213' y1='75' x2='227' y2='108.7'/><line x1='224' y1='75' x2='238' y2='43.6'/><line x1='224' y1='75' x2='238' y2='106.4'/><line x1='235' y1='75' x2='249' y2='46.4'/><line x1='235' y1='75' x2='249' y2='103.6'/><line x1='246' y1='75' x2='260' y2='49.9'/><line x1='246' y1='75' x2='260' y2='100.1'/><line x1='257' y1='75' x2='271' y2='53.9'/><line x1='257' y1='75' x2='271' y2='96.1'/><line x1='268' y1='75' x2='282' y2='58.5'/><line x1='268' y1='75' x2='282' y2='91.5'/><line x1='279' y1='75' x2='293' y2='63.7'/><line x1='279' y1='75' x2='293' y2='86.3'/><line x1='290' y1='75' x2='304' y2='69.5'/><line x1='290' y1='75' x2='304' y2='80.5'/></g><path d='M96 71 L318 74 L96 80 Z' fill='var(--ink)'/><path d='M12 73 Q14 70 98 70 L98 81 Q14 80 12 77 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2.5'/></svg>",
@@ -101,7 +179,7 @@
   {
    "id": "l1",
    "title": "Dinosaurs with feathers",
-   "src": "Lecture 11 Birds, slides 8-10; Seminar Birds fly, slides 23-27",
+   "src": "Lecture 11 Birds 2026, slides 8-10; Seminar Birds fly, slides 23-27",
    "items": [
     {
      "t": "learn",
@@ -219,7 +297,8 @@
        "Bristle",
        "stiff, around the eyes and beak, probably for feeling"
       ]
-     ]
+     ],
+     "b": "From the lecture (no slide): where the feathers sit and what they do."
     },
     {
      "t": "match",
@@ -242,7 +321,7 @@
     {
      "t": "learn",
      "h": "Parts of a wing",
-     "b": "<b>Primaries</b> are the long feathers at the wing tip. <b>Secondaries</b> sit closer to the body. The <b>alula</b> is a small tuft on the first finger. It stops the bird from stalling."
+     "b": "<b>Primaries</b> are the long feathers at the wing tip. <b>Secondaries</b> sit closer to the body. The <b>alula</b> is a small tuft at the front edge of the wing. From the lecture (no slide): it sits on the first finger and stops the bird from stalling."
     },
     {
      "t": "label",
@@ -282,7 +361,8 @@
        "Structure",
        "shiny colours made by reflected light"
       ]
-     ]
+     ],
+     "b": "From the lecture (no slide): the source of each pigment."
     },
     {
      "t": "sort",
@@ -357,7 +437,8 @@
        "Pygostyle",
        "the last tail bones fused into one"
       ]
-     ]
+     ],
+     "b": "From the lecture (no slide): the furcula works like a spring."
     },
     {
      "t": "match",
@@ -380,7 +461,7 @@
     {
      "t": "learn",
      "h": "Lungs with air bags",
-     "b": "Bird lungs are small and stiff. <b>Air sacs</b> in the body push air through them, so the bird gets enough oxygen. The skin has almost no glands, only the oily <b>uropygial gland</b> near the tail."
+     "b": "<b>Air sacs</b> help the lungs. From the lecture (no slide): bird lungs are small and stiff, and the sacs push air through them. The skin has almost no glands, only the oily <b>uropygial gland</b> near the tail."
     },
     {
      "t": "fill",
@@ -393,7 +474,7 @@
     {
      "t": "learn",
      "h": "Super eyes",
-     "b": "Birds see more colours than we do, even ultraviolet.",
+     "b": "Birds see more colours than we do, even ultraviolet. From the lecture (no slide): the jobs of the pecten and the ring.",
      "pts": [
       [
        "Nictitating membrane",
@@ -432,7 +513,7 @@
   {
    "id": "l4",
    "title": "Flyers, walkers and chicks",
-   "src": "Lecture 11 Birds, slides 2-4; Seminar Birds fly, slides 3-7 and 24-26; lecture recording 2020",
+   "src": "Lecture 11 Birds 2026, slides 2-4; Seminar Birds fly, slides 3-7 and 24-26; lecture recording 2020",
    "items": [
     {
      "t": "learn",
@@ -473,7 +554,7 @@
     {
      "t": "learn",
      "h": "Why stop flying?",
-     "b": "Flying costs a lot of energy. On islands without land predators some birds gave it up, such as the <b>kakapo</b> and the <b>dodo</b>. Penguins became swimmers and ostriches became runners."
+     "b": "The kakapo, dodo, penguin and ostrich cannot fly. From the lecture (no slide): flying costs a lot of energy. On islands without land predators, some birds such as the <b>kakapo</b> and the <b>dodo</b> gave it up."
     },
     {
      "t": "sort",
@@ -562,7 +643,7 @@
   {
    "id": "l5",
    "title": "The bird family tree",
-   "src": "Lecture 11 Birds, slides 12-38; lecture recording 2020",
+   "src": "Lecture 11 Birds 2026, slides 12-41; lecture recording 2020",
    "items": [
     {
      "t": "learn",
@@ -672,7 +753,7 @@
     {
      "t": "learn",
      "h": "The biggest order",
-     "b": "<b>Passeriformes</b> (songbirds and relatives, such as the sparrow) have almost 6,000 species. That is more than half of all birds."
+     "b": "<b>Passeriformes</b> are songbirds and relatives, such as the sparrow. From the lecture (no slide): they have almost 6,000 species. That is more than half of all birds."
     },
     {
      "t": "fill",
@@ -681,6 +762,496 @@
       "a tenth",
       "Galliformes"
      ]
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "title": "The newest family tree",
+   "src": "Lecture 11 Birds 2026, slides 13, 14, 20-22, 25, 27, 29, 30 and 34-41",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Four branches of Neoaves",
+     "b": "The 2026 lecture uses a new tree (Stiller 2024). In it, Neoaves have four branches: <b>Mirandornithes</b>, <b>Columbaves</b>, <b>Elementaves</b> and <b>Telluraves</b>."
+    },
+    {
+     "t": "sort",
+     "q": "Is it a branch of Neoaves?",
+     "bins": [
+      "Neoaves",
+      "Not Neoaves"
+     ],
+     "items": [
+      [
+       "Mirandornithes",
+       0
+      ],
+      [
+       "Galloanserae",
+       1
+      ],
+      [
+       "Columbaves",
+       0
+      ],
+      [
+       "Telluraves",
+       0
+      ],
+      [
+       "Palaeognathae",
+       1
+      ],
+      [
+       "Elementaves",
+       0
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Two small branches",
+     "pts": [
+      [
+       "Mirandornithes",
+       "flamingos and grebes"
+      ],
+      [
+       "Columbaves",
+       "pigeons, sandgrouse, cuckoos, turacos, bustards"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which branch?",
+     "bins": [
+      "Mirandornithes",
+      "Columbaves"
+     ],
+     "items": [
+      [
+       "Flamingo",
+       0
+      ],
+      [
+       "Pigeon",
+       1
+      ],
+      [
+       "Grebe",
+       0
+      ],
+      [
+       "Cuckoo",
+       1
+      ],
+      [
+       "Bustard",
+       1
+      ]
+     ],
+     "why": "Flamingos and grebes look very different, but they are close relatives."
+    },
+    {
+     "t": "learn",
+     "h": "Inside Elementaves",
+     "b": "The water birds are called Aequorlitornithes.",
+     "pts": [
+      [
+       "Strisores",
+       "hummingbirds, swifts, nightjars"
+      ],
+      [
+       "Cursorimorphae",
+       "cranes, rails, gulls, lapwings"
+      ],
+      [
+       "Water birds",
+       "penguins, loons, pelicans, herons"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Which part of Elementaves?",
+     "bins": [
+      "Strisores",
+      "Cursorimorphae",
+      "Water birds"
+     ],
+     "items": [
+      [
+       "Hummingbird",
+       0
+      ],
+      [
+       "Crane",
+       1
+      ],
+      [
+       "Penguin",
+       2
+      ],
+      [
+       "Swift",
+       0
+      ],
+      [
+       "Gull",
+       1
+      ],
+      [
+       "Heron",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Inside Telluraves",
+     "b": "Telluraves are the land birds.",
+     "pts": [
+      [
+       "Afroaves",
+       "eagles, owls, woodpeckers, kingfishers, hornbills"
+      ],
+      [
+       "Australaves",
+       "seriemas, falcons, parrots, songbirds"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "Afroaves or Australaves?",
+     "bins": [
+      "Afroaves",
+      "Australaves"
+     ],
+     "items": [
+      [
+       "Eagle",
+       0
+      ],
+      [
+       "Falcon",
+       1
+      ],
+      [
+       "Owl",
+       0
+      ],
+      [
+       "Parrot",
+       1
+      ],
+      [
+       "Woodpecker",
+       0
+      ],
+      [
+       "Sparrow",
+       1
+      ]
+     ],
+     "why": "Eagles and falcons both hunt, but they sit on different branches."
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "title": "Dates, yolk and odd birds",
+   "src": "Lecture 11 Birds 2026, slides 3, 11-13, 18, 26-28, 33 and 40; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "When birds split",
+     "b": "About 100 million years ago Palaeognathae and Neognathae split. About 90 million years ago Galloanserae and Neoaves split. Near the end of the Cretaceous, Neoaves quickly made many branches."
+    },
+    {
+     "t": "order",
+     "q": "Put the splits in order, oldest first.",
+     "items": [
+      "Palaeognathae and Neognathae split",
+      "Galloanserae and Neoaves split",
+      "Neoaves make many branches"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "The hoatzin",
+     "b": "The <b>hoatzin</b> is so special that it has its own order, <b>Opisthocomiformes</b>. From the lecture (no slide): it has claws on its wings and climbs with them."
+    },
+    {
+     "t": "fill",
+     "q": "The {hoatzin} has its own order, Opisthocomiformes. It has {claws} on its wings.",
+     "extra": [
+      "kiwi",
+      "teeth"
+     ],
+     "why": "The claws: from the lecture (no slide)."
+    },
+    {
+     "t": "learn",
+     "h": "They moved house",
+     "b": "Sunbitterns and seriemas were once in <b>Gruiformes</b>, with the cranes. Not any more.",
+     "pts": [
+      [
+       "Sunbittern",
+       "now in Eurypygiformes"
+      ],
+      [
+       "Seriema",
+       "now in Australaves, near falcons"
+      ],
+      [
+       "Screamer",
+       "belongs to Anseriformes, with ducks"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the bird with its group.",
+     "pairs": [
+      [
+       "Crane",
+       "Gruiformes"
+      ],
+      [
+       "Sunbittern",
+       "Eurypygiformes"
+      ],
+      [
+       "Seriema",
+       "Australaves"
+      ],
+      [
+       "Screamer",
+       "Anseriformes"
+      ]
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Yolk and chicks",
+     "b": "The more yolk, the more ready the chick. Yolk in the egg: starling 20%, black-headed gull 30%, tufted duck 40%, brown kiwi 70%."
+    },
+    {
+     "t": "order",
+     "q": "Order the eggs from least to most yolk.",
+     "items": [
+      "Starling",
+      "Black-headed gull",
+      "Tufted duck",
+      "Brown kiwi"
+     ],
+     "why": "The starling is altricial. The kiwi chick is the most ready."
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "title": "Flight in detail",
+   "src": "Seminar Birds fly, slides 2, 10, 13, 15, 19 and 21; lecture recording 2020",
+   "items": [
+    {
+     "t": "learn",
+     "h": "Who flew first?",
+     "b": "Insects took to the air about 350 million years ago. Birds followed about 200 million years ago. Bats came last, about 60 million years ago."
+    },
+    {
+     "t": "order",
+     "q": "Who flew first? Put them in order.",
+     "items": [
+      "Insects",
+      "Birds",
+      "Bats"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Inside the vane",
+     "b": "The shaft carries many <b>barbs</b>. Each barb carries tiny <b>barbules</b>. Tiny <b>hooks</b> hold the barbules together, so the vane stays firm."
+    },
+    {
+     "t": "order",
+     "q": "Order the feather parts from big to small.",
+     "items": [
+      "Shaft",
+      "Barb",
+      "Barbule",
+      "Hook"
+     ]
+    },
+    {
+     "t": "learn",
+     "h": "Names on wing and tail",
+     "pts": [
+      [
+       "Remiges",
+       "the wing feathers: primaries and secondaries"
+      ],
+      [
+       "Rectrices",
+       "the tail feathers"
+      ],
+      [
+       "Tibiotarsus",
+       "a bone of the leg, made by fusion"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Match the name with its meaning.",
+     "pairs": [
+      [
+       "Remiges",
+       "Wing feathers"
+      ],
+      [
+       "Rectrices",
+       "Tail feathers"
+      ],
+      [
+       "Tibiotarsus",
+       "Fused leg bone"
+      ]
+     ],
+     "why": "The fusion of the leg bone: from the lecture (no slide)."
+    },
+    {
+     "t": "learn",
+     "h": "Eye and brain in numbers",
+     "b": "Birds have 4 to 5 types of colour cells (<b>cones</b>) and up to 1 million visual cells on 1 mm<sup>2</sup>. Their forebrain has as many neurons as we find in <b>primates</b>."
+    },
+    {
+     "t": "fill",
+     "q": "Birds have {4 to 5} types of cones. The number of neurons in their forebrain is similar to that of {primates}.",
+     "extra": [
+      "2 to 3",
+      "rodents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Exam-style: pick one of four",
+   "src": "Lecture 11 Birds 2026, slides 2, 8-10, 12, 15, 17-21, 36 and 40; Seminar Birds fly, slides 19 and 23",
+   "items": [
+    {
+     "t": "pick",
+     "q": "From which animals did birds evolve?",
+     "a": "Theropod dinosaurs",
+     "w": [
+      "Flying pterosaurs",
+      "Ornithischian dinosaurs",
+      "Early crocodiles"
+     ],
+     "why": "It happened in the Mesozoic."
+    },
+    {
+     "t": "pick",
+     "q": "Which living animals are the closest relatives of birds?",
+     "a": "Crocodiles",
+     "w": [
+      "Turtles",
+      "Lizards",
+      "Snakes"
+     ],
+     "why": "Birds and crocodiles are both archosaurs."
+    },
+    {
+     "t": "pick",
+     "q": "Which trait did Archaeopteryx share with modern birds?",
+     "a": "Asymmetric feathers",
+     "w": [
+      "A beak without teeth",
+      "Fingers without claws",
+      "A short tail without bones"
+     ],
+     "why": "Archaeopteryx still had teeth, three fingers with claws and a bony tail."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these birds belongs to Palaeognathae?",
+     "a": "Kiwi",
+     "w": [
+      "Penguin",
+      "Turkey",
+      "Crane"
+     ],
+     "why": "Ostrich, emu, rhea, cassowary and tinamou belong there too."
+    },
+    {
+     "t": "pick",
+     "q": "Which two orders make up Galloanserae?",
+     "a": "Galliformes and Anseriformes",
+     "w": [
+      "Galliformes and Gruiformes",
+      "Anseriformes and Passeriformes",
+      "Gruiformes and Passeriformes"
+     ],
+     "why": "These are the chickens and the ducks with their relatives."
+    },
+    {
+     "t": "pick",
+     "q": "Which birds are the closest relatives of flamingos?",
+     "a": "Grebes",
+     "w": [
+      "Herons",
+      "Cranes",
+      "Swans"
+     ],
+     "why": "In the 2026 tree both form the group Mirandornithes."
+    },
+    {
+     "t": "pick",
+     "q": "To which birds are falcons most closely related?",
+     "a": "Parrots and songbirds",
+     "w": [
+      "Eagles and vultures",
+      "Owls and woodpeckers",
+      "Gulls and penguins"
+     ],
+     "why": "All three belong to Australaves. Eagles belong to Afroaves."
+    },
+    {
+     "t": "pick",
+     "q": "Which bone is made of two fused collar bones?",
+     "a": "Furcula",
+     "w": [
+      "Pygostyle",
+      "Sternum",
+      "Coracoid"
+     ],
+     "why": "The pygostyle is the fused end of the tail."
+    },
+    {
+     "t": "pick",
+     "q": "What was the first function of feathers?",
+     "a": "Keeping the body warm",
+     "w": [
+      "Flying over long distances",
+      "Hiding from predators",
+      "Swimming under water"
+     ],
+     "why": "Feathers come from reptile scales. Flight came later."
+    },
+    {
+     "t": "pick",
+     "q": "Which of these birds has precocial chicks?",
+     "a": "Duck",
+     "w": [
+      "Parrot",
+      "Pelican",
+      "Songbird"
+     ],
+     "why": "Precocial chicks can soon walk and feed themselves."
     }
    ]
   },
@@ -727,7 +1298,8 @@
      "a": "alula",
      "alt": [
       "the alula"
-     ]
+     ],
+     "why": "From the lecture (no slide). The slide shows the alula on the wing of a kestrel."
     },
     {
      "t": "sort",
@@ -813,7 +1385,8 @@
       "passerines",
       "passerine",
       "passeriforms"
-     ]
+     ],
+     "why": "From the lecture (no slide): almost 6,000 of about 10,000 species."
     }
    ]
   }
