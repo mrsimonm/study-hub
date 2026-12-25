@@ -3,6 +3,17 @@
  "title": "When small is dangerous",
  "big": "In a small population each individual can do worse, and that can push the population to extinction.",
  "words": {
+  "Atlantic": "From the ocean between America and Europe.",
+  "bark": "The outer cover of a tree.",
+  "beetles": "Insects with hard wing covers.",
+  "cod": "A large sea fish that people eat.",
+  "fleas": "Here: part of the name of tiny water animals.",
+  "foxes": "Wild relatives of the dog.",
+  "strict": "With hard rules.",
+  "stricter": "With harder rules.",
+  "tank": "A large container for water.",
+  "rarer": "Found less often.",
+  "wild": "Living free in nature.",
   "compete": "To try to get the same thing that others also want.",
   "hurt": "To do harm.",
   "limit": "A line or number that marks a border.",
@@ -32,6 +43,16 @@
    {"t":"pick","q":"Which small population can be saved by the rescue effect?","a":"One that is linked to other populations","w":["One that lives alone on a far island","One that has lost all its neighbours"],"why":"Without connected patches no immigrants arrive."},
    {"t":"learn","h":"The answer of group 2","b":"Allee effects are not a curiosity but a <b>fundamental driver</b> for small, declining and harvested populations. Stephens et al. 1999 defined the terms. Muir et al. 2024 combined 62 experimental studies in a meta-analysis."},
    {"t":"lie","q":"Find the false statement.","true":["Stephens et al. 1999 defined the terms","Muir et al. 2024 is a meta-analysis","Allee effects matter for harvested populations"],"lie":"Allee effects are only a curiosity","why":"Group 2 calls them a fundamental driver of small, declining and harvested populations."}
+  ]},
+  {"id":"l3","title":"How strong is the evidence?","src":"Symposium group 2 slides 8 to 24", "items": [
+   {"t":"learn","h":"A fourth mechanism","b":"Neighbours can also <b>change the habitat</b>. Many bark beetles together can overcome the defence of a tree. A few cannot."},
+   {"t":"match","q":"Match the animal with what the group gives.","pairs":[["Sea urchins","Mates"],["Marmots","Safety"],["African wild dogs","Teamwork"],["Bark beetles","A changed habitat"]]},
+   {"t":"learn","h":"Three kinds of evidence","pts":[["Experiment","water fleas and a predator in a tank: small groups died out faster"],["Field data","island foxes: a weak effect"],["Long records","Atlantic cod: at low numbers each adult produced fewer young"]]},
+   {"t":"match","q":"Match the animal with the evidence.","pairs":[["Water fleas","Experiment in a tank"],["Island foxes","Field data from islands"],["Atlantic cod","Records of 50 years"]]},
+   {"t":"learn","h":"Strict tests find less","b":"Of 91 field studies, <b>63</b> found some evidence and only <b>7</b> found a point of no return. In 1,198 wild records only <b>13</b> showed the effect for a whole population."},
+   {"t":"order","q":"Order from the most to the least evidence found.","items":["Any field evidence: 69 %","A point of no return: 8 %","Whole wild populations: 1 %"],"why":"The stricter the test, the rarer the evidence."},
+   {"t":"learn","h":"The gap","b":"Theory is mostly about whole populations (demographic). Experiments mostly measure costs to individuals (component). This gap was there in 1999 and still in 2024."},
+   {"t":"fill","q":"Theory looks at {demographic} effects, while experiments mostly measure {component} effects.","extra":["rescue","weak"]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"Immigrants prevent local extinction. This is the … effect.","a":"rescue","alt":["rescue effect"],"hint":"Someone comes to help."},

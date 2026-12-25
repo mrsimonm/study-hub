@@ -3,6 +3,18 @@
  "title": "Hunters or food",
  "big": "Are animals limited by those who eat them, or by what they eat? The snowshoe hare shows it is both.",
  "words": {
+  "causes": "The reasons why something happens.",
+  "fear": "Being afraid.",
+  "fertiliser": "Nutrients added to help plants grow.",
+  "fewest": "The smallest number.",
+  "mouse": "A very small mammal.",
+  "owl": "A bird that hunts at night.",
+  "plots": "Marked pieces of land used in a study.",
+  "stressed": "Under pressure in body or mind.",
+  "kills": "Ends a life.",
+  "normal": "As usual, not changed.",
+  "treatments": "The things done to the plots in an experiment.",
+  "lynx": "A wild cat with short tail.",
   "beetle": "An insect with hard wing covers.",
   "booms": "Grows very fast.",
   "cascade": "Something that falls or passes down step by step.",
@@ -38,6 +50,16 @@
    {"t":"pick","q":"Why did hares still decline inside the fences?","a":"Birds of prey still hunted them","w":["The extra food ran out","A disease killed most of them","The fences were taken away"],"why":"Fences only stop mammals."},
    {"t":"learn","h":"Oli et al. 2026","b":"They used 43 years of <b>capture-mark-recapture</b>: catch, mark, catch again. Declines came from lower survival, mainly before weaning, while the young still drink milk. So predators matter, but food and survival of the young matter too."},
    {"t":"sort","q":"Which study is it?","bins":["Krebs et al. 1995","Oli et al. 2026"],"items":[["Fences and extra food",0],["43 years of data",1],["About 11 times more hares",0],["Animals were caught, marked and caught again",1],["Fewer young survive until weaning",1]]}
+  ]},
+  {"id":"l3","title":"Numbers and fear","src":"Symposium group 3 slides 3 to 13", "items": [
+   {"t":"learn","h":"Killing is not everything","pts":[["Lethal effect","the predator kills and eats the prey"],["Non-lethal effect","the risk alone causes stress and changes behaviour"]]},
+   {"t":"sort","q":"Lethal or non-lethal effect?","bins":["Lethal","Non-lethal"],"items":[["A lynx kills a hare",0],["Hares are stressed by the risk",1],["Prey change their behaviour",1],["An owl eats a mouse",0]]},
+   {"t":"learn","h":"The hare numbers","b":"Krebs et al. compared plots with normal plots.","pts":[["Predators kept out","about 2 times more hares"],["Extra food","about 3 times more"],["Both together","about 11 times more"]]},
+   {"t":"order","q":"Order the plots from the fewest to the most hares.","items":["Normal plots","Predators kept out","Extra food","Both together"]},
+   {"t":"learn","h":"And fertiliser?","b":"In other plots they gave fertiliser. The plants grew better, but there were <b>not</b> more hares."},
+   {"t":"lie","q":"Find the false statement about Krebs et al. 1995.","true":["Extra food raised hare numbers","Both treatments together worked best"],"lie":"Fertiliser gave the most hares","why":"Fertiliser helped the plants, but not the hares."},
+   {"t":"learn","h":"Two kinds of evidence","pts":[["Krebs 1995","an experiment: it tests causes"],["Oli 2026","more than 7,000 marked hares: it shows survival and reproduction, but does not test the causes"]]},
+   {"t":"sort","q":"Which study is it?","bins":["Krebs 1995","Oli 2026"],"items":[["An experiment",0],["More than 7,000 marked hares",1],["Did not test the causes",1],["Plots with extra food",0]]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"Control from above, by predators, is called …","a":"top-down","alt":["top down","top-down control","topdown"],"hint":"Two short words."},

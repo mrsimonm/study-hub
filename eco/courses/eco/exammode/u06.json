@@ -3,6 +3,16 @@
  "title": "Food webs as networks",
  "big": "Who eats whom is a network. Some species matter far more than others, and the links keep changing.",
  "words": {
+  "damage": "Harm done to something.",
+  "flamingos": "Pink water birds with long legs.",
+  "mussels": "Sea animals with two shells that sit on rocks.",
+  "peace": "Here: balance.",
+  "shore": "The land at the edge of the sea.",
+  "star": "Here: part of the name of a sea animal with five arms.",
+  "stars": "Here: part of the name of sea animals with five arms.",
+  "stays": "Does not leave.",
+  "lowest": "Nearest to the bottom.",
+  "took": "Past form of take.",
   "cables": "Thick wires.",
   "dashed": "Drawn as many short lines with gaps.",
   "guarantee": "A promise that something will surely happen.",
@@ -30,6 +40,16 @@
    {"t":"fill","q":"Many links and other prey support {resilience}, but complex webs are not automatically {stable}.","extra":["rewiring","natural"]},
    {"t":"learn","h":"Example: Lake Nakuru in Kenya","b":"Tiny cyanobacteria, mainly Spirulina, make the food. The lesser flamingo and a fish, the soda tilapia, feed on them. The great white pelican eats the tilapia."},
    {"t":"label","q":"Arrows go from the food to the eater. Who sits where?","art":"nakuru","spots":[["Cyanobacteria",50,86],["Lesser flamingo",24.4,45],["Soda tilapia",66.6,51],["Great white pelican",78.1,14]],"why":"Only the tilapia is eaten by the next one, the pelican."}
+  ]},
+  {"id":"l3","title":"The sea star that kept the peace","src":"Symposium group 4 (Paine 1966)", "items": [
+   {"t":"learn","h":"Paine 1966","b":"Paine took the sea star <b>Pisaster</b> away from a rocky shore. It eats mussels. Without it mussels took all the space, and the number of species fell from <b>15 to 8</b>."},
+   {"t":"order","q":"What happened on the shore?","items":["The sea star is removed","Mussels increase","Mussels take the space","Other species disappear"]},
+   {"t":"learn","h":"Keystone or dominant?","pts":[["Keystone","large effect with a small biomass. Its role counts."],["Dominant","large effect because of a high biomass"]]},
+   {"t":"sort","q":"Keystone or dominant?","bins":["Keystone","Dominant"],"items":[["A few sea stars shape the whole shore",0],["Large effect because of high biomass",1],["Large effect with a small biomass",0],["Lesser flamingos, the most biomass of all consumers",1]]},
+   {"t":"learn","h":"How a disturbance spreads","pts":[["High modularity","the damage stays in one module"],["Low modularity","the damage spreads through the web"]]},
+   {"t":"sort","q":"Which modularity?","bins":["High","Low"],"items":[["The damage stays in one module",0],["The damage spreads quickly",1],["Few links between the clusters",0],["Everything is linked with everything",1]]},
+   {"t":"learn","h":"Energy gets less","b":"Only about <b>10 %</b> of the energy passes to the next trophic level. So food chains are short and there are few top predators."},
+   {"t":"fill","q":"About {10} % of the energy passes to the {next} trophic level.","extra":["90","lowest"]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"A species with a much bigger effect than its biomass suggests is a … species.","a":"keystone","alt":["keystone species","key stone"],"hint":"Named after the top stone of an arch."},

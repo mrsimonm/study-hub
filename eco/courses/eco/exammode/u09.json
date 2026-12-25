@@ -3,6 +3,18 @@
  "title": "A sixth mass extinction?",
  "big": "Species vanish much faster than normal. Whether it is a mass extinction depends on how you define it.",
  "words": {
+  "story": "What happened, told step by step.",
+  "conservative": "Here: careful, not too high.",
+  "expected": "Here: calculated in advance.",
+  "officially": "Confirmed by an authority.",
+  "pollinate": "To carry pollen between flowers so that seeds can form.",
+  "possibly": "Maybe.",
+  "shrub": "A woody plant smaller than a tree.",
+  "Taurepo": "A plant from New Zealand.",
+  "amphibians": "Animals such as frogs that live in water and on land.",
+  "died": "Past form of die.",
+  "worst": "The most bad.",
+  "worth": "Good enough to spend time on.",
   "contemporary": "Belonging to the present time.",
   "destroyed": "Broken so badly that it is gone.",
   "play": "Here: only a word in the memory line.",
@@ -26,6 +38,16 @@
    {"t":"sort","q":"For or against a sixth mass extinction?","bins":["For","Against"],"items":[["Species vanish far faster than normal",0],["Many known extinctions were on islands",1],["Total loss is still low",1],["Losses of 100 years would normally take 800 or more",0],["Invertebrates are left out of the data",1]]},
    {"t":"learn","h":"Extinction debt","b":"<b>Extinction debt</b> means future extinctions that past damage has already caused. There is a time lag of years, decades or even centuries. In that time conservation can still help."},
    {"t":"order","q":"Build an extinction debt.","items":["Habitat is destroyed","The species lives on for decades, but declines","The last individuals die"],"why":"The gap between damage and extinction is the time lag."}
+  ]},
+  {"id":"l3","title":"Numbers worth knowing","src":"Symposium group 7", "items": [
+   {"t":"learn","h":"How bad were they?","b":"Species lost in the Big Five:<br><b>End-Permian</b> 96 %, the worst<br><b>End-Ordovician</b> 86 %<br><b>End-Triassic</b> 80 %<br><b>End-Cretaceous</b> 76 %<br><b>Late Devonian</b> 75 %"},
+   {"t":"order","q":"Order by loss, the worst first.","items":["End-Permian 96 %","End-Ordovician 86 %","End-Triassic 80 %","End-Cretaceous 76 %","Late Devonian 75 %"]},
+   {"t":"learn","h":"Expected and real","b":"With the background rate about <b>9</b> vertebrates would have died out since 1900. The conservative count is <b>477</b>. For amphibians the rate is about 100 times the background."},
+   {"t":"fill","q":"Since 1900 about {9} vertebrate extinctions were expected, but about {477} are counted.","extra":["90","4,770"]},
+   {"t":"learn","h":"Two ways to count","pts":[["Highly conservative","only species that are officially extinct"],["Conservative","also extinct in the wild and possibly extinct"]]},
+   {"t":"sort","q":"Which count includes it?","bins":["Both counts","Only the conservative count"],"items":[["Officially extinct",0],["Possibly extinct",1],["Extinct in the wild",1],["Extinct on the Red List",0]]},
+   {"t":"learn","h":"A living debt","b":"The Taurepo shrub in New Zealand lost its bird pollinators around <b>1870</b>. Old plants still live, but there are almost no new ones. That is extinction debt."},
+   {"t":"order","q":"Build the story of the Taurepo shrub.","items":["Birds pollinate the shrub","The birds disappear around 1870","Old plants live on without young","The last old plants die"]}
   ]},
   {"id":"check","title":"Unit check","check":true, "items": [
    {"t":"type","q":"How many percent of species, at least, are lost in a mass extinction?","a":"75","alt":["75 %","75%","75 percent","seventy-five"],"hint":"Three quarters."},
