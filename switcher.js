@@ -61,7 +61,7 @@
       hubDoc: "zoo"
     }
   ];
-  var TOOLS = [{"id":"memo","name":"Memorisation","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"},{"id":"rocks","name":"Rock ID","href":"rocks/","tint":"var(--acc)","sub":"Name rocks from photos"}];
+  var TOOLS = [{"id":"prep","name":"Exam prep","href":"prep/","tint":"var(--ok)","sub":"New, with a password"},{"id":"memo","name":"Memorisation","href":"memo/","tint":"var(--acc)","sub":"Learn lists by heart"},{"id":"rocks","name":"Rock ID","href":"rocks/","tint":"var(--acc)","sub":"Name rocks from photos"}];
   /* HUB:END */
 
   window.STUDY_HUBS = HUBS;

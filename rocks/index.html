@@ -104,6 +104,10 @@ dl.facts dd{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px;font-weight:700;min-height:44px}
 .chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{border-color:var(--acc);background:var(--acc);color:var(--acc-ink)}
+#part{scroll-margin-top:110px}
+.exq{height:min(38vh,340px)}
+.exr{padding:10px 0;border-bottom:1px solid var(--line)}.exr b,.exr span,.exr small{display:block}.exr small{color:var(--mute)}.exr.ok b{color:var(--ok)}.exr.no b{color:var(--no)}
 .nophoto{display:grid;place-items:center;aspect-ratio:4/3;background:var(--soft);color:var(--mute);border-radius:10px;font-size:.9rem;text-align:center;padding:10px}
 
 /* quiz */
@@ -264,6 +268,7 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
 
 <script src="rocks.js"></script>
 <script src="keywords.js"></script>
+<script src="exam.js"></script>
 <script src="photos-locked/photos.js"></script>
 <script>
 (function () {
@@ -376,6 +381,7 @@ function home() {
     '<div class="modes">' +
       '<button type="button" class="mode" id="m-learn"><b>Learn</b><span>Every rock with its photos, what to look for, the acid test and its look-alikes.</span></button>' +
       '<button type="button" class="mode" id="m-quiz"' + (hasPhotos() ? "" : " disabled") + '><b>Quiz</b><span>A photo, four names: which rock is it? 10 at a time, your weak rocks more often.</span></button>' +
+      (prepOn() ? '<button type="button" class="mode" id="m-exam"' + (hasPhotos() ? "" : " disabled") + '><b>Exam sample</b><span>Like in the exam: write the minerals, texture, type and name of 5 rocks.</span></button>' : "") +
       '<button type="button" class="mode" id="m-desc"><b>Rock profile</b><span>Build the whole picture of a rock: name its features one by one, each key sign lights up green and scores a point. Then name the rock.</span></button>' +
       '<button type="button" class="mode" id="m-key"><b>Key</b><span>Answer questions about a rock, step by step, until you reach its name.</span></button>' +
     "</div>" +
@@ -392,7 +398,7 @@ function home() {
     var pw = app.querySelector("#pw"), msg = app.querySelector("#pwmsg"), ok = app.querySelector("#ok");
     if (!pw.value || !cs) return;
     ok.disabled = true; msg.textContent = "Checking…";
-    keyFromPassword(pw.value).then(keepKey).then(home, function () {
+    keyFromPassword(pw.value).then(keepKey).then(begin, function () {
       ok.disabled = false; msg.textContent = "That password doesn't open the photos. Try again."; pw.select();
     });
   };
@@ -400,6 +406,7 @@ function home() {
   if (fg) fg.onclick = function () { forgetKey(); home(); };
   app.querySelector("#m-learn").onclick = function () { learn(S.scope); };
   app.querySelector("#m-quiz").onclick = function () { quizSetup(); };
+  var me = app.querySelector("#m-exam"); if (me) me.onclick = examMode;
   app.querySelector("#m-desc").onclick = function () { describeSetup(); };
   app.querySelector("#m-key").onclick = function () { key(); };
 }
@@ -1000,7 +1007,75 @@ function key() {
   node("start");
 }
 
-savedKey().then(home, home);
+/* ---------------- exam sample: photo + acid result, then minerals, texture, type, name ----------------
+   Answers are in exam.js. Nothing is shown as right or wrong until all four parts are written, like in the exam. */
+var EXAM = window.ROCK_EXAM;
+function prepOn() { try { return localStorage.getItem("hubKit.examprep") === "1"; } catch (e) { return false; } } /* part of the new Exam prep (prep/) */
+function examMode() {
+  if (isLocked() || !hasPhotos()) { home(); return; }
+  var pool = ROCKS.filter(function (r) { return EXAM.rocks[r.id] && quizPhotos(r.id).length; }), N = 5, order = pickRocks(pool, N), i = 0, total = 0, sums = [0, 0, 0, 0], PARTS = ["Minerals", "Texture", "Type", "Name"], missed = [];
+  function sample() {
+    if (i >= N) { end(); return; }
+    var r = BY[order[i]], x = EXAM.rocks[r.id], ps = quizPhotos(r.id), pi = Math.floor(Math.random() * ps.length), part = 0, ans = { m: [], t: "", y: -1, n: "" };
+    var all = x.m.concat(x.ok), wrongM = shuffle(EXAM.minerals.filter(function (m) { return all.indexOf(m) < 0 && !(m === "Silica" && all.indexOf("Quartz") >= 0) && !(m === "Quartz" && all.indexOf("Silica") >= 0); }));
+    var mins = shuffle(x.m.concat(x.ok.slice(0, 2), wrongM).slice(0, 9)), texs = shuffle(x.t.concat(x.bad));
+    crumb.textContent = "Exam sample · " + (i + 1) + " of " + N;
+    view('<div class="card"><p class="eyebrow">Sample ' + (i + 1) + " of " + N + '</p><img class="qimg exq" data-zoom alt="A rock to identify" src="' + src(ps[pi]) + '">' +
+      '<p class="clue">Written on the sample: <span class="acid ' + r.acid + '">' + esc(ACID_CLUE[r.acid]) + "</span>" + (ps.length > 1 ? ' <button type="button" class="btn ghost" id="nphoto">Other photo</button>' : "") + '</p><div id="part"></div></div><button type="button" class="linkbtn" id="quit">Stop</button>');
+    zoomable(app);
+    app.querySelector("#quit").onclick = home;
+    var np = app.querySelector("#nphoto"); if (np) np.onclick = function () { pi = (pi + 1) % ps.length; app.querySelector(".qimg").src = src(ps[pi]); fillPhotos(app); };
+    var box = app.querySelector("#part");
+    function draw() {
+      var h = '<h2>' + (part + 1) + ". " + ["Which minerals?", "Which texture?", "Which type of rock?", "What is its name?"][part] + "</h2>";
+      if (part === 0) h += '<p class="small mute">Tap every mineral you would write.</p><div class="chips">' + mins.map(function (m) { return '<button type="button" class="chip" aria-pressed="false" data-m="' + esc(m) + '">' + esc(m) + "</button>"; }).join("") + '</div><p style="margin-top:14px"><button type="button" class="btn wide" id="nx" disabled>Next</button></p>';
+      if (part === 1) h += '<div class="opts">' + texs.map(function (t, k) { return '<button type="button" class="opt" data-t="' + k + '">' + esc(t) + "</button>"; }).join("") + "</div>";
+      if (part === 2) h += '<div class="opts">' + EXAM.types.map(function (t, k) { return '<button type="button" class="opt" data-y="' + k + '">' + esc(t) + "</button>"; }).join("") + "</div>";
+      if (part === 3) h += '<form class="typein" id="tf"><input id="tin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type the rock name" aria-label="Rock name"><button type="submit" class="btn">Check</button></form><p style="margin-top:10px"><button type="button" class="btn ghost" id="dk">I don\'t know</button></p>';
+      box.innerHTML = h;
+      var nx = box.querySelector("#nx"), f = box.querySelector("#tf");
+      box.onclick = function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        if (b.hasAttribute("data-m")) { var m = b.getAttribute("data-m"), at = ans.m.indexOf(m); if (at < 0) ans.m.push(m); else ans.m.splice(at, 1); b.setAttribute("aria-pressed", at < 0); nx.disabled = !ans.m.length; }
+        else if (b === nx) { part++; draw(); }
+        else if (b.hasAttribute("data-t")) { ans.t = texs[+b.getAttribute("data-t")]; part++; draw(); }
+        else if (b.hasAttribute("data-y")) { ans.y = +b.getAttribute("data-y"); part++; draw(); }
+        else if (b.id === "dk") result();
+      };
+      if (f) f.onsubmit = function (e) { e.preventDefault(); var v = f.querySelector("input").value.trim(); if (!v) return; ans.n = v; result(); };
+    }
+    function result() {
+      var bad = ans.m.filter(function (m) { return all.indexOf(m) < 0; }), hit = ans.m.filter(function (m) { return all.indexOf(m) >= 0; }), main = hit.filter(function (m) { return x.m.indexOf(m) >= 0 || x.mica && m === "Biotite" || x.mica && m === "Muscovite"; });
+      var rd = ans.n ? readTyped(ans.n, r) : null, nearOk = rd && rd.other && EXAM.near.some(function (p) { return p.indexOf(r.id) >= 0 && p.indexOf(rd.other) >= 0; });
+      var y = EXAM.typeOf[r.sub], ys = [y].concat(EXAM.extraType[r.id] || []);
+      var ok = [!bad.length && main.length >= (x.one ? 1 : Math.min(2, x.m.length)), x.t.indexOf(ans.t) >= 0, ys.indexOf(ans.y) >= 0, !!(rd && rd.ok || nearOk)];
+      var mine = [ans.m.join(", "), ans.t, EXAM.types[ans.y], ans.n || "no answer"], right = [r.minerals, x.t.join(" or "), ys.map(function (k) { return EXAM.types[k]; }).join(" or "), r.name], pts = ok.filter(Boolean).length;
+      total += pts; ok.forEach(function (o, k) { if (o) sums[k]++; });
+      var s = st(r.id); if (ok[3]) { s.right++; s.streak++; } else { s.wrong++; s.streak = 0; missed.push(r.id); } save();
+      box.onclick = null;
+      box.innerHTML = "<h2>" + pts + " of 4 parts right</h2>" + PARTS.map(function (p, k) {
+        return '<div class="exr ' + (ok[k] ? "ok" : "no") + '"><b>' + (ok[k] ? "✓ " : "✕ ") + p + "</b><span>" + esc(right[k]) + "</span>" + (ok[k] && k !== 3 && k !== 0 ? "" : '<small>You: ' + esc(mine[k]) + (k === 3 && nearOk ? ". This mix-up is accepted in the exam." : "") + "</small>") + "</div>";
+      }).join("") + '<p class="look"><b>What to look for:</b> ' + esc(r.look) + '</p><button type="button" class="btn wide" id="go">' + (i + 1 < N ? "Next sample" : "See the result") + "</button>";
+      var go = box.querySelector("#go"); go.onclick = function () { i++; sample(); }; box.scrollIntoView({ block: "start" }); go.focus({ preventScroll: true });
+    }
+    draw();
+  }
+  function end() {
+    S.ex = { n: ((S.ex && S.ex.n) || 0) + 1, last: total }; save(); crumb.textContent = "Exam sample · result";
+    view('<div class="card"><h1>' + total + " of " + N * 4 + '</h1><p class="mute">parts right in ' + N + " samples.</p>" + PARTS.map(function (p, k) { return '<div class="exr ' + (sums[k] > N / 2 ? "ok" : "no") + '"><b>' + p + "</b><span>" + sums[k] + " of " + N + "</span></div>"; }).join("") +
+      '<p class="small mute">Here the minerals count when you name two (or the only one) and nothing wrong. How the teacher marks them is not known.</p>' +
+      (missed.length ? "<h3>Look at these again</h3><div class=\"chips\">" + missed.filter(function (m, k) { return missed.indexOf(m) === k; }).map(function (m) { return '<button type="button" class="chip" data-rock="' + m + '">' + esc(BY[m].name) + "</button>"; }).join("") + "</div>" : "") +
+      '<div class="row" style="margin-top:16px"><button type="button" class="btn" id="again">Another 5 samples</button><a class="btn ghost" href="../geo/#exammode">Back to exam prep</a><button type="button" class="btn ghost" id="bk">Rock ID start</button></div></div>');
+    [].forEach.call(app.querySelectorAll(".chip[data-rock]"), function (b) { b.onclick = function () { rock(b.getAttribute("data-rock"), end0); }; });
+    app.querySelector("#again").onclick = examMode; app.querySelector("#bk").onclick = home;
+  }
+  function end0() { home(); }
+  sample();
+}
+
+/* rocks/#exam opens the exam samples straight away (linked from Geology's exam prep); locked photos are asked for first */
+function begin() { if (location.hash === "#exam" && hasPhotos()) examMode(); else home(); }
+savedKey().then(begin, begin);
 })();
 </script>
 <script src="../lib/exp.js"></script>

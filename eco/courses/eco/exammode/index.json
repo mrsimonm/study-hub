@@ -19,5 +19,124 @@
   "u10.json",
   "u11.json",
   "u12.json"
- ]
+ ],
+ "fast": {
+  "password": "exam",
+  "note": "The teacher: study the lectures, the glossary and the symposium papers. This path takes the glossary words and the two papers of every topic.",
+  "chapters": [
+   {
+    "id": "base",
+    "title": "Evolution and climate",
+    "steps": [
+     ["u01-l1", "In the glossary", 1],
+     ["u01-l2", "In the glossary", 1],
+     ["u01-l3", "In the glossary", 1],
+     ["u13-l2", "The three modes from lecture 2"],
+     ["u13-l3", "Darwin against Wallace, from lecture 2"],
+     ["u02-l1", "In the glossary", 1],
+     ["u02-l2", "In the glossary", 1]
+    ]
+   },
+   {
+    "id": "pop",
+    "title": "Lives and populations",
+    "steps": [
+     ["u03-l1", "In the glossary", 1],
+     ["u03-l2", "The two papers of topic 1", 1],
+     ["u04-l1", "In the glossary", 1],
+     ["u04-l2", "The two papers of topic 2", 1],
+     ["u05-l1", "In the glossary", 1],
+     ["u05-l2", "The two papers of topic 3", 1]
+    ]
+   },
+   {
+    "id": "div",
+    "title": "Webs and species",
+    "steps": [
+     ["u06-l1", "In the glossary", 1],
+     ["u06-l2", "The newer paper of topic 4", 1],
+     ["u07-l1", "In the glossary", 1],
+     ["u07-l2", "The newer paper of topic 5", 1],
+     ["u08-l1", "In the glossary", 1],
+     ["u08-l2", "The papers of topic 6", 1]
+    ]
+   },
+   {
+    "id": "crisis",
+    "title": "The crisis and people",
+    "steps": [
+     ["u09-l1", "In the glossary", 1],
+     ["u09-l2", "The two papers of topic 7", 1],
+     ["u10-l1", "In the glossary", 1],
+     ["u10-l2", "A paper of topic 8", 1],
+     ["u10-l3", "The order of the five drivers"],
+     ["u11-l1", "In the glossary", 1],
+     ["u11-l2", "The two papers of topic 9", 1],
+     ["u12-l1", "In the glossary", 1],
+     ["u12-l2", "In the glossary", 1]
+    ]
+   }
+  ],
+  "tickTry": 5,
+  "tick": {
+   "file": "../tickall.json",
+   "units": {
+    "t1": "u01",
+    "t2": "u02",
+    "t3": "u03",
+    "t4": "u04",
+    "t5": "u05",
+    "t6": "u06",
+    "t7": "u07",
+    "t8": "u08",
+    "t9": "u09",
+    "t10": "u10",
+    "t11": "u11",
+    "t12": "u12"
+   }
+  },
+  "checks": [
+   {
+    "id": "final",
+    "title": "Ecology exam",
+    "n": 19,
+    "pass": 70,
+    "min": 10,
+    "tick": true,
+    "real": "Like the real one: 19 questions in 10 minutes, and you may go back. The real pass mark is 14 of 20 points. The exam has some questions like these, here all of them are. One wrong tick gives 0."
+   }
+  ],
+  "memo": [
+   {
+    "id": "driv",
+    "title": "The five drivers and biomass",
+    "from": ["u10-l3-1", "u10-l2-3", "u10-check-5"]
+   },
+   {
+    "id": "ext",
+    "title": "The big five extinctions",
+    "from": ["u09-l1-3", "u09-l3-1"]
+   },
+   {
+    "id": "num",
+    "title": "Papers and their numbers",
+    "from": ["u08-l3-5", "u08-l3-1", "u11-check-2"]
+   },
+   {
+    "id": "rule",
+    "title": "Rules, levels, people",
+    "from": ["u13-l1-1", "u02-check-4", "u13-l1-5", "u13-l2-3"]
+   },
+   {
+    "id": "trop",
+    "title": "Why the tropics are rich",
+    "from": ["u07-l2-3", "u07-l2-1", "u07-check-1"]
+   },
+   {
+    "id": "cit",
+    "title": "Citizen science",
+    "from": ["u12-l2-1", "u12-l2-2", "u12-l3-5", "u12-l1-3"]
+   }
+  ]
+ }
 }
