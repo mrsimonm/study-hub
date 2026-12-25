@@ -20,9 +20,143 @@
   "u12.json"
  ],
  "links": [
-  [
-   "Practise specimens from photos in Field Eye",
-   "https://mrsimonm.github.io/field-eye/"
+  ["Practise specimens from photos in Field Eye", "https://mrsimonm.github.io/field-eye/"]
+ ],
+ "fast": {
+  "password": "exam",
+  "note": "The slides with Exam: on them first, then the main idea of each lecture. The first three parts are the vertebrates.",
+  "chapters": [
+   {
+    "id": "v1",
+    "title": "Starfish to fish",
+    "steps": [
+     ["u01-l1", "The two big branches"],
+     ["u01-l2", "The five classes"],
+     ["u01-l3", "What makes a chordate"],
+     ["u01-l4", "Lancelets and sea squirts"],
+     ["u01-l5", "Hagfish against lamprey"],
+     ["u01-x3", "The slide says Explain!!", 1],
+     ["u02-l1", "The body of a fish"],
+     ["u02-l3", "Sharks and rays"],
+     ["u02-l4", "Bony fish"],
+     ["u02-l5", "Old fish and modern fish"]
+    ]
+   },
+   {
+    "id": "v2",
+    "title": "Frogs, reptiles, birds",
+    "steps": [
+     ["u03-l2", "The skin of amphibians"],
+     ["u03-l3", "The three orders"],
+     ["u03-l4", "The egg with a shell"],
+     ["u03-l5", "The reptiles"],
+     ["u04-l1", "Where birds come from"],
+     ["u04-l2", "Feather and wing"],
+     ["u04-l3", "Built to be light"],
+     ["u04-l5", "The bird family tree"]
+    ]
+   },
+   {
+    "id": "v3",
+    "title": "Mammals",
+    "steps": [
+     ["u05-l1", "What makes a mammal"],
+     ["u05-l2", "The heart and the blood"],
+     ["u05-l3", "Teeth and skulls"],
+     ["u05-l4", "Egg, pouch or placenta"]
+    ]
+   },
+   {
+    "id": "i1",
+    "title": "Body plans and soft animals",
+    "steps": [
+     ["u06-l1", "Symmetry and layers"],
+     ["u06-l2", "Mouth, body space, moulting"],
+     ["u06-l3", "The ranks"],
+     ["u07-l1", "Sponges and jellyfish"],
+     ["u07-l2", "The body of a mollusc"],
+     ["u07-l3", "The slides with Exam: on them", 1],
+     ["u07-x1", "The slides with Exam: on them", 1],
+     ["u07-l4", "Ringed worms"]
+    ]
+   },
+   {
+    "id": "i2",
+    "title": "Parasites, crabs, spiders",
+    "steps": [
+     ["u08-l1", "The flatworms"],
+     ["u08-l2", "Tapeworms"],
+     ["u08-l3", "Flukes"],
+     ["u08-l4", "Roundworms"],
+     ["u09-l1", "The body of a crustacean"],
+     ["u09-l2", "The orders"],
+     ["u09-l3", "Animals without antennae"],
+     ["u09-l4", "Mites and spiders"]
+    ]
+   },
+   {
+    "id": "i3",
+    "title": "Insects",
+    "steps": [
+     ["u10-l1", "Centipede or millipede"],
+     ["u10-l2", "The body of an insect"],
+     ["u10-l3", "Six legs, no wings"],
+     ["u11-l1", "Growing without a pupa"],
+     ["u11-l2", "The chewers"],
+     ["u11-l3", "Lice and bugs"],
+     ["u12-l1", "Growing with a pupa"],
+     ["u12-l2", "Beetles"],
+     ["u12-l3", "Flies and fleas"],
+     ["u12-l4", "Butterflies and wasps"]
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "id": "vert",
+    "title": "Vertebrate test",
+    "n": 10,
+    "pass": 70,
+    "units": ["u01", "u02", "u03", "u04", "u05"],
+    "kinds": ["pick"],
+    "after": "v3",
+    "real": "The real test has 10 questions. The slide asks for 13 points without saying how many a question gives, so 7 of 10 is our own target."
+   },
+   {
+    "id": "final",
+    "title": "Final exam",
+    "n": 20,
+    "pass": 60,
+    "kinds": ["pick"],
+    "real": "Like the real one: 20 questions, one right answer of four, 12 to pass. No time limit is written in the slides."
+   }
+  ],
+  "memo": [
+   {
+    "id": "exam",
+    "title": "Species on the Exam slides",
+    "from": ["u07-x1-0", "u07-x1-2", "u07-x1-4", "u07-x1-6"]
+   },
+   {
+    "id": "rank",
+    "title": "Ranks and first stages",
+    "from": ["u06-l3-1", "u06-check-7", "u06-x1-3", "u10-l3-8"]
+   },
+   {
+    "id": "life",
+    "title": "Life cycles",
+    "from": ["u12-l1-1", "u11-l1-1", "u08-x1-1", "u08-l3-1", "u03-l2-3", "u01-l5-5"]
+   },
+   {
+    "id": "body",
+    "title": "Bodies in order",
+    "from": ["u05-l2-5", "u05-check-1", "u10-l2-3", "u10-x2-7", "u09-check-3", "u04-x3-3"]
+   },
+   {
+    "id": "who",
+    "title": "Who came first",
+    "from": ["u03-l1-5", "u05-x3-1"]
+   }
   ]
- ]
+ }
 }

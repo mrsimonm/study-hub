@@ -13,6 +13,16 @@
   "firebaseProject": "geo-hub-96426",
   "tools": [
     {
+      "id": "prep",
+      "name": "Exam prep",
+      "short": "Exam prep",
+      "href": "prep/",
+      "color": "var(--ok)",
+      "eyebrow": "New, with a password",
+      "desc": "One path per exam, from zero to a pass: small steps, words, mistakes, lists to memorise and a check that shows if you are ready.",
+      "note": "Biology, Ecology, Geology, Zoology"
+    },
+    {
       "id": "memo",
       "name": "Memorisation",
       "short": "Memo",
